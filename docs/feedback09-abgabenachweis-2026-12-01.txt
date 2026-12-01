@@ -1,0 +1,91 @@
+Feedback 09 – Abgabenachweis, 01.12.2026 (Europe/Berlin)
+
+Ergebnis: Versions-, Export- und Live-Prüfung abgeschlossen; erneute Gesamtabnahme noch NICHT freigegeben. Historische Abnahmen auf C-18/IC-17 bleiben datiert erhalten.
+
+Aktuelle Versionen
+n8n 2.45.4; Container-Node v26.12.1; Docker Client/Server 29.9.2; Compose v5.6.1; Host-Node v24.18.0; Git 2.53.0.windows.1; Firebase Web SDK 12.15.0 (Imports).
+Ollama API 0.32.11; Collector-Modell live und Export qwen3:4b-instruct. Installiert: GGUF, 4.0B, Q4_K_M, 2497293803 Bytes.
+Modelldigest: 0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0
+n8n Image: sha256:80e23ced901f0e22597d4f3464e3aaf9d835372262ea6f08ef760d8ca35df25c
+Nur regulärer n8n-Container läuft; historische isolierte Instanz heute nicht erneut getestet. Keine Inferenz/Versionsupdates.
+
+Live-Dateiabgleich
+https://andre-wojak.developerakademie.net/
+193/193 Allowlist-Dateien per HTTPS mit HTTP 200 abgerufen. 40 byte-identisch; 153 ausschließlich CRLF/LF-Unterschiede. Nach Normalisierung dieser Zeilenenden 193/193 identisch, keine weiteren Inhaltsabweichungen. Vergleich mit hosting-dist, nicht mit einem behaupteten neuen Git-Commit. Kein Upload.
+Dateimanifest mit SHA-256: feedback09-live-manifest.json (benachbart zu diesem Nachweis).
+
+Workflow-Exporte
+Collector: 97 Knoten; Status: 16 Knoten. Beide inaktiv, keine Node-Credentials, kein pinData/staticData, keine ungültigen Verbindungsziele.
+Collector-Platzhalter: YOUR_FIREBASE_PROJECT, YOUR_REVIEW_LABEL_ID.
+Status-Platzhalter: YOUR_FIREBASE_PROJECT, YOUR_STATUS_START_UTC, YOUR_MESSAGE_ID_DOMAIN.
+Gezielter Marker-Scan: keine Treffer für geprüfte private Schlüssel-/OAuth-/GitHub-Tokenmarker; ein Treffer für die frühere persönliche Mailadresse im Collector-Knoten Automatische Mails ausfiltern / OWN_MAILBOXES. Vor öffentlicher Abgabe parametrisieren und Filtertests anpassen. Scan ist keine Garantie für sämtliche denkbaren Geheimnisformate.
+Collector SHA-256: e41343d783234deadcb105a0e4480f7baeb9e51ec28443fd2cceb050b2955020
+Status SHA-256: 4925e767e5c13a3226cfdacddf5c3c8794aef38c5f290296fb3a8c3750be1a41
+
+Veröffentlichte Workflows
+Collector aktiv: 7cf81a82-b107-4ede-ad25-041382a0f486, 101 Knoten.
+Status aktiv: f6517290-7eeb-4a69-8e06-9889aeb7e0f0, 16 Knoten.
+Aktive History-Knoten und Verbindungen stimmen mit den frisch gelesenen Definitionen überein (SQLite nur lesend).
+Vier zusätzliche Live-Collector-Knoten liegen außerhalb des getriggerten Hauptpfads: Firestore-Verbindung testen; Reservierung als fehlgeschlagen markieren; Mail reservieren; Reservierungsfehler ansehen (nur vom separaten Mail reservieren erreichbar).
+Echte Datenabweichung: Export schreibt issueType im Ticketabschluss, Live-Collector nicht. Beschreibung samt KI-Hinweis und emailBody sind in beiden vorhanden. Weitere Parameterabweichungen umfassen Konfigurationswerte, refaktorierten Code und HTTP-Optionen; vollständige Verhaltensgleichheit nicht bestätigt. Kein pauschales Überschreiben des laufenden Workflows.
+
+Tests und Grenzen
+Vollständiger lokaler Testlauf heute: 221/221 bestanden, 0 Fehler/übersprungen (feedback09-regression.txt im lokalen Arbeitsbereich). Kein neuer Import, kein erneuter Mailversand, keine Ticketmutation. Regel-Deployment/Emulatorabnahme heute nicht durchgeführt. Aktuelle Prüfung ersetzt keine komplette Neuinstallation.
+Feedback-08-Nachweise: Produktivzustellung und Statusmail 23.11.; isolierte Fehler-/Limit-/Duplikatprüfungen 24.11.; Desktop/Mobil Mitglied/Gast und Mailentwurf 01.12. Mobil = Viewport-Emulation; echter Safari separat zurückgestellt. Kein neuer vollständiger Zustelllauf nach der Beschreibungsänderung. Frühere Firebase-Hosting-Adresse nicht erneut mit FTP abgeglichen.
+
+Stand und nächste Schritte
+HEAD: 17f4abf97e38b68ed17da411016bb464fc72763d, bestehende Feedbackänderungen uncommittet. Kein Commit/Push, keine erneute Einreichung.
+Vor Abschluss: issueType-/Parameterabweichungen vereinheitlichen und gezielt testen; persönliche Exportkonfiguration bereinigen; finalen Importnachweis erneuern; Regeln/Feedbackkarten abschließend prüfen; konkreten Commit-/Veröffentlichungsstand und Einreichung abstimmen.
+Trello: https://trello.com/c/VCJgdf6R (Feedback 09), https://trello.com/c/vW7iGnnz (C-18), https://trello.com/c/lcMSiU7j (IC-17).
+
+
+Nachtrag – gezielte Korrekturen am 01.12.2026
+Die oben festgestellten issueType- und Altadressbefunde sind geschlossen. Live-Ticketabschluss ergänzt issueType; Export enthielt das Feld bereits. Persönliche Altadresse aus OWN_MAILBOXES in Live und Export entfernt. Übrig bleibt nur die Projektmailbox. Menschliche Anfragen externer Absender erlaubt, automatische Mails anhand Headern/Systemabsendern weiterhin ausgeschlossen; Gmail-Aliase der Projektmailbox bleiben gesperrt. Tests verwenden synthetische externe Adressen.
+223/223 Projekttests bestanden; jeweils 51/51 gezielte Tests an Kandidat und frisch ausgelesener veröffentlichter History bestanden. Neue Regression prüft issueType und Kategorie für bug, feature und technical-task sowie unveränderte Beschreibung/Originalmailfelder.
+Aktive Version de31036e-734a-40ba-a36d-1776e89d4be6: ausschließlich Automatische Mails ausfiltern und Ticketabschluss vorbereiten geändert; Verbindungen/Einstellungen unverändert; Statusworkflow unverändert aktiv. Vorherige Definition privat gesichert. Nach Neustart healthz HTTP 200.
+Aktueller Collector-Export SHA-256: fb3381ec5046d9ccb483d1f78b3b87f862aeaedfe2d081f236ef291892140426
+Gezielter Token-/Privatschlüssel-/Altadressmarker-Scan: 0 Treffer; Platzhalter und gültige Verbindungsziele erhalten. Kein Versand/Firestore-Testschreibvorgang, keine Migration alter Tickets, kein neuer vollständiger Import-/End-to-End-Nachweis, kein Commit/Push. Übrige Feedback-09-Abnahmepunkte bleiben offen.
+
+
+Nachtrag – übrige technische Prüfungen, 01.12.2026
+
+Workflow-Parameter
+97 Collector- und 16 Statusknoten anhand frischer Live-Exporte geprüft: Typen/Versionen, Aktivierungs-/Fehler-/Retry-Optionen, Einstellungen und sämtliche Exportverbindungen stimmen nach Konfigurationsnormalisierung überein. Unterschiede: Projekt-/Label-/Message-ID-Domain-/Startzeitplatzhalter; HTTP GET, options={} und neverError=false sind nach installierter n8n-Definition identische Standardwerte. Ticketabschluss nur refaktoriert: 72 Ein-/Ausgabe- bzw. Fehlerfälle identisch. Statuscursor: 3 konfigurierte Fälle identisch; unkonfigurierter Export stoppt zusätzlich ausdrücklich (Fail-closed-Guard). Vier zusätzliche Live-Collector-Knoten bleiben außerhalb des getriggerten Hauptpfads. Keine Parameteränderung erforderlich; keine universelle Verhaltensgleichheit jenseits der geprüften Fälle behauptet.
+
+Export-Import
+Beide aktuellen bereinigten JSONs in FRISCHE separate n8n-2.45.4-SQLite-Datenbank importiert und rückexportiert. Container ohne Netzwerk und ohne Portfreigabe; keine Credentials. Collector 97 / Status 16 Knoten: Knoten samt Parametern/Positionen, Verbindungen und Einstellungen exakt identisch. Beide active=false, activeVersionId=null, null Ausführungen. Temporärer Container beendet/entfernt; Prüfdatenbank und Logs lokal erhalten. Kein Zugriff auf produktive Mail-/Firestore-Daten. Dies ist ein vollständiger Strukturimport beider Workflows, kein betriebsfertiger Cloud-Neuaufbau.
+
+Regeln
+Projekt join-n8n-andre-2026, Datenbank (default), STANDARD in europe-west3 bestätigt. Veröffentlichte Regeln (Ruleset 8f4cd9ff-e41a-43cb-97c8-3eff4a6399b9) inhaltlich identisch mit firestore.rules (CRLF/LF normalisiert); SHA-256 lokal 1e217069e999725bc73575ac1e00c27b5a53cae3bc1a23574b8ccb8d6865ece3. Compilerprüfung ohne issues. 22/22 synthetische Rules-API-Zugriffsfälle bestehen: Task/Kontakt lesen und Task löschen je ohne Login/Mitglied/Gast, private Reservierungen und Zustellschreibzugriff, eigenes/fremdes Profil, Profil löschen, Statusereignis ändern/löschen, Kontingent auflisten/schreiben. Keine echten Datenoperationen.
+OFFENER funktionaler Regelbefund: Collector-Tickets lassen sich laut geltenden Regelpfaden nur im Status verändern; normale Bearbeitung kollidiert mit Feld-Allowlist und Timestamp-Vorgaben. Quelle: firestore.rules isValidTask/isCollectorStatusMove sowie firebaseTasks.mjs updateTask. Gezielten sicheren Edit-Pfad und positive/negative Schreibtests ergänzen, bevor Feedback 09 abgeschlossen wird. Die 22 bestandenen Zugriffsfälle decken diesen Bearbeitungsweg nicht ab. Weitere Härtungsbefunde und gewünschte gemeinsame Gastdaten-Semantik siehe feedback09-regelpruefung-2026-12-01.json.
+Kein neuer Regel-Deployment-/Emulator-/atomarer Statuswechseltest; kein Safari-/physisches Mobilgerätetest.
+
+Gesamtstatus
+223/223 Projekttests erneut bestanden; git diff --check bestanden. Parameter- und aktueller Export-Import-Nachweis geschlossen. Regelprüfung durchgeführt, aber Regelbearbeitungsfehler offen. Produktive Workflows/Regeln in diesem Prüfschritt unverändert. Kein Commit/Push/Einreichen. Noch offen: Regelbefund beheben und gezielt nachtesten, abschließender Feedback-/Abgabestandabgleich und Freigabe zur Einreichung.
+
+
+Nachtrag 01.12.2026 – sicherer Bearbeitungspfad für E-Mail-Tickets
+
+Bearbeitungspfad
+- Bestehende source=email-Aufgaben: title, description, dueDate, priority, category, assignedTo, subtasks und updatedAt bearbeitbar. updatedAt muss request.time entsprechen.
+- creator, createdAt, source, issueType, Originalmail-/Absender-/Message-ID-Felder und unbekannte Metadaten unveränderlich. Manueller Update-Zweig für vorhandene E-Mail-Tickets gesperrt: Entfernen aller Metadaten ist kein Umgehungsweg.
+- ISO-createdAt bleibt erhalten; legacy Timestamp und fehlendes issueType funktionieren. Statusänderung bleibt separater atomarer Vorgang mit neuem passendem Statusereignis.
+
+Positive und negative Schreibtests
+- Isolierter Firestore-Emulator 1.22.0 mit synthetischem demo-join-feedback09, localhost:8787, keine Produktionszugangsdaten im Container. Mitglied, Firebase-Gast und nicht angemeldeter Client geprüft.
+- 132 Abnahme-Untertests + 2 dokumentierende Tests zur bestehenden Listenvalidierungslücke erfolgreich; Node zählt inklusive Elternsuite 135/135.
+- Erlaubte Feldänderungen, beide Listen mit je 50 Einträgen, Legacy-Daten, unbekannte unveränderte Metadaten und passender Status-Batch positiv. Geschützte Felder ändern/löschen, Metadatenentfernung, unbekannte neue Felder, falsche Typen/Grenzen/Zeitstempel, gefälschte E-Mail-Erstellung, fehlende/falsche/verwaiste/wiederverwendete Ereignisse und private Verwaltungs-Schreibpfade negativ.
+- 223/223 Projektregressionen; 22/22 Zugriffstests; Cloud-Regelcompiler ohne issues; git diff --check erfolgreich.
+
+Live-Stand
+- Nur Firestore-Regeln veröffentlicht, kein Hosting-/n8n-Deployment.
+- Ruleset: projects/join-n8n-andre-2026/rulesets/809a8c2d-265b-4e36-9c67-2f5379b3a561
+- SHA-256: 226ebcf32f65291e701b113ef60d74073a2d48c4066e24d1209781a2e2aca32b
+- Veröffentlichte Regeln heruntergeladen, mit lokaler Fassung identisch; kompletter Emulatorlauf gegen diese Live-Fassung erfolgreich. Keine produktiven Testdaten geschrieben, keine Mail versendet.
+
+Grenzen und Restpunkte
+- Listen behalten die bisherige 50-Einträge-Grenze. Vollständige Prüfung jedes Eintrags wurde nicht veröffentlicht, weil sie das Firestore-Auswertungslimit überschritt. Typen/Schlüssel/Textlängen innerhalb der Einträge bleiben als separate Härtung offen und sind nicht als bestanden behauptet. dueDate weiterhin nur Typ/Länge.
+- Gemeinsames authentifiziertes Mitglied-/Gast-Board bleibt unverändert, keine private Mandantenisolation.
+- Beschreibung maximal 1000 Zeichen: längere Altimporte müssen vor gewöhnlicher Bearbeitung gekürzt werden; emailBody bleibt unverändert. Kein neuer Browser-Speichertest oder vollständiger Maildurchlauf behauptet.
+- Feedback 09 bleibt für abschließende Abnahme/Abgabekoordination offen; kein Commit/Push.
+- Detailnachweis: docs/feedback09-edit-rules-result.json; reproduzierbarer Test: tests/firestore/collector-edit.rules.cjs und README.txt.

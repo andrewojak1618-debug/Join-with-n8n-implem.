@@ -5,6 +5,10 @@
   margin-inline: auto;
 }
 
+body:has(.auth-page) {
+  background: var(--color-white);
+}
+
 .auth-logo {
   position: absolute;
   top: clamp(24px, calc(10svh - 36px), 67px);
@@ -243,12 +247,19 @@
 }
 
 .auth-footer a {
-  color: var(--color-text-hint);
+  color: #42526e;
   text-decoration: none;
 }
 
-.auth-footer a:hover {
-  color: var(--color-primary-hover);
+.auth-footer a:is(:hover, :focus-visible) {
+  color: #1268ff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.auth-footer a:focus-visible {
+  outline: 2px solid #1268ff;
+  outline-offset: 4px;
 }
 
 @media (max-width: 767px) {

@@ -38,9 +38,113 @@ that turns incoming emails into validated, AI-assisted tickets in Triage.
 
 ## Live Demo
 
-[Open Join – Issue Collector](https://join-n8n-andre-2026.web.app/)
+[Open Join – Issue Collector (reviewed FTP deployment)](https://andre-wojak.developerakademie.net/)
+
+[Earlier Firebase Hosting deployment](https://join-n8n-andre-2026.web.app/)
 
 [Project repository](https://github.com/andrewojak1618-debug/Join-with-n8n-implem.)
+
+## Feedback round acceptance — 2026-12-01
+
+Feedback 08 is complete; Feedback 09 is preparing the updated submission evidence.
+The reviewed public address is the FTP deployment linked above. The earlier
+Firebase Hosting deployment has not been reverified against the December changes.
+
+Evidence combines the November 23 production intake/confirmation and single
+status-mail delivery, November 24 isolated duplicate/error/quota checks, and
+December 1 desktop/mobile member/guest UI checks and manual Gmail draft handoff.
+The draft preserved its recipient, subject, line breaks, umlauts and special
+characters. It was not sent again. The email entered in the form does not select
+the sending mail account; the actual sender must be checked in the mail app.
+
+The December 1 description mapping uses the validated AI description plus the
+AI-generated notice and preserves the original message in `emailBody`. Export
+and prepared live-definition regression runs each passed 90 tests; the published
+node was verified after restart. No fresh full delivery run after that change
+and no migration of historical tickets is claimed.
+
+The two UI findings were corrected on FTP and rechecked at 1440 × 1000 and
+390 × 844: the desktop detail title fits without splitting the reported word,
+and mobile validation messages occupy their own layout space. Mobile checks
+are viewport emulation, not real-device tests. Safari remains separately deferred.
+The n8n/Ollama services and configured connections must be running for intake
+and status delivery; the static FTP site alone cannot process requests.
+
+Acceptance details and test boundaries: [Feedback 08](https://trello.com/c/ENCDRAVS).
+Submission preparation: [Feedback 09](https://trello.com/c/VCJgdf6R).
+The historical snapshots below remain dated evidence rather than claims that
+the current working tree, GitHub and both deployments are identical.
+
+## Current submission audit — 2026-12-01
+
+[Version, export and live evidence](docs/feedback09-abgabenachweis-2026-12-01.txt) and
+[SHA-256 live-file manifest](docs/feedback09-live-manifest.json).
+All 193 public allowlisted files returned HTTP 200 and matched the prepared package:
+40 byte-identical, 153 differing only in CRLF/LF line endings. Initial regression baseline: 221/221 passed; final regression: 223/223 passed.
+Current n8n 2.45.4, container Node v26.12.1, Docker 29.9.2, Compose v5.6.1,
+host Node v24.18.0, Git 2.53.0.windows.1, Firebase SDK 12.15.0 and Ollama 0.32.11.
+The configured and installed model remains qwen3:4b-instruct; digest is in the evidence.
+
+**Targeted corrections completed on 2026-12-01:** the active Collector now stores
+issueType for all three supported classifications, matching the export. The former
+personal mailbox was removed from OWN_MAILBOXES in both live and exported filters;
+only the configured Collector mailbox remains. Additional own service mailboxes
+may be configured there if needed; ordinary personal accounts should not be listed.
+Automatic-reply/header and Gmail-alias protection remains covered by tests.
+
+Project regression: 223/223 passed. The two affected Code nodes were tested with
+synthetic inputs against both the candidate and the actual published definition:
+51/51 passed in each run, without sending mail or writing test tickets.
+Published Collector version: de31036e-734a-40ba-a36d-1776e89d4be6; only the filter
+and ticket-finalization nodes changed. Connections, settings and status workflow
+were verified unchanged; n8n health returned HTTP 200 after restart.
+The targeted export marker scan now has zero hits; this is not a universal secret scan.
+
+Parameter review and a fresh isolated import/roundtrip of both exports are complete:
+97 Collector / 16 status nodes, exact node/connection/settings match, inactive,
+zero credentials and zero executions. The finalizer matched in 72 cases; configured
+status-cursor behavior matched in three cases. Live rules match the repository;
+compilation and 22 synthetic access-policy tests passed.
+
+**Collector edit finding resolved — 2026-12-01:** a bounded edit path is now live.
+Title, description, deadline, priority, category, assignees and subtasks can be edited;
+creator, source, issueType, original-mail fields and all other metadata are immutable.
+Status changes still require a matching new event in the same atomic batch.
+The downloaded published rules match the local source and pass 132 acceptance
+cases plus two explicit characterizations of the existing list-entry validation gap
+(135 Node tests including the parent). The 223 project regressions and 22 access
+policy tests pass. No production test tickets or status mails were created.
+See [write-test evidence](docs/feedback09-edit-rules-result.json),
+[reproduction instructions](tests/firestore/README.txt) and the
+[remaining rule assessment](docs/feedback09-regelpruefung-2026-12-01.json).
+Per-entry list validation and semantic date checks remain separate hardening;
+the shared guest/member demo access model is unchanged.
+Submission remains open for final acceptance and release coordination. No fresh
+end-to-end delivery or final submission is claimed. Historical acceptance and deferred Safari/device
+tests remain separate. See the dated evidence for the earlier findings and resolution.
+
+## Historical project mailbox update — 2026-11-23
+
+The request form and current workflow exports use **jissuecollector@gmail.com**,
+with display name **Join Issue Collector**. The regular Collector and status-mail
+workflow now use its separate Gmail connection. The former inbox is no longer
+polled by these two workflows; no automatic forwarding has been configured.
+
+The new connection, labels and inbox filter passed a read-only n8n check.
+The hosted-form intake and confirmation test passed on 2026-11-23:
+`Feedback04-Join-Endtest-2311-H` was processed in execution 6323, filed as
+completed in Gmail and acknowledged in the intended sender inbox at 17:31
+Europe/Berlin. The matching ticket ID is visible in the recipient screenshot.
+This confirms intake and acknowledgement from the new mailbox; a new Board
+status-change delivery test is not established by this intake test. Safari
+remains deferred.
+
+The updated frontend is prepared in `hosting-dist`. Building this directory does
+not publish it: upload its contents to the FTP web root, or deploy Firebase
+Hosting separately, before relying on the public form's new recipient.
+The workflow exports remain inactive and exclude credentials, saved cursors and
+private execution data. Select the new Gmail connection on every Gmail node;
+retain and configure the Firebase, review-label and status-start placeholders.
 
 ## Submission snapshot — 2026-11-22
 
@@ -545,16 +649,19 @@ This README example has not yet been used for a complete fresh-install acceptanc
 4. Import `n8n/issue-collector-workflow.json` through **Import from File** into an
    inactive workflow. Reassign credentials on every Gmail, Firestore HTTP and
    Ollama node, including failure/retry branches; exports contain no usable secrets.
-5. Replace every `YOUR_FIREBASE_PROJECT` with the target project ID. Replace
-   `collector@example.com` throughout with the collector address, including the
-   Gmail search, own-mail filter and identity expressions. Set the same recipient
-   in components/js/email-mask.js when using a different collector.
+5. Replace every `YOUR_FIREBASE_PROJECT` with the target project ID. The project
+   mailbox is `jissuecollector@gmail.com` (display name **Join Issue Collector**).
+   For another installation, replace this address throughout the Collector export,
+   including the Gmail search and both identity expressions, and update
+   `components/js/email-mask.js` and the delivery hint in `email-mask.html`.
 6. Create Gmail labels `zu bearbeiten` and `erledigt`. Replace each
    `YOUR_REVIEW_LABEL_ID` with the actual ID of `zu bearbeiten`, not its display
    name. Check the workflow's name-based lookup for `erledigt` in the same account.
-7. Keep Gmail Trigger's full response (`Simplify` off), one-minute polling and
-   `in:inbox -from:YOUR_COLLECTOR_ADDRESS` search. Retain the downstream automatic
-   mail filter, global limit 10 and `Europe/Berlin` day calculation.
+7. Keep Gmail Trigger's full response (`Simplify` off) and one-minute polling.
+   The export uses `in:inbox to:jissuecollector@gmail.com -from:jissuecollector@gmail.com -from:no-reply@google.com -from:no-reply@accounts.google.com`.
+   This excludes own messages and Google account notices; it is not a complete
+   spam or system-mail filter. Retain the downstream automatic-mail filter,
+   global limit 10 and `Europe/Berlin` day calculation.
 8. Test connections and a uniquely named mail before publishing/activating the
    workflow. Disable duplicate/test listeners on the same inbox. Automatic polling
    only works while n8n is running and the workflow is published/active.
@@ -618,7 +725,7 @@ Before activation, configure these values throughout the imported workflow:
 | `YOUR_MESSAGE_ID_DOMAIN` | A domain for your installation's Message-ID, such as its Hosting domain, without scheme or path. |
 | `YOUR_STATUS_START_UTC` | UTC cutoff in `Neue Statusereignisse`, for example the actual activation time from `(Get-Date).ToUniversalTime().ToString('o')`. Set it before creating the test event. |
 | Firestore OAuth2 credential | Assign to the five Firestore HTTP nodes listed below. |
-| Gmail OAuth2 credential | Assign to `Statusnachricht senden`; this account sends the notifications. |
+| Gmail OAuth2 credential | Assign the connection for `jissuecollector@gmail.com` to `Statusnachricht senden`; this account sends the notifications. |
 
 The workflow has five Firestore HTTP nodes: `Statusereignisse lesen`,
 `Versand reservieren`, `Versand speichern`, `Fehlgeschlagene Zustellungen lesen`
@@ -940,7 +1047,7 @@ identify each run.
    message, for example: `When I open the Board, the task list stays empty.
    Please investigate. There is no deadline.` Keep the example free of private data.
 3. Select **Send request**. This only opens a draft; it does not submit a ticket.
-   Verify recipient `ai.viralreelcreator@gmail.com`, subject and complete message,
+   Verify recipient `jissuecollector@gmail.com`, subject and complete message,
    including the appended name and email. For another installation, use its
    configured collector. Send the draft once from the matching sender account.
    If Outlook opens instead of Gmail, configure the browser/OS mail handler;
@@ -1069,3 +1176,61 @@ HTTP 404. Browser checks passed for Welcome, the stakeholder page and daily
 usage, request-form validation, guest login, Summary, Board navigation and
 opening/closing an existing ticket. No tickets were changed and no mail was sent.
 This is a Hosting smoke test, not a complete Collector or fresh-install acceptance.
+
+### Gmail account selection when opening a request draft (2026-11-23)
+
+The request form opens a `mailto:` draft addressed to `jissuecollector@gmail.com`.
+The email entered in the form is included in the message body; it does not select
+or authenticate the sending account. The local, FTP and Firebase-hosted form code
+was checked: none selects the legacy account as sender. Chrome's registered Gmail
+handler has no explicit account selector, so the Google browser session determines
+which Gmail account opens the draft.
+
+Observed failure: requests `Feedback04-Final-2311-E` and
+`Feedback04-Join-Endtest-2311-G` were sent from the legacy project account despite
+the personal address appearing in the body. Both arrived in SPAM. The legacy
+account was also excluded by the Collector's own-mail filter at that time.
+As of 2026-12-01, only the current project mailbox is excluded; the obsolete
+address has been removed. Browser account selection still needs a separate check.
+
+Resolution: sign out of all Google accounts in the browser, sign in first with
+the intended sending account, then add other accounts. The user's screenshot
+confirmed that the intended account was marked **Standard**. The currently displayed account can
+still be another account; the Standard marker and the actual sending account are
+separate checks.
+
+Before each form test:
+
+1. Open the published Join form and create a fresh draft.
+2. Check the actual Gmail sending account, not the address in the message body.
+3. Check recipient, subject and body, then click Send in Gmail. The Join button
+   only opens the draft and does not send the request.
+4. If no ticket appears, first inspect the sent message's From header and the
+   receiving mailbox's SPAM/INBOX labels before diagnosing n8n or Firebase.
+
+Evidence boundary: direct Gmail test `Feedback04-Final-2311-F` passed ticket
+creation, confirmation delivery (recipient screenshot at 17:00), archive and
+same-message duplicate handling. The new Standard-account setting is visually
+confirmed. The subsequent hosted-form submission
+`Feedback04-Join-Endtest-2311-H` passed in execution 6323: one validated ticket,
+Gmail filing and acknowledgement received at 17:31 Europe/Berlin. The user
+provided matching filing and recipient screenshots. Duplicate handling was
+checked using F on the same current Collector version, not by resending H.
+Safari remains deferred; this finding does not extend browser coverage.
+
+### Ticket description contract (verified 2026-12-01)
+
+Email tickets store the validated classifier description followed by two line breaks
+and `Dieses Ticket wurde KI-generiert.`. The complete original message remains in
+`emailBody`; it does not replace the classified description. The separate
+`Ai-generated ticket` indicator in the dialog remains unchanged. This follows the
+IC-04 acceptance dated 2026-11-22 and the Design-08 indicator acceptance.
+Existing tickets are not migrated by this workflow alignment.
+
+### Versioned submission snapshot — 2026-12-01
+
+The reviewed Git snapshot includes the approved UI fixes, Collector changes,
+restricted imported-ticket editing and the Feedback 09 evidence files. Local
+Feedback 07 preview pages are excluded. The resulting commit ID and verified
+remote revision are recorded on the Feedback 09 Trello card. Final submission
+and the agreed review period remain separate pending steps.

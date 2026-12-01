@@ -1,0 +1,18 @@
+[
+  {
+    "workflow": "collector",
+    "nodes": 97,
+    "roundtripExact": true,
+    "active": false,
+    "activeVersion": null,
+    "executions": 0
+  },
+  {
+    "workflow": "status",
+    "nodes": 16,
+    "roundtripExact": true,
+    "active": false,
+    "activeVersion": null,
+    "executions": 0
+  }
+]

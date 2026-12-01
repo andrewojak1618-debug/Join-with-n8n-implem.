@@ -233,6 +233,16 @@
   }
 
   body[data-page="add-task"] {
+    & .add-task-field__error {
+      position: static;
+      height: auto;
+      overflow: visible;
+    }
+
+    & .add-task-field__error:empty {
+      display: none;
+    }
+
     & .add-task-content {
       padding: 60px 16px calc(var(--app-bottom-nav-height) + 100px);
     }

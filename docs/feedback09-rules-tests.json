@@ -1,0 +1,90 @@
+[
+  {
+    "name": "anonymous HTTP task read",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "anonymous HTTP contact read",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "anonymous HTTP task delete",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "anonymous HTTP private reservation read",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "anonymous HTTP delivery write",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "member task read",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "member contact read",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "member task delete",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "member private reservation read",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "member delivery write",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "guest task read",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "guest contact read",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "guest task delete",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "guest private reservation read",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "guest delivery write",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "own profile read",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "other profile read",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "profile delete denied",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "event update denied",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "event delete denied",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "quota listing denied",
+    "state": "SUCCESS"
+  },
+  {
+    "name": "quota writing denied",
+    "state": "SUCCESS"
+  }
+]

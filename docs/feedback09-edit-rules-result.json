@@ -1,0 +1,709 @@
+{
+  "date": "2026-12-01",
+  "scope": "Existing source=email task updates; member and anonymous Firebase guest in the shared demo board",
+  "environment": {
+    "project": "demo-join-feedback09",
+    "host": "127.0.0.1:8787",
+    "emulator": "1.22.0",
+    "java": "Eclipse Temurin 21",
+    "rulesUnitTesting": "6.0.0",
+    "firebaseTestSDK": "13.4.0"
+  },
+  "productionRuleset": "projects/join-n8n-andre-2026/rulesets/809a8c2d-265b-4e36-9c67-2f5379b3a561",
+  "sha256": "226ebcf32f65291e701b113ef60d74073a2d48c4066e24d1209781a2e2aca32b",
+  "sourceMatches": true,
+  "nodeTestSummary": {
+    "tests": 135,
+    "passed": 135,
+    "failed": 0,
+    "childCases": 134,
+    "acceptanceCases": 132,
+    "knownLimitationCharacterizations": 2
+  },
+  "cases": [
+    {
+      "name": "member can edit title",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member can edit description",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member can edit priority",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member can edit category",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member can edit deadline",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member can edit assignees",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member can edit subtasks",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member can edit all fields",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member supports legacy missing issueType",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member supports timestamp createdAt",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot alter source",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove source",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot alter issueType",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove issueType",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot alter creator",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove creator",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot alter senderEmail",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove senderEmail",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot alter senderName",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove senderName",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot alter emailBody",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove emailBody",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot alter emailSubject",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove emailSubject",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot alter gmailMessageId",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove gmailMessageId",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot alter mailMessageId",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove mailMessageId",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot alter deduplicationKey",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove deduplicationKey",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot alter createdAt",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove createdAt",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects empty title",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects long title",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects long description",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects numeric description",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects invalid priority",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects invalid category",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects invalid deadline type",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects unknown field",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects event pointer",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects missing required title",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects assignee scalar",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects assignee oversized",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects subtask scalar",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects subtask oversized",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects spoofed update time",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot remove an existing deadline",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member preserves null deadline",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member supports maximum lists",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member documents existing per-entry validation gap",
+      "result": "PASS",
+      "kind": "known limitation characterization"
+    },
+    {
+      "name": "member cannot convert imported metadata into manual task",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot change unknown stored metadata",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member can preserve unknown stored metadata",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot create an email ticket",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member moves with a paired immutable event",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects status without event",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects status with incorrect event",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects event with forged creator",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects orphan status event",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot reuse a stored event",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot forge source during a status move",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot write issue-collector-daily-limits",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot write issue-collector-mails",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member cannot write issue-collector-status-deliveries",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "member rejects status plus title edit",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest can edit title",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest can edit description",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest can edit priority",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest can edit category",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest can edit deadline",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest can edit assignees",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest can edit subtasks",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest can edit all fields",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest supports legacy missing issueType",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest supports timestamp createdAt",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot alter source",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove source",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot alter issueType",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove issueType",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot alter creator",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove creator",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot alter senderEmail",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove senderEmail",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot alter senderName",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove senderName",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot alter emailBody",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove emailBody",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot alter emailSubject",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove emailSubject",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot alter gmailMessageId",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove gmailMessageId",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot alter mailMessageId",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove mailMessageId",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot alter deduplicationKey",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove deduplicationKey",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot alter createdAt",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove createdAt",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects empty title",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects long title",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects long description",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects numeric description",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects invalid priority",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects invalid category",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects invalid deadline type",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects unknown field",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects event pointer",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects missing required title",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects assignee scalar",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects assignee oversized",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects subtask scalar",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects subtask oversized",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects spoofed update time",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot remove an existing deadline",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest preserves null deadline",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest supports maximum lists",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest documents existing per-entry validation gap",
+      "result": "PASS",
+      "kind": "known limitation characterization"
+    },
+    {
+      "name": "guest cannot convert imported metadata into manual task",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot change unknown stored metadata",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest can preserve unknown stored metadata",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot create an email ticket",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest moves with a paired immutable event",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects status without event",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects status with incorrect event",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects event with forged creator",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects orphan status event",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot reuse a stored event",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot forge source during a status move",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot write issue-collector-daily-limits",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot write issue-collector-mails",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest cannot write issue-collector-status-deliveries",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "guest rejects status plus title edit",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "unauthenticated edit denied",
+      "result": "PASS",
+      "kind": "acceptance"
+    },
+    {
+      "name": "manual member creation and edit still work",
+      "result": "PASS",
+      "kind": "acceptance"
+    }
+  ],
+  "otherChecks": {
+    "regression": "223/223",
+    "accessPolicy": "22/22",
+    "firebaseCompiler": "no issues"
+  },
+  "productionDataWrites": 0,
+  "mailsSent": 0,
+  "limitations": [
+    "Per-entry list keys/types/text bounds remain unvalidated; two explicit characterization tests demonstrate this. Lists remain capped at 50 entries.",
+    "dueDate retains the existing length/type check; semantic calendar validation is not added.",
+    "Shared Firebase-authenticated members and anonymous guests have the same collaborative board access; no tenant isolation is claimed.",
+    "Existing imported descriptions above 1000 characters must be shortened before ordinary editing; source emailBody is preserved.",
+    "No fresh UI save or full mail-delivery run; actual writes were against the isolated emulator using downloaded published rules."
+  ]
+}

@@ -1,11 +1,12 @@
 .summary-shell {
   --app-topbar-height: 96px;
   --app-bottom-nav-height: 0px;
+  --app-sidebar-width: 232px;
 
   min-height: 100vh;
   display: grid;
-  grid-template-columns: 232px minmax(0, 1fr);
-  background: var(--color-background-soft);
+  grid-template-columns: var(--app-sidebar-width) minmax(0, 1fr);
+  background: var(--color-white);
   color: var(--color-text-main);
 }
 
@@ -303,6 +304,15 @@ body[data-page="legal-notice"] .summary-help {
   grid-template-rows: var(--app-topbar-height) 1fr;
 }
 
+/* Preserve the 1440px desktop geometry; only the surrounding shell grows. */
+@media (min-width: 1440px) {
+  .summary-shell:has(> .summary-topbar) > .summary-main {
+    width: calc(var(--content-max-width) - var(--app-sidebar-width));
+    max-width: 100%;
+    justify-self: start;
+  }
+}
+
 .summary-shell > .summary-topbar {
   grid-column: 1 / -1;
   background: #1268ff;
@@ -341,6 +351,24 @@ body[data-page="legal-notice"] .summary-help {
   }
 
   .summary-topbar + .summary-sidebar .summary-nav { width: 186px; margin-inline: auto; }
+  .summary-topbar + .summary-sidebar .summary-sidebar__footer a {
+    color: #42526e;
+  }
+
+  .summary-topbar + .summary-sidebar .summary-sidebar__footer a:is(:hover, :focus-visible) {
+    color: #1268ff;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .summary-topbar + .summary-sidebar .summary-sidebar__footer a:focus-visible {
+    outline: 2px solid #1268ff;
+    outline-offset: 4px;
+  }
+
+  .summary-topbar + .summary-sidebar .summary-sidebar__footer .summary-nav__item--active {
+    background: #d2e3ff;
+  }
   .summary-topbar + .summary-sidebar .summary-nav__item {
     color: #42526e;
     border-radius: 8px;

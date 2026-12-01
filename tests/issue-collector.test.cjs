@@ -65,6 +65,17 @@ test('tenth ticket is atomic, deduplicated and preserves original mail fields', 
   assert.equal(writes[2].currentDocument.updateTime, 'mail-version');
 });
 
+test('stored description uses the classified request and preserves the original email separately', () => {
+  const mail = validMail();
+  mail.emailBody = 'Login unavailable. Original wording, details and signature.';
+  mail.ticket.description = 'Die Anmeldung ist nicht verfügbar.';
+  const output = runCode('Ticketabschluss vorbereiten', [counter()], { 'Ticketdaten gültig?': [mail] });
+  const fields = output[0].json.commit.writes[0].update.fields;
+  assert.equal(fields.description.stringValue, 'Die Anmeldung ist nicht verfügbar.\n\nDieses Ticket wurde KI-generiert.');
+  assert.equal(fields.emailBody.stringValue, mail.emailBody);
+  assert.equal(fields.source.stringValue, 'email');
+});
+
 test('quota gate blocks the eleventh mail before the AI call', () => {
   const condition = node('Tageskontingent frei?').parameters.conditions.conditions[0].leftValue;
   const expression = condition.replace(/^=\{\{\s*/, '').replace(/\s*\}\}$/, '');
@@ -221,4 +232,41 @@ test('insufficient requests retain the invalid-data release and review path', ()
   assert.equal(writes[1].update.fields.status.stringValue, 'manual_review');
   assert.equal(writes[1].update.fields.quotaState.stringValue, 'released');
   assert.throws(() => runCode('Tagesplatz-Freigabe vorbereiten', [counter(0, 1)], { 'Freigabedaten bereitstellen': [failure] }));
+});
+
+/** Checks status-only evidence even if a classifier incorrectly marks it actionable. */
+test('status-only notification cannot become a ticket', () => {
+  for (const quote of ['Ihr Ticket hat jetzt den Status „Offen“.', 'Ticket hat den Status „Offen“ erhalten.', 'Dein Ticket ist erledigt.']) {
+    const mail = validMail();
+    mail.emailBody = quote;
+    mail.ticket.sourceQuote = quote;
+    assert.equal(runCode('Ticketdaten prüfen', [mail])[0].json.validation.valid, false);
+  }
+});
+
+
+/** Preserves new work and questions accompanying a status notification. */
+test('new request or question remains actionable beside status text', () => {
+  for (const quote of ['Warum ist mein Ticket noch offen? Bitte prüfen Sie den Bearbeitungsstand.', 'Bitte ergänzen Sie eine Suchfunktion in der Kontaktübersicht.']) {
+    const mail = validMail();
+    mail.emailBody = 'Ihr Ticket hat jetzt den Status „Offen“. ' + quote;
+    mail.ticket.sourceQuote = quote;
+    assert.equal(runCode('Ticketdaten prüfen', [mail])[0].json.validation.valid, true);
+  }
+});
+
+
+/** Preserves classification independently of the board category. */
+test('ticket commit stores all supported issue types without changing their category', () => {
+  for (const [issueType, category] of [['bug', 'technical-task'], ['feature', 'user-story'], ['technical-task', 'technical-task']]) {
+    const mail = validMail();
+    Object.assign(mail.ticket, { issueType, category });
+    const checked = runCode('Ticketdaten prüfen', [mail])[0].json;
+    assert.equal(checked.validation.valid, true);
+    const [result] = runCode('Ticketabschluss vorbereiten', [counter()], { 'Ticketdaten gültig?': [checked] });
+    const fields = result.json.commit.writes[0].update.fields;
+    assert.equal(fields.issueType.stringValue, issueType);
+    assert.equal(fields.category.stringValue, category);
+    checkSavedMail(fields, mail);
+  }
 });

@@ -47,7 +47,7 @@ test("draft keeps recipient, special characters, line breaks and sender details"
   setup.context.openRequestDraft({ preventDefault() {}, currentTarget: setup.form });
   const draft = new URL(setup.window.location.href);
   assert.equal(draft.protocol, "mailto:");
-  assert.equal(draft.pathname, "ai.viralreelcreator@gmail.com");
+  assert.equal(draft.pathname, "jissuecollector@gmail.com");
   assert.equal(draft.searchParams.get("subject"), values.subject.trim());
   assert.equal(draft.searchParams.get("body"), `${values.message}\r\n\r\nAnfrageweg Test\r\nrequest-preview@example.test`);
 });

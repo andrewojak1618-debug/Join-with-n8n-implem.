@@ -1,3 +1,14 @@
+HISTORISCHES DOKUMENT – NICHT DER AKTUELLE PROJEKTSTATUS
+
+Wiederhergestellt und als historisch gekennzeichnet am 23.11.2026.
+Der folgende Text bewahrt den Planungsstand vom 31.10.2026 unverändert.
+Offene Entscheidungen, Checklisten und damalige Arbeitsanweisungen gelten hier
+als historische Aufzeichnung; sie beschreiben weder den aktuellen Stand noch
+zusätzliche aktuelle Anforderungen. Aktuelle Umsetzung und geprüfte Ergebnisse
+sind der README und den zugehörigen Trello-Karten zu entnehmen.
+
+--- Beginn des historischen Originaldokuments ---
+
 IC-01 – Anforderungen und offene Entscheidungen klären
 Stand: 31.10.2026 | Labels: UX, Dokumentation | Zeitrahmen: 1 Stunde
 Status: In Arbeit – fachlicher Vorschlag, Anbieterentscheidungen offen

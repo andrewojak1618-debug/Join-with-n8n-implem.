@@ -1,0 +1,46 @@
+{
+  "score": 3,
+  "summary": "Der blockierte Collector-Bearbeitungspfad ist behoben, veröffentlicht und mit positiven/negativen Schreibtests geprüft. Begrenzter Prototyp für das bestehende gemeinsame Demo-Board, keine private Mandantenlösung.",
+  "findings": [
+    {
+      "check": "Storage Abuse / Type Safety",
+      "severity": "minor",
+      "issue": "Listen sind auf 50 Einträge begrenzt, ihre inneren Schlüssel/Typen/Textlängen bleiben wie bisher ungeprüft. dueDate hat nur Typ-/Längenprüfung. Die Lücke wird durch explizite Emulator-Charakterisierungstests belegt.",
+      "recommendation": "Separate serverseitige Detailvalidierung bzw. geeignetes Datenmodell planen. Die versuchte vollständige 50+50-Einzelvalidierung überschritt das Firestore-Limit von 1000 Ausdrücken und wurde nicht veröffentlicht."
+    },
+    {
+      "check": "Field-Level vs. Identity-Level Security",
+      "severity": "moderate",
+      "issue": "Das vereinbarte gemeinsame Demo-Board erlaubt auch authentifizierten anonymen Gästen Zugriff auf Aufgaben samt Mailinhalten. Die neue Regel schützt Herkunft und Ersteller, bietet aber keine Mandantenisolation.",
+      "recommendation": "Gemeinsamen Demo-Kontext beibehalten; vor einer privaten produktiven Nutzung Identitäts-/Rollenmodell und Datentrennung gesondert prüfen."
+    }
+  ],
+  "resolved": [
+    {
+      "check": "Business Logic vs. Rules / Update Bypass",
+      "resolution": "Eigener source=email-Edit-Pfad mit Feld-Whitelist, Feldgrenzen, unveränderlichen Metadaten und Serverzeit. Der manuelle Update-Zweig ist für vorhandene E-Mail-Tickets ausgeschlossen, auch gegen Entfernen der Herkunftsfelder. Statuswechsel bleiben atomar mit passendem neuem Ereignis."
+    }
+  ],
+  "verification": {
+    "regression": "223/223",
+    "accessPolicy": "22/22",
+    "firebaseCompiler": "no issues"
+  },
+  "writeTests": {
+    "tests": 135,
+    "passed": 135,
+    "failed": 0,
+    "childCases": 134,
+    "acceptanceCases": 132,
+    "knownLimitationCharacterizations": 2
+  },
+  "productionRuleset": "projects/join-n8n-andre-2026/rulesets/809a8c2d-265b-4e36-9c67-2f5379b3a561",
+  "sourceMatches": true,
+  "scopeLimitations": [
+    "Per-entry list keys/types/text bounds remain unvalidated; two explicit characterization tests demonstrate this. Lists remain capped at 50 entries.",
+    "dueDate retains the existing length/type check; semantic calendar validation is not added.",
+    "Shared Firebase-authenticated members and anonymous guests have the same collaborative board access; no tenant isolation is claimed.",
+    "Existing imported descriptions above 1000 characters must be shortened before ordinary editing; source emailBody is preserved.",
+    "No fresh UI save or full mail-delivery run; actual writes were against the isolated emulator using downloaded published rules."
+  ]
+}

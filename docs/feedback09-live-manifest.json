@@ -1,0 +1,1353 @@
+[
+  {
+    "file": "addTask.html",
+    "status": 200,
+    "local": "a05735c6dc44ca8dc56f0ed689568cbe4f9bd59c97577b8c0b32f73990bd5b19",
+    "remote": "a05735c6dc44ca8dc56f0ed689568cbe4f9bd59c97577b8c0b32f73990bd5b19",
+    "normalizedEqual": true
+  },
+  {
+    "file": "base.css",
+    "status": 200,
+    "local": "40d747cf834e545ddf23cf4a00708abcfb199da84f7c6252ea1ce3e794c8abd3",
+    "remote": "50af2e0e160c29634858daabf0523125ac03014eefd56e790271887f1815b74d",
+    "normalizedEqual": true
+  },
+  {
+    "file": "board.html",
+    "status": 200,
+    "local": "37c3add7fdfbc1c5b4915b20a072c78666fa4014fca81958785283361dd34032",
+    "remote": "37c3add7fdfbc1c5b4915b20a072c78666fa4014fca81958785283361dd34032",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/fonts/inter-LICENSE.txt",
+    "status": 200,
+    "local": "5dd548d31a85f756e01d63e00d7faf1e324103ed3e9102fcbbabf2cc2db6dd39",
+    "remote": "5dd548d31a85f756e01d63e00d7faf1e324103ed3e9102fcbbabf2cc2db6dd39",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/fonts/inter-medium.ttf",
+    "status": 200,
+    "local": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+    "remote": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+    "normalizedEqual": false
+  },
+  {
+    "file": "components/assets/fonts/inter-regular.ttf",
+    "status": 200,
+    "local": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+    "remote": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+    "normalizedEqual": false
+  },
+  {
+    "file": "components/assets/fonts/open-sans-bold.ttf",
+    "status": 200,
+    "local": "75367e6da7d914eaed87883ba51b2a2b5816b5cdbb39f96ec5c81a5b032bfd5a",
+    "remote": "75367e6da7d914eaed87883ba51b2a2b5816b5cdbb39f96ec5c81a5b032bfd5a",
+    "normalizedEqual": false
+  },
+  {
+    "file": "components/assets/fonts/open-sans-latin-400.woff2",
+    "status": 200,
+    "local": "0e44026ad31376af1b56593cd4acb4f353f8e8789c51759e18f64578e4ef296a",
+    "remote": "0e44026ad31376af1b56593cd4acb4f353f8e8789c51759e18f64578e4ef296a",
+    "normalizedEqual": false
+  },
+  {
+    "file": "components/assets/fonts/open-sans-LICENSE.txt",
+    "status": 200,
+    "local": "9e7f12fafee50a9b4f7b3004c0fa58990805620d9debb0daf7f75de0d3ad5548",
+    "remote": "9e7f12fafee50a9b4f7b3004c0fa58990805620d9debb0daf7f75de0d3ad5548",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/add_task_icons.svg",
+    "status": 200,
+    "local": "5f9a46afd5b93f9719ebeacd7aaa5ccf5c35937d585bf6e678e2733dc3d0c33e",
+    "remote": "bd477866d251578d5d80278bf4ab417344a22072351ce15bce8ab75d92a5fc2b",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/add.svg",
+    "status": 200,
+    "local": "7e48e85e2367d3c388881684bb21253b1f9b7d02e14ab76f659106e216f923a8",
+    "remote": "fe329e43ec18f69a8d9d009771385385f3f44186bdd2b41fc3b44766442dc52b",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/arrow_downward.svg",
+    "status": 200,
+    "local": "fe8338dc6dd25728c1a7666fcf5f6659505eebde309a111eb6f0fbca17761d8b",
+    "remote": "6c5aecc06a1825e95c3f1be18240ae3beeb8577dc7b8848c1ba793276d7c1228",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/arrow_drop_task.svg",
+    "status": 200,
+    "local": "7d55b7bf35f0d02e5e0d88771eb07f481a67819a52e2628320be00b187f65dc2",
+    "remote": "d3703d160489d88b7c3ffb5ccf6aa4741b3ccf44d4c7113e5b39f1d05936e834",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/arrow_left_contact_detail.svg",
+    "status": 200,
+    "local": "5265f18fa8b5947c6b60c1f92e30ad8b1e59249e8a27b57ff297bb1f01e02c73",
+    "remote": "1e11621f155f67571d6d4e80cd255a8c48ccc4c02e0027479331fd8a4d522614",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/arrow_upward.svg",
+    "status": 200,
+    "local": "766c64946f7ccb697fb63abf1938c6289f38b894ff995cb2e6a2c7c3e13e96e6",
+    "remote": "6eaf65239264cdda09d21c68f6a14fa4cd04d3f6d84efc9955e2b11dfde43a75",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/board_icons.svg",
+    "status": 200,
+    "local": "8d47eb00523b2e37b689aa520c6f1ed401a385e6ddbf4f1b54aff41daa1b8fe5",
+    "remote": "aac887f89896bce5466fa30b0e41d774eac7d22a0d1072a396129222f1073f14",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/call.svg",
+    "status": 200,
+    "local": "a18bfa05cc7967eab766cdfaffd9380b08f711099284fb4c8dea9625883301bc",
+    "remote": "44b930ca4304d000a8d6c09981ec8843d837dd64b01902905af39466fd74aa5f",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/cancel_icon.svg",
+    "status": 200,
+    "local": "7f555e48e1e71d63de2cc4e19b5c0e203e49d0441b0de2f97a201217f3c6d025",
+    "remote": "8aa484170f3fc6ae82b296208e96afbeffaaeeb86465435f4988775463b0c1a7",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/change_task_mobile.svg",
+    "status": 200,
+    "local": "d54c76e58464642bb6319b66a3055085c4b59bffc32e8f7489919ae7e5027e07",
+    "remote": "57f95cc5fc26a750152b799a4151636753dbb5cce2bf5686552250d213de0944",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/check_done_icons_white.svg",
+    "status": 200,
+    "local": "107f4251d4b7e33c2396e130f593090741f64da1f69e96c5631d8e11cf30be2b",
+    "remote": "f08c8369c77a4ac4543c97b4888c1f03c801aceba4620fc0efeab9ac4025a31a",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/check_done_icons.svg",
+    "status": 200,
+    "local": "d7268e36a3c033ee3350e1757d0aa162aec8c021e831cc664dda51871c0e7d2b",
+    "remote": "861b3e891df4eb34ae90665b29e3cc01da56c0126db4e87e436fd9e9a02244cf",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/check_edit_subtask.svg",
+    "status": 200,
+    "local": "39e44df8680970b0ea6151c65b82511090cb74d0073664f906b62566a3993a14",
+    "remote": "0a037d9b33e2bd7edb1699c02ccec77aaf2e10d20787307b24a5d763caa313fb",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/check_icon.svg",
+    "status": 200,
+    "local": "4bc71974d31681aeb4981d43ee67c66c44b68a43b95659b3f4b98b1f13782740",
+    "remote": "aa7334f6e4cb4b9a3ebee76215597a640a267221e67b4b0dfdb6682590ceffa4",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/check.svg",
+    "status": 200,
+    "local": "f659fdf80e30c054dd8d277f581edfdf44805110672124786eb44237936340ee",
+    "remote": "77930b26fcdec7a0da83bbbe0497c7ec1d6bc1912c366f764efb0610456cac54",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/contacts_icons.svg",
+    "status": 200,
+    "local": "1d0eaf631363001be9abe72a47c6751c42d0c4baa6366d9092752c9d322b9d88",
+    "remote": "4c2fa912aa80d70f25f866ce71b5c5792046aef56d9df4adf58d1aadfc266ddc",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/delete.svg",
+    "status": 200,
+    "local": "59e07e5b459f9ef5c585a4be3868969a77a186a3e4b8223484294aabaa09d5b1",
+    "remote": "b936dffcad6e934bc9e66430cfdbdab2e5673bc8df539086fb8bec7d27e68530",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/edit_contact_detail_view.svg",
+    "status": 200,
+    "local": "8e390a568825dd31c5478143bbc71340138d75954bd1e982887be4ddd41a69bc",
+    "remote": "52014b8a3dcd2a3396194570e144c2ebec5b8fd9660497de13730f3411502a01",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/edit.svg",
+    "status": 200,
+    "local": "00bcf253a3d3625df6f8faf951049265f244d501059a138338f4f520e1f049ba",
+    "remote": "64f81b2bd454af2e571df498bd7e9482cfd131e8ef3baab41370764ce0673ae3",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/event_icons.svg",
+    "status": 200,
+    "local": "44d8507d8122f82cae820548fa4c69fcc3e81d0adacff5dff7b39d3aecbf3042",
+    "remote": "6a1bb28d7af540d3c8016ff52351de84f6fe9582817560e7b1a6d3abb5d49462",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/event.svg",
+    "status": 200,
+    "local": "740c7dc6365196b3c776892c67721e945cb9ce16bc642c95850cc41fa759bb39",
+    "remote": "3898b3bcc48ab2c15020e78e249ee52070f31ec9fdc42bc076745fa03dc9ac82",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/favicon_white.png",
+    "status": 200,
+    "local": "6816b774ffc97ecefe43dbebe7d4c84cc2232ed44a98f717e3a2d19c85bcc0ea",
+    "remote": "6816b774ffc97ecefe43dbebe7d4c84cc2232ed44a98f717e3a2d19c85bcc0ea",
+    "normalizedEqual": false
+  },
+  {
+    "file": "components/assets/img/icons/globe_icon.svg",
+    "status": 200,
+    "local": "b49bf6a0d2c7070f035ac29261a53e886a3bc56efb411908e2217e832719afd9",
+    "remote": "b49bf6a0d2c7070f035ac29261a53e886a3bc56efb411908e2217e832719afd9",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/green_arrow_down.svg",
+    "status": 200,
+    "local": "29c88d24b5c73a66b76560a1184a4cbf0f42e7fba20396cb041016cbb1752bdd",
+    "remote": "711c333e6c82a8111f399c16299b3b4a2e715607bd36e9ea2359bb6a1d689952",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/help.svg",
+    "status": 200,
+    "local": "30fdc61ad9b3024cd87cd4d27e0592f5d1f0515d024db86a7de341e7de41f7d4",
+    "remote": "88b66d7cf018b7bf6adce37b1b34cbd20837a61bbbb2d58140bb35ca26bd25c6",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/Join logo vector.svg",
+    "status": 200,
+    "local": "80b8f110f5847e28db2a91ebe178eb33633e543bf0da5f7ce8c56b63ceef9817",
+    "remote": "3694a5e0bd395d4f14f3335120040970d93957a660a6872000570b304ea64e6a",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/join-request.svg",
+    "status": 200,
+    "local": "f55c8f24d27f6c9cfd6eb06a84b481bc815ca391d8269c09df58b64034696774",
+    "remote": "841764306d4c66cead18eb8bfa0a2f2165551f63570dc6cc8f0ebb350d32df19",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/join-signup.svg",
+    "status": 200,
+    "local": "24a616d3974cd2975eb49d0c7d8f729e9b8f10192ed08b8a1a47b587080b25e9",
+    "remote": "500ec7488f77fa84de6f6109e90598fcc6b83a66ec791ba9dde1fcd9e2f9810b",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/lock.svg",
+    "status": 200,
+    "local": "e25182934a58293af6afa5d377da5a19a77ab5fb49acf2ad91d934c9640af3f2",
+    "remote": "5deecfe5d494c1541a0d4ecee0aeedfc2abd460bf343e2a66ca5e0a168e44a5a",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/Logo for Favicon construction.svg",
+    "status": 200,
+    "local": "f756f8ae1b7b91a7d63476962d29c63e781d84b147b3469227cd2d41c6037cc5",
+    "remote": "dda37d0931a59f6565df1e6ed6fd8b53ceb3fd46085a4a5d9c653a5b442ef751",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/magic_wand.svg",
+    "status": 200,
+    "local": "5d306ebc7195418d2ab7681798e668929fb82ae4c7899ce2a5fd762a6768b0dc",
+    "remote": "5d306ebc7195418d2ab7681798e668929fb82ae4c7899ce2a5fd762a6768b0dc",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/mail.svg",
+    "status": 200,
+    "local": "9a5c08d6b43dbe2778be72a24fa61992d9e06179826e19b62f2f5ca77d0b5e90",
+    "remote": "29d686cbba64cd9bbfe2ec6e41f686948f74476013ca5810bc3cc1f6edbdcfc3",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/medium_even_orange.svg",
+    "status": 200,
+    "local": "d03730b1d45cee97caaec0762c54a5d00ca988021136643f66f67bdbe7abcac7",
+    "remote": "6e2e4ae54fa4a5737bc3b26914d7599b6150804846d4320320c143919c4d5632",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/medium_even.svg",
+    "status": 200,
+    "local": "129d20f3e95cef8486432c21c4eb7872b3244be51cf04eabe2eefc9734aab8fd",
+    "remote": "888bc7927a9b0d8f9eac5d6394a05def328bee6d59dc8086cacbd12acfd53a3c",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/move-task-toggle.svg",
+    "status": 200,
+    "local": "f563e01a0880ee6577408834beed42298b136dc2029207b21f505fd5cf2dac79",
+    "remote": "f563e01a0880ee6577408834beed42298b136dc2029207b21f505fd5cf2dac79",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/person_add_detail_view.svg",
+    "status": 200,
+    "local": "abd6e6d2dacbd8ffa6e7fdadf114d0295cd85bd63dbb57a1822b94fd1b0d11e6",
+    "remote": "bbc13450c1948faafcd6c953b8644f389d9d002d97c3b957aad89be2d7c53d5d",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/person.svg",
+    "status": 200,
+    "local": "3fb0ad87849227d84e85c68fcd448f6ecdc3549a8efb6b3152b867a248078d07",
+    "remote": "73d8d8b2816f90b74987273908c2ac466a8cb4f4b57775f12f1f57c6972bcbfb",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/red_arrow_up.svg",
+    "status": 200,
+    "local": "62637460979a9ae2a3b592f4917e06df165fc6582ce851e587b6538e70e2bef4",
+    "remote": "d4df03b8708dabcba82c1d72ad3f7b434a66e5b2be4527b1b9e56f0d0475723e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/search-click.svg",
+    "status": 200,
+    "local": "dc21de430d8f02598bb0ef3829c4b7fe707c241238108243e0ec0187a3334d5d",
+    "remote": "dc21de430d8f02598bb0ef3829c4b7fe707c241238108243e0ec0187a3334d5d",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/search-default.svg",
+    "status": 200,
+    "local": "27176cab416e96d16c9b759ecae6ff047def0e84ee0581ea6427d345bba51726",
+    "remote": "27176cab416e96d16c9b759ecae6ff047def0e84ee0581ea6427d345bba51726",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/send-email.svg",
+    "status": 200,
+    "local": "9f7c91612196bab4e5feb2044502e0a843a86a779c8d8f01c92ebd70cfae2bde",
+    "remote": "9f7c91612196bab4e5feb2044502e0a843a86a779c8d8f01c92ebd70cfae2bde",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/stakeholder-work.svg",
+    "status": 200,
+    "local": "dbea2eb67a37a182eb7bcfd04365a06457489681e06213d1e76b885773a19a4a",
+    "remote": "dbea2eb67a37a182eb7bcfd04365a06457489681e06213d1e76b885773a19a4a",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/summary_icons.svg",
+    "status": 200,
+    "local": "e0f22177481eb912c41c410d86d029e12f6fb6fe7cd4b689e388d145d897aba9",
+    "remote": "0a7c52e91bb19218cffb09ed1c7aa648ec12db9c8c05e8cbbb90055c52717f43",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/summary-board.svg",
+    "status": 200,
+    "local": "8d025b0d79941f5e1bc20385375bbd09fd274ff19a62535f2fffde1bbb5fba3e",
+    "remote": "8d025b0d79941f5e1bc20385375bbd09fd274ff19a62535f2fffde1bbb5fba3e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/summary-done.svg",
+    "status": 200,
+    "local": "78cd8d66cad279783c9bc9be6733dcdeee9920ef58fe0c94e6adebaa6f82a2e7",
+    "remote": "78cd8d66cad279783c9bc9be6733dcdeee9920ef58fe0c94e6adebaa6f82a2e7",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/summary-feedback.svg",
+    "status": 200,
+    "local": "00d182d51158044a3ce4c5a025de6b5d9614b8b4887fe603da1abbf8bfc09e86",
+    "remote": "00d182d51158044a3ce4c5a025de6b5d9614b8b4887fe603da1abbf8bfc09e86",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/summary-progress.svg",
+    "status": 200,
+    "local": "208a9ee86ec7f91fc73780fe671f200f57acccc4ee162a2acf75fce282c02258",
+    "remote": "208a9ee86ec7f91fc73780fe671f200f57acccc4ee162a2acf75fce282c02258",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/summary-todo.svg",
+    "status": 200,
+    "local": "8ad127a01fd84a40d793b430da335e1a7fdd922953a4480316728ca3607dd394",
+    "remote": "8ad127a01fd84a40d793b430da335e1a7fdd922953a4480316728ca3607dd394",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/summary-urgent.svg",
+    "status": 200,
+    "local": "636b59b7dfe978de4c75b2c4ebafa322f2259c8cde2186a5fb0baf353e4221c7",
+    "remote": "636b59b7dfe978de4c75b2c4ebafa322f2259c8cde2186a5fb0baf353e4221c7",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/team-members.svg",
+    "status": 200,
+    "local": "a8c090daea2e9a5cef5e1ab1fd6768c3d57746c12c9173b57dda9c5915e7d77b",
+    "remote": "a8c090daea2e9a5cef5e1ab1fd6768c3d57746c12c9173b57dda9c5915e7d77b",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/to_do_pen_icons_white.svg",
+    "status": 200,
+    "local": "c7acef4d45f2ef66f832ae117ff18a89302ad369835c5dc037dd81a22396b8e3",
+    "remote": "0a41c2a1b618f81f548646dd3b2098201b57620d36b97250283b630ad17d7ae6",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/to_do_pen_icons.svg",
+    "status": 200,
+    "local": "a136544e4ea0328281113710eb890dd7b2aad6b645f0ced225b02dd0cef8ec7b",
+    "remote": "c6be2bac1e5d49e52f820b26b10781dfe6d6628f7dea4869d7bd7a73b331771b",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/urgent_icons.svg",
+    "status": 200,
+    "local": "cd6ece3c3be7f8f718a43e839c13bb9f505c83dc5cd84609c80d253d735a12d1",
+    "remote": "7b0f2b12a4dd9c0927cd6f60aa930b971d4d81f0978c02ac9a725793509da84e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/visibility_off.svg",
+    "status": 200,
+    "local": "48e35413654251f7661470a13c14cc6127c0a24b6c8f9b254d75083c772764df",
+    "remote": "48e35413654251f7661470a13c14cc6127c0a24b6c8f9b254d75083c772764df",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/icons/visibility.svg",
+    "status": 200,
+    "local": "80373e9085a8e3256f4085fa17295bdfda180b69034d28c5b228e9c62234e9c8",
+    "remote": "80373e9085a8e3256f4085fa17295bdfda180b69034d28c5b228e9c62234e9c8",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/limit-megaphone.svg",
+    "status": 200,
+    "local": "610025cbd180108461583dd5664ebd28918fa4b31b83ef21a2c8178c98f62cd0",
+    "remote": "610025cbd180108461583dd5664ebd28918fa4b31b83ef21a2c8178c98f62cd0",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/stakeholder-limit.svg",
+    "status": 200,
+    "local": "d6ba44db7eddf9b05245f3571e329fecf7532cc529a455099c309f67e6dd8304",
+    "remote": "d6ba44db7eddf9b05245f3571e329fecf7532cc529a455099c309f67e6dd8304",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/assets/img/stakeholder-request.svg",
+    "status": 200,
+    "local": "9008b2093ddbed1d5366600d981db0b6d112346369ec678a61a1ceef5cd56ce9",
+    "remote": "9008b2093ddbed1d5366600d981db0b6d112346369ec678a61a1ceef5cd56ce9",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/addTaskValidation.css",
+    "status": 200,
+    "local": "118dd3afa9762d3da1ae3e2b43e3b6c7f7aa98832a8482e06affa4804561e1a0",
+    "remote": "eba6a179f3c6e5bf34020f8b0cec8348a7ef6f85f1cd00b0c0b095a8021cb8ce",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/assets.css",
+    "status": 200,
+    "local": "1271d0ca01f198460514cc97a79e85c58c77ed2301f223bc82dbcd284522942f",
+    "remote": "0819340c6356d2e36cac0bec609918d9c746fc3226bd734456be0048a515815c",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/auth.css",
+    "status": 200,
+    "local": "ef169fdb07b74db29f578d955fdc150cf4cabf867a5989ce14b3e798e6699777",
+    "remote": "ef169fdb07b74db29f578d955fdc150cf4cabf867a5989ce14b3e798e6699777",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/boardStatusPill.css",
+    "status": 200,
+    "local": "8f0cece2ceea2637e7c074e7e2ee0876ae5962f2bd49c0af71da122d9e7cd43e",
+    "remote": "a720380fcf6cdc9e7550b4effd7dc57d04062186576ac79baf5ecac85cb71449",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/buttons.css",
+    "status": 200,
+    "local": "a204e56090220b5c1338b3ff21fc571c7faa1e02c85063cf6ecd4fe1e2857163",
+    "remote": "8585fab3cc0b353ce57e3a34586c22f09a0209d212eee400b6f7208bb770f283",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/color.css",
+    "status": 200,
+    "local": "31972e04c26de8c189841ec3a7d98ee4fec207bf2cfd88da9479f1ddb96556a2",
+    "remote": "5e7beb610bd3d318c8fa0097e1c047f1312308f3afcde7d3c4a7d1b31c15fea7",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/contactDropdown.css",
+    "status": 200,
+    "local": "d7492c91829662e59a654aa1487296871f27e4b217eee7231d47b91e049a87a9",
+    "remote": "e9c05aeb1000e080e144886a3b3e93bec621521e96b4d2fd26c136d88dd2ed50",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/datePicker.css",
+    "status": 200,
+    "local": "425bcd609eee8284919fe9b8646edd9253607f96dee0810edb4f818b673f64af",
+    "remote": "021ba7739ae8c20d3ad43f1cd960f9e2c0a411aa99691033a91acb52c8241de0",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/languageSwitch.css",
+    "status": 200,
+    "local": "223cd99b3288755e06d335f151b34e481728e3c22083d5a886ea637710fe8cda",
+    "remote": "1859a1192d00e8cf72c29f86f0268d2fe127138c19b821a9bbc609b51a0e0ff4",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/orientationNotice.css",
+    "status": 200,
+    "local": "789c8ac592560241167ea0cee88fc5ade24b876b9a03c4f808a1c72a13fd6949",
+    "remote": "e63423c61b84afd1b18d7a77f36634f1ba4a1f51fb46ad4da7627eddc0413708",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/pageTransition.css",
+    "status": 200,
+    "local": "254250bb5380ba57d4a049d1ce5f49cf695579d8fa04e63e20a4017305d8fca9",
+    "remote": "8bd009774198426c7f66c8ee371ae0909aa8e94f1fd9223c6d9d70f1bf64c564",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/primaryCheck.css",
+    "status": 200,
+    "local": "908621050407028946c882abd6f9134a59f302cb49cb400e98a15f439792b21c",
+    "remote": "375757d071973a51f6b37cae86895eb93c38745289c81039b93317d002185b5b",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/molecules/stakeholderFooter.css",
+    "status": 200,
+    "local": "5fc017e1c63a827a0ebba1816ce27e716e6f18caa0d0324551858c49ba65280c",
+    "remote": "5fc017e1c63a827a0ebba1816ce27e716e6f18caa0d0324551858c49ba65280c",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/organisms/addTaskDialog.css",
+    "status": 200,
+    "local": "7d44e5d1965019cff513c84ded610f4190d8b1f2e37de5b7e0d3051dba2658e8",
+    "remote": "157e3de18b28d986df1ca17b2545861817f72479fe5a580292720d10be6e870e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/organisms/appShell.css",
+    "status": 200,
+    "local": "a7ab6bad9f5eb5d201f3670e5a4c22e800b8f93a16aebae8776a952db24fa4bf",
+    "remote": "a7ab6bad9f5eb5d201f3670e5a4c22e800b8f93a16aebae8776a952db24fa4bf",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/organisms/boardAiNote.css",
+    "status": 200,
+    "local": "cd9b58267546f162eacfec3440794b56a7395d2297f9beb918703554436094e9",
+    "remote": "b10b38b1119a01256cbaec24a509028a63534ad751cda4892c15141a650ecbd2",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/organisms/boardCreator.css",
+    "status": 200,
+    "local": "90ccfb58f0f307014736ff5954d3928b9ace2a9b3224038d26a9c4ca2b258d04",
+    "remote": "5727ec94cf8cef79b222a95b9f066922dc645828cb6e1719f24fd4d95bb35fbc",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/organisms/boardDetail.css",
+    "status": 200,
+    "local": "cc09c3b1a99cefc815f792834562f083a32b303d7134789fcedf2bcb99c48dae",
+    "remote": "cc09c3b1a99cefc815f792834562f083a32b303d7134789fcedf2bcb99c48dae",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/organisms/contactsDialog.css",
+    "status": 200,
+    "local": "606c541a90c17323bc8fb7e5b3b2b4f88ec69d15a3e40e9e64278089b62f4413",
+    "remote": "e5689288738ccf59b6f5e4f26219d95220c3e6bb96f934e4273742b7cb411652",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/organisms/contactVerticalDialog.css",
+    "status": 200,
+    "local": "e8d08ca9019425b341040c94bf532a3a07f23f0f118f6add9225f6da02a3d370",
+    "remote": "071c4dc2fee5d380181d318a18dca8b6d6bd087ff883118d8200f0653bd5e378",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/addTask.css",
+    "status": 200,
+    "local": "3e06949657244d224ef0620b54af39bbfc65f6eef9ad6086c19fd1e66d2e50b9",
+    "remote": "795f1d6dba9ba3ee76382d8f469252ea0ebadab08e498d577c28e84706b27913",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/addTaskResponsive.css",
+    "status": 200,
+    "local": "1a683fb82eb9de444c781874acfd69162905e6ea0e322b6b5e2e690beec1599f",
+    "remote": "1a683fb82eb9de444c781874acfd69162905e6ea0e322b6b5e2e690beec1599f",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/addTaskSubtaskItem.css",
+    "status": 200,
+    "local": "63c6c9875f8b389362569f0647b02f5062c51ded666bff7344b8fdce553cc38c",
+    "remote": "767b729b783f352f03788de7a28ebeb061306a49c9ab7b1912a6e826e0b68e92",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/board.css",
+    "status": 200,
+    "local": "6a1758b4c32897d2740c2eaa9138a687c2c121a7ee4028e1fcc16a0e75cb66dd",
+    "remote": "4a85abb7838f69d0897e1eb365f178087660b426a55363ff1ed9a69f8007dad0",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/boardCardMove.css",
+    "status": 200,
+    "local": "a9fb20edae7b292f9db3ab5b521bf8ea094587c506033e114dfaf6f50c928c5b",
+    "remote": "a0bc90f7e0eba41a4ead4f57465ccc98de08ecdc3f6b7fdf4db15b794c438bc6",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/boardColumn.css",
+    "status": 200,
+    "local": "793e8173b4daeddff206d8e51fec396e817d49eeb1c735cefc56ffefa861f733",
+    "remote": "3883f70df5a4b78cc94514cfe0891423f42ca3c833fd76ffbda90f37b138a910",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/boardResponsive.css",
+    "status": 200,
+    "local": "23493273faacc4896f20a6c3d3b3653d1fb19e695ba1b777526396d6fe68d0aa",
+    "remote": "3e96fb00dabb8327dc41bc301f1a0cbcd974eb90493c0fb9db0946ff7a2631e1",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/boardSearch.css",
+    "status": 200,
+    "local": "9e3b2080b0d46458d11ca8254c4c2e7ee86336c3a6fac35a505f2af4b66472c2",
+    "remote": "ccf1dcecd61615138a14bb2e4e8cdcd66d85b95536e6401ee3a6d74ebab22e00",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/contacts.css",
+    "status": 200,
+    "local": "fabbd9e55637af81b992c8574e9a1cb97f40aa43ccb89c1d4f794a0de55eb5a0",
+    "remote": "725abf9c98291c6fb4eeeb47135c40b4de30ecdc14cca26a7a23f0462e52d1ac",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/contactsDetailDesktop.css",
+    "status": 200,
+    "local": "b82f9f647aca3ca994a588ef6fd637ebf7a81411427854c6d32428d5aec7f2c2",
+    "remote": "eb53183810a4c04c72df3de7c18c759055d8938ef11f36b431c4d8e13c55a726",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/contactsMobile.css",
+    "status": 200,
+    "local": "54634308c3bb276fd6b9642f0bc898be7d88d914cb9ad28bd85bd80c8adae32a",
+    "remote": "f822021aad47272d252ff149ad02a5a267bbbe0fe6d0da44bc5f075850270cc5",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/email-mask.css",
+    "status": 200,
+    "local": "ca4b1bd983a9eb80c950752d1782d9655bea6ae20233a2d528b66eb5dc8160cd",
+    "remote": "9af8222fa82ce8eb6e70efc93fb01d096e186488a9d2ca92d02e3bf2d34c4e91",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/help.css",
+    "status": 200,
+    "local": "53cdc7e918a3070a14595fa4e9c71ab3712501110a95b880d66dca4e85a11ebe",
+    "remote": "bbe73b29a1f65a85a052e7b8f3cbd703ee5b69791a03f6a21dd7c5c497448a44",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/legalNotice.css",
+    "status": 200,
+    "local": "272a6dec4c3292957158fc43e96da475262a589e864fcac49f25026a7c92997e",
+    "remote": "84f9c6979f498b4540147a5a9839e3c06fb67991b10d9ba6585f43992b47844d",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/login.css",
+    "status": 200,
+    "local": "69f9a482b274af1da0e1c32c984a41ef25a89ca2b6d731422cee3e67b82f469c",
+    "remote": "bf62cac7c12491a26ecf73f827c9e66fe3e60c8f0ed37ac7a5b9447d67f3a9a5",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/privacyPolicy.css",
+    "status": 200,
+    "local": "dbd69a7ca10c40a3be55f347069432a73879ba0a2c71490df4eb00bf866c0e64",
+    "remote": "002a95745128b88e125c208861c1d1ace7564e157bfbd42c62519b53243970f8",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/signup.css",
+    "status": 200,
+    "local": "95f30594cc667d34208374531d3c5004e75b0d92d0cc5871b811ada047dcaef9",
+    "remote": "08b4dc62ae1d6b7a74969484cb7378242319a98bacdbd2ac9f9792ea7d03ff18",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/stakeholder.css",
+    "status": 200,
+    "local": "eea714dfbe2f291e023123cb7185cfde4e3639b2eb4e16b0452e244b7e6a7fe4",
+    "remote": "07274a57adabfb1dc3e2ba47b30f05d7869df8b46c43dfa25681e5f11675d48f",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/summary-responsive.css",
+    "status": 200,
+    "local": "dff1b4eda13c484d1257fb62a625b7d53b84067296caa85a191cf4df6f11dd66",
+    "remote": "43b94595502ee85ace9fad7220ec53c8490d0683e4684687dd9be99d7e11d5bc",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/summary.css",
+    "status": 200,
+    "local": "e7d8cd0487e28fb4229094f02769e711a4e13695f63a8cf4a0d12f7629e4be69",
+    "remote": "d2c2257ec3689433ff902328c89a42312a7acefb817025858fae048ec2266440",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/css/pages/welcome.css",
+    "status": 200,
+    "local": "6a488d6dfe2eccee611e07e5c16124edf9f846225c35afeaa8b652ce226a422f",
+    "remote": "446801a7aefabcc2f39230602c815e4878cf14b6b2f637641887299662655a0b",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/atoms/authBackLink.html",
+    "status": 200,
+    "local": "6166345df592e0c60cb8bda3601edfc49a7715d3d42167fe9dd9a915194d98da",
+    "remote": "444d5c87e5484f940fa32186ad99a89c441a6ed067803f28aa8f270114858893",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/atoms/authLogo.html",
+    "status": 200,
+    "local": "6f3287e949fe4c0f16dff52421977865b2befc9c0976db21a88ad1c96e7e27fa",
+    "remote": "71a5e2bb3d72f096c8917da2412e03fd3f599a56e9ab4fe0d187d4e914d77b94",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/atoms/authSubmitButton.html",
+    "status": 200,
+    "local": "d71a101a5adebb3f7d6bf02f7f3ca8a2221e91b6a1a2467bbb26e20ca31c64f3",
+    "remote": "3825c1e201dc0c6e1c576312866cf2198da613f098190e68900a85bf33b426ab",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/molecules/addTaskDatePicker.html",
+    "status": 200,
+    "local": "7a3961f11e04d63a0f339c749c1e7983d3af6b5395183035db0532a53c8e53fa",
+    "remote": "5b6709c7873b39ba4ec9f9819df8417337a3310bba4ce5a23e641252dceced36",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/molecules/authFooter.html",
+    "status": 200,
+    "local": "0b78aadcced006a62c65b31725bd1fe1d6334c9e99c0043feed731b7bb0a967a",
+    "remote": "7fbacfd9038a91b5a7e4ac960d29ba979b92216c9f09da99ba764ae3a490a258",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/molecules/privacyConsent.html",
+    "status": 200,
+    "local": "ac5e418f923f09a5fa2d7d8c6bbdfdbfd22952e864a5b2c54df5368ff85d106d",
+    "remote": "cebdb5fa2ec0aeacb62b65200c66560c48fea64d567685c8c82713b66bf9239e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/molecules/signupTransitionLoader.html",
+    "status": 200,
+    "local": "e92cd72991dd590b6c1a5d418707e4ef08363d1c7ca8840ac4df843f7325e90b",
+    "remote": "78ef5d2d5957f5b43cce52402b45d9fae53aa2d528619e660dd01bc5fc39c052",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/organisms/addTaskDialog.html",
+    "status": 200,
+    "local": "300b5980a1c0af36186f4d4e8ce77e2e60b173ce4eaa9696c5be6cde77630c20",
+    "remote": "6e3b532989c837a1604fdc7cf1c05dfdc99cc98bde2c84fcffdf3bd53c867d9e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/organisms/addTaskForm.html",
+    "status": 200,
+    "local": "915bc637d7d242d417f1beaceebc68fdcb38d792a46a300aee406b0979400ce4",
+    "remote": "915bc637d7d242d417f1beaceebc68fdcb38d792a46a300aee406b0979400ce4",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/organisms/appSidebar.html",
+    "status": 200,
+    "local": "ab93313b19b97e8f27d88226be7b76297a69cc400fca6f1876019801d0b5653f",
+    "remote": "43a613b842f47beb81e622dc9b135ba1579378281aeb884d5ee8a774a397a6d2",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/organisms/appTopbar.html",
+    "status": 200,
+    "local": "a8c5ae650e495a075c77263afd7ae412c5ef43e577a472f4d4edc4010dbff40f",
+    "remote": "312d01ef70a689cf79b0ef82b8a77db0dc585a6c8681d68acd8f41e07c5d7667",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/organisms/boardDetailDialog.html",
+    "status": 200,
+    "local": "2923dbb833f56f0361877557729b0b85a6cbed83bb3c5e62ea4f903f055d4bfd",
+    "remote": "ad6eb6bc96933e33ed57b5a770b44c17aa612cedb0ae0aadb5f51d50c8d1fa85",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/organisms/contactAddDialog.html",
+    "status": 200,
+    "local": "6eb4a0678364bd5bc0ff814a0aa208dbe03e6ce4ced6e339779bc1fe723e0228",
+    "remote": "e621daffbb9592f77caba711de760b5d930bdffde583f3dcd5123b04d613a1fd",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/organisms/contactEditDialog.html",
+    "status": 200,
+    "local": "fb2884d31f6e01cc9232406d4ef03293f1c6a10e2cc0e5f4bead42dc2c783648",
+    "remote": "619f032b1e5b2e463f5db539cd0146242fa994f2bb6e0de1fb0c05064ce0b974",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/organisms/loginForm.html",
+    "status": 200,
+    "local": "800169ee26132ae2063a7c468dd0278b12e8b47dcff498ea2406ba2a8702219c",
+    "remote": "b31aeef38c4d0e6bcd2cad34847fb79a3aad891b308c07caaf2e1ea6554e5b93",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/organisms/signupForm.html",
+    "status": 200,
+    "local": "1f4460e001941ff9356714dea40f2132dad48855c26f2e8bcfaae256c77db3f4",
+    "remote": "627b70b51783eb5c535dc9c42c9de7be494f3d206fae5d3c099463ec52a6385e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/pages/addTask.html",
+    "status": 200,
+    "local": "e0745a5b2ea0344224bfeba6aed493318fe1b7f37426b1fde79e58dbbf61c29a",
+    "remote": "bea91c4da993b827e49882269636cb5fdf7d8ee8cc361b27713dd287504b627e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/pages/board.html",
+    "status": 200,
+    "local": "31a942ee08b04f23c45222f49ca1479d877bf9126967bb10763298a2d4686885",
+    "remote": "fc5c0147a7c4202f23044019de0e3916b9dffe78ff385b2f7b0cd2f1667269dc",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/pages/contacts.html",
+    "status": 200,
+    "local": "7f3d69eabd2b687d5bab0e4f67a8185c5bc3af54bc87425ccc609bf1fb7b97f3",
+    "remote": "f6addf45e25d4dc5232a09e91ed3ab2dc233ecab2cba1db5fcc8e34aa7b60615",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/pages/help.html",
+    "status": 200,
+    "local": "2f13c8c032f347f9d9f35dda81b8ac858be1f9581cf32926fc30c89081de68b7",
+    "remote": "c3bce8a1c71f43fb6a94c0e6c0282fc404bfe42366eb21095fe09f8f764fa4dd",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/pages/legalNotice.html",
+    "status": 200,
+    "local": "2209fb551e9c90ca8a4d9c8ea6977e5e9bcababed41d8223f506196ccdc00e1d",
+    "remote": "d2e1ad54c8aced5e4e45d80beb21e15658e4cbd48779c45f740eaf341efa6ada",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/pages/login.html",
+    "status": 200,
+    "local": "67ae5eb54e6152ef70e6b7104286e2a30790105018b1e8a3e87a43895d62b553",
+    "remote": "1ec150fc182e0dd3cdcc94604b11dfdfa1d2965076e6cb80354438f54e085603",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/pages/privacyPolicy.html",
+    "status": 200,
+    "local": "f7c8c7511e7c6d73f671802cce051d28d7ce78226ee22d25c37115aacf069112",
+    "remote": "727b50e7b78d9e1dfb19a76ca53c801523daa28bbde479bda289cf2fbd7e5115",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/pages/signup.html",
+    "status": 200,
+    "local": "52a912b621b30a3de861b1fb5afb31d6c8b2d63a3d5dd6ca462388a63a14e470",
+    "remote": "cbc6dc2ec9b7ac9918dd7f27da64d818e1d02ec269dc9ae5a933ad43ab3561f7",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/pages/summary.html",
+    "status": 200,
+    "local": "3cb163b55de487d6752c0bbcfed66b2882194be5c93fa22f27005b255530204a",
+    "remote": "30a4a7deb19fda65207a2b815b51569aafeff1eb3a846065ed3a990bb32ed30d",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/html/templates/appLayout.html",
+    "status": 200,
+    "local": "b5bc1e170121912caebf776f99312931fca42a663b585e65e059d321a930abac",
+    "remote": "3d3d7ac2dadf748cb44c44b4361a672d6648b6d3d1ba0a16a53c0b811a091cb2",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/addTask/addTask.js",
+    "status": 200,
+    "local": "abbef09017ce06a1d0382f1a8960982cf8941793f7e91187a7bed316da9fc0ae",
+    "remote": "abbef09017ce06a1d0382f1a8960982cf8941793f7e91187a7bed316da9fc0ae",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/addTask/addTaskAssignees.js",
+    "status": 200,
+    "local": "821080f6e03606cce9737d2800a99f072381bfdedcc6d084f318f6bd7451c7ce",
+    "remote": "92ad490052c664e19e719b28e0dad3ea3804d9a4998c176fa548d1bcdb82a96e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/addTask/addTaskCategory.js",
+    "status": 200,
+    "local": "285ca7a9fb2a7500e131d3c7da1c4504ca4323a3c620a88c7a27885e0aa98b78",
+    "remote": "fce9acd81ce1731b6eb215a59f4505044d64d304493ce80647551516d7ffe2e4",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/addTask/addTaskDatePicker.js",
+    "status": 200,
+    "local": "0f395def78f558d3135e3492a40f50556586e013a92a99e3fe409c925a0ca60e",
+    "remote": "bb62dda35772bc406444e6eccba1ccaafc2c0d0c4067725c99c7b58857510234",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/addTask/addTaskSubtasks.js",
+    "status": 200,
+    "local": "7d4baf31f70ed0e0172cf3d714c4f874352ddf82eb479a9b32a0f47f36d7c80a",
+    "remote": "e30071ba2399b02acd37f290833a3f8dbe702b50364f2814589770a857f6b75f",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/addTask/addTaskTemplates.js",
+    "status": 200,
+    "local": "aeebdf9906ec498172a4aec7de5b695c4f1cd552b987a97746424022b477b7b0",
+    "remote": "bfef5da47f03b400477ef134f3da86a483a1f36eee97b297042856881f11b23f",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/addTask/addTaskValidation.js",
+    "status": 200,
+    "local": "fb70b1f78a3419105c22ca50b6c8861c65cb849e0688a3d6a1a12a3050445731",
+    "remote": "b37a6acbd536bd15d665547012e464f899ccc621c22540e8a0d72e0ea2d2bf7f",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/addTask/addTaskViewData.js",
+    "status": 200,
+    "local": "3d8a8f98965fb8790735048bf36203dbb244499313213328c3d34fcb8a1e146f",
+    "remote": "eaacfe78b08ed99ebb945a6f80aaf06f82c7a2e4e8b6a33eaa27e5cc4e834a61",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/auth/auth.js",
+    "status": 200,
+    "local": "0c7cad76483f880634357db50dc33b99a63e95f2655165a3399eb666c2db9d94",
+    "remote": "559c20c412a5340cb151d152527e5655f2ffc6c60137a3ff2d5a9216c63890c8",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/auth/login.js",
+    "status": 200,
+    "local": "a49573b82b9f8adc36f69821ef825367b0ff8d8140136cee19760610001dadc7",
+    "remote": "7be12e708ecbb3e794415cecb4cd68b28a22f8434e2c16ce3834f2d245e42d0e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/auth/passwordVisibility.js",
+    "status": 200,
+    "local": "25172362a9ca7871c1e7164166b5620e27898118d352ba966568e2c4b63d93f2",
+    "remote": "25172362a9ca7871c1e7164166b5620e27898118d352ba966568e2c4b63d93f2",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/auth/signup.js",
+    "status": 200,
+    "local": "f78d36dca66c54ea32b2399dbfe38077ffb159fbcfbe0cc2e1312a825f3a3e72",
+    "remote": "6412f22a89a5b1c5de98d6158ae3c784179ed28482e902c3284fe74ff02c9d6c",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/board/board.js",
+    "status": 200,
+    "local": "c445a57bbf9aa42a2002afe6b47b0696abeaca692a973fc5139978addd4a8abd",
+    "remote": "8d345faa31f79cc501ca7a5f725830436805767ec237dbd716fafc97b49b3f2a",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/board/boardAddTaskDialog.js",
+    "status": 200,
+    "local": "f8014cf1315da1c40a5da2934db57afb262d025b00f0c4431da8386e06122855",
+    "remote": "25a1e069b2c818ac842fed5299dca4e22d43fc39b0bfd80e6b8a47247ff9bda3",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/board/boardDetail.js",
+    "status": 200,
+    "local": "ff81ecf9621017c08d89cc25943415d62831a0ff6c5013e12c8aec589c86cd35",
+    "remote": "29006faef422e6b9aadcd139848a4ff612b7deec753669edfb5f24ae641b4b1f",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/board/boardDnd.js",
+    "status": 200,
+    "local": "21655644f9164392ce0b02d03fc3bc49846a8ace85400bf9b66cf93bf7fcc4ae",
+    "remote": "e2825918a7c74e5983c56363ba118b69de3275d7f0febe19d2dd7c1769d7a845",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/board/boardEdit.js",
+    "status": 200,
+    "local": "907cc824b80b49bc28b407540c05e445c9e2e7c2da0412a057a8bcfb4754cfff",
+    "remote": "b19043762e68643f52587d4026d71dc8ee2473051b99d07fd37812c493ec3749",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/board/boardEditDropdowns.js",
+    "status": 200,
+    "local": "d35fecbfd0ffff61895b433861851fcad26a2395fe79c8fb8f12291424d6e123",
+    "remote": "fe1110b701d236486f67b7d0d19621f3c0b898300c991bb08175642e4516ff82",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/board/boardEditSubtasks.js",
+    "status": 200,
+    "local": "b1ed73fe0696971be0fac9e0c69b71028cb9032bb84f4f00034d40d37f84d4b2",
+    "remote": "f529b317aadff222eb26a7547a67511aa389c38a2a3cdf0be61b557c47eec56e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/board/boardSearch.js",
+    "status": 200,
+    "local": "19d1b51cfb87c8af063f66ae621b4914e0637a1a43f3e4e4817e20b44b74172e",
+    "remote": "246481fb785eda2eac619a254ff6c130db35abc952996bb7e629bffe1d756623",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/board/boardTemplates.js",
+    "status": 200,
+    "local": "70cf4c8f67b95a98aac6d9bb41e550652122631b3a983fc8c6cde0ab3f6088fc",
+    "remote": "a09445855c7ea1ddb5e9679f68ff1da87afe7de064738601ccf9e410903b8c0e",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/board/boardViewData.js",
+    "status": 200,
+    "local": "ae19df8553062d87983bf826e0dbcbf17255095eabbee29e237f3292bd6fd99a",
+    "remote": "ef215b3705cf8a6bab3e2696e82f2e7584c1111759d665d0e35ffc48c5212eae",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/contacts/contact-validation.js",
+    "status": 200,
+    "local": "a38da6f6648aad1362cc39cfb0cb990ecc2e7be0bc10f0bace78899e4be11d23",
+    "remote": "621a72a08677280542a9e3c4ad6d427adf3a79f168f7a85dd4a561f19b391eb2",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/contacts/contacts.js",
+    "status": 200,
+    "local": "d45348305dced1e5648c5899b5641fc4acc8f662fa6429fa7104053775e8ee14",
+    "remote": "cc1ec2d9ddc91dfcb58f98b6d645ff76c4ffe4ff42eee3ea948a9815846d28df",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/contacts/contactsDialog.js",
+    "status": 200,
+    "local": "be01e0aed98ada1b4a3e46f562bce4a0a8364a091b70dc30dec51ee683ff708f",
+    "remote": "4bb5c9d68f3052129dfb983ec8243409561e1d0660f913b74705aef4db8994e5",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/contacts/contactsStore.js",
+    "status": 200,
+    "local": "16c4cd32eb1f10a52a48ef191b570dcbe105abf839ac4424e2e3754fcfe58442",
+    "remote": "9a74b582e4e77599225271ec4f5cf1c8f44ab1e2d897484461ee11649e072a71",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/contacts/contactsTemplates.js",
+    "status": 200,
+    "local": "7b0341f592d85478e95078d2687cee5d48362dcda0c72ecee522c607b87f69a5",
+    "remote": "87977417119f55d6d6caab2d47fee40eb783b822c6f26dd2316112d4cd6e7667",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/contacts/contactsViewData.js",
+    "status": 200,
+    "local": "5000bf9e050e9fe573079421df318c3ea54c575560e2016d07e877681430fcc0",
+    "remote": "fce6a87153aa9727915a0014475aadd0e971f83f0094cee53ab4f0521dbf277f",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/core/appTopbar.js",
+    "status": 200,
+    "local": "ff48adea562d0cd76e12b7bc6c9bc3f1ace79236fb1394c03e48bb45251ddce3",
+    "remote": "c7dac1e98e74bd2d5e8f9aa740c7b4c84a3b62359af1bbb09a8c5713eb97dca3",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/core/appUser.js",
+    "status": 200,
+    "local": "06aac1f959d41056c004cd32c0a28188aa1c247daf4bfc0b1f68f6e599126925",
+    "remote": "13edbfe3ba713dd83ba2754460ee3310222153cf94f5b0c86ba8925992e7da46",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/core/dialogFocus.js",
+    "status": 200,
+    "local": "0cd58fb5d81c182eb9be734235143cd824459ccce6092de1db09a777e089db23",
+    "remote": "220eb70a0d95bca0c04e51673bbfd2a5bbee58326cc0ab4c15f7cfcf17966460",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/core/help.js",
+    "status": 200,
+    "local": "264a097617bde379831621846a2ec36d1607bc10359433510c598c7a19e57122",
+    "remote": "e2e392a287d61bf79e1dd41de0c2de8b9b5aa31173489f8c2d87917efad5b812",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/core/htmlIncludes.js",
+    "status": 200,
+    "local": "31c298c4ee69d26e8240e4b166e2b2ffb611f16671611471d3c44287ea5570f8",
+    "remote": "fb02b3f9f719473bc0db3eaeefe750b119865110c9eafd62a3dc683c9af3fe9d",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/core/pageTransition.js",
+    "status": 200,
+    "local": "f2731c6f55df3754cd7c50b76aa09e4ccb8eb85223e30a91de0c83f4bbb4e13c",
+    "remote": "0dd3051665a4707929f81c493691dd087fd688fea8c9fa8d2d22dec6a21a4023",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/core/primaryCheck.js",
+    "status": 200,
+    "local": "3d3beb6ad78a09855c7c855c730970a1471602e1bf6f9bccdad5df812e8b77ed",
+    "remote": "6607918b20df16527f2975772099aed1d3163276d9e6c4be38315ac298e63504",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/core/shared.js",
+    "status": 200,
+    "local": "e460c1189dc4f4fc5a23ae51fb515f0f6f3a2207e20b8396d6b7745f4214be3d",
+    "remote": "fafe66e9cda76c71256eb146522a95a6d76210931a9e5326ccc1a3232ffe7a84",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/email-mask.js",
+    "status": 200,
+    "local": "c9994bfa4d0ea6d84673e9bbddfbd4d4c1610887cff777a3a3273325de2505a2",
+    "remote": "82b1254fdc6049f3bfc75b4c784ff9773b9817bd2480c85d2d525d6e4435e9d6",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/firebase/firebaseAuth.mjs",
+    "status": 200,
+    "local": "13177ffb2ea07695ec2761b0a8673daefc99fdae39d737552c13856aae980675",
+    "remote": "13177ffb2ea07695ec2761b0a8673daefc99fdae39d737552c13856aae980675",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/firebase/firebaseConfig.js",
+    "status": 200,
+    "local": "51a59a8e736466662b6d9c5e2939689574e6b06d4ebde3a9d7409a0b4d030408",
+    "remote": "069aa0e9a155efb8257a64a6f2ecbce0882ca5d80ef3b7ef51116c51673817c3",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/firebase/firebaseContacts.mjs",
+    "status": 200,
+    "local": "3cd0678e9ee7ca4d04973a7376c59fab50d8afd37f8f7ad036f04fc9d894cf0b",
+    "remote": "3cd0678e9ee7ca4d04973a7376c59fab50d8afd37f8f7ad036f04fc9d894cf0b",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/firebase/firebaseLoader.js",
+    "status": 200,
+    "local": "b14c576c10070712e7db025f16bbbab83a8415edcc313003bf5b029357534342",
+    "remote": "5f692e0df38ccd922e033e74222ffc8efd323ad51a04da491d61af7e5ac51c84",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/firebase/firebaseTasks.mjs",
+    "status": 200,
+    "local": "d36c0f8768003312fa8496f53158dafb4cecd99c0a87bd8e2a6a9e750462a788",
+    "remote": "d36c0f8768003312fa8496f53158dafb4cecd99c0a87bd8e2a6a9e750462a788",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/legal/legalLanguage.js",
+    "status": 200,
+    "local": "2344465de40348fd2cfb5154f322dbae71a801c1ade59d5ab6578c4712672985",
+    "remote": "75988b9fda8d9f0b92b3071af9a1a20ad3428c387e4224965e13ed10961d18ae",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/stakeholder.js",
+    "status": 200,
+    "local": "12d48c798f3bebbbfff45567bc5550def9015709f1e0bd997bed7cb37a5b9166",
+    "remote": "12d48c798f3bebbbfff45567bc5550def9015709f1e0bd997bed7cb37a5b9166",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/summary/summary.js",
+    "status": 200,
+    "local": "425f3dea17b72cdf9e047a3f9fd0c840e94ffbbd07b9cd1c5cab4a610b92a27e",
+    "remote": "9eeed13f41cb7d5cd034d65c45c24388ac559970a000626acd0c077f8cf5deea",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/tasks/tasks.js",
+    "status": 200,
+    "local": "f056c018615b04bc0186f0fd0aa26887ccedc47413a5e485b4e56cc279a7ca96",
+    "remote": "125e0253b26daaa94dc3c5f343937148d4a20c268f4e0657a8144ff55005b97f",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/tasks/tasksStore.js",
+    "status": 200,
+    "local": "9b24ba1d9fa9362038156572aad48695d221c6338e928297a75fe44eab9e6f46",
+    "remote": "06e3ed9fd754fee667df950e5322dc492a833ca9109c13344ac8ca3a518c16fc",
+    "normalizedEqual": true
+  },
+  {
+    "file": "components/js/welcome.js",
+    "status": 200,
+    "local": "7ddbb39da1b30b2d271c57eec90ee2a603d0ecbfe0b92663e2bbfda68e6544bb",
+    "remote": "04cb8e97b5a12685c4fd6072a3d9a81d8bfc87ed85da143c28ec6925772614e6",
+    "normalizedEqual": true
+  },
+  {
+    "file": "contacts.html",
+    "status": 200,
+    "local": "55c9d65185067f20e5a9849cf6cdd6f218a36f14b6a9d1caf72a645d538f847d",
+    "remote": "6c515d238bdd583c20c84334ef2f372aa6759da05a86498755f0c4f82afb557c",
+    "normalizedEqual": true
+  },
+  {
+    "file": "email-mask.html",
+    "status": 200,
+    "local": "a9cbafba10b136223c7dd78d720b367a42fdd11bc0f0a3414850269d575b7b19",
+    "remote": "f14b73d4b8f4b9f1458db8036be34c93e0859ef924fbb6f5b68ee04d4b598dae",
+    "normalizedEqual": true
+  },
+  {
+    "file": "help.html",
+    "status": 200,
+    "local": "7db9aa3fd0e56339fec2ee7dff2e1bf9a94d996827fc17a038f39702f90facac",
+    "remote": "e8c4422e87198660a5161fe6a00e9cd28145f2ab60f3c09da248bf150b1cd0ab",
+    "normalizedEqual": true
+  },
+  {
+    "file": "index.html",
+    "status": 200,
+    "local": "7a0601409906458d765900a377ab7df6744bbef32a427d74de253cf8404a0a6b",
+    "remote": "e9b54356d485e0a3854104f798c5f73a8ff096961167d9338d322c86483709a1",
+    "normalizedEqual": true
+  },
+  {
+    "file": "legalNotice.html",
+    "status": 200,
+    "local": "c3bcefbc70d0adc6d6c5e92704d9d8af308ba74a276d46353b6a17de83387a72",
+    "remote": "bb5e8d6c9ccfefff975e35e594648b20d14f4b8c0a6e9d5240be0ded804b41a3",
+    "normalizedEqual": true
+  },
+  {
+    "file": "login.html",
+    "status": 200,
+    "local": "1daa31ddb471e2a4369c7198d785ce3611ef8ff9821bfab5c104c3e3ad7e2504",
+    "remote": "046b34c65f6828c5453cf06f7410e68ea3492a9b97e4987b2fa66b8527265cee",
+    "normalizedEqual": true
+  },
+  {
+    "file": "main.js",
+    "status": 200,
+    "local": "89ecd80fabcffec525831a910bfc0b85a9bb6b8b167955dd9c3f35b2bd9f3980",
+    "remote": "b55f7f019abda80daa7a2f39d50aba77eea05217ce7bf571cb39fc32961680c9",
+    "normalizedEqual": true
+  },
+  {
+    "file": "privacyPolicy.html",
+    "status": 200,
+    "local": "fe4a690b91e6c78c87c1a80678ddf8b1d4d2e3103c5fa338899b5705f54d4e85",
+    "remote": "5a39fc71b38706ec9badbc156e1295be07def4befe4088b3bdf699f3173aa230",
+    "normalizedEqual": true
+  },
+  {
+    "file": "signup.html",
+    "status": 200,
+    "local": "747c53c2f42602ac7e9d9001598f67800e72cdf2dfe0b8dce22ccf619997d1bf",
+    "remote": "66ae17ff72d83365cd883b60ece206b5ea0fa583454b4c7f0dc132b7ab1c3b02",
+    "normalizedEqual": true
+  },
+  {
+    "file": "stakeholder.html",
+    "status": 200,
+    "local": "22e5e9a7afc171865a2c3e908ae8e646ad1789f90333ed15ea38f2010f58f235",
+    "remote": "24d6c01f76509972db853edcbbc018646061cb32b025234ebaa8eb4ed0cd0478",
+    "normalizedEqual": true
+  },
+  {
+    "file": "summary.html",
+    "status": 200,
+    "local": "0447ec61c21998e7430c424ad87275461d85b52e276035c49af5c91cb308cae2",
+    "remote": "8451032e88adbcd21e7d009bab105fede697eca61edc451019ac35391697a6bf",
+    "normalizedEqual": true
+  }
+]

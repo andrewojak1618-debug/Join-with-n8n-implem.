@@ -17,7 +17,7 @@ service cloud.firestore {
     //   - assignedTo: list, optional, max 50 items
     //   - creator: immutable identity snapshot on new tasks; absent on legacy tasks
     //   - subtasks: list, optional, max 50 items
-    //   - createdAt: timestamp, required, immutable
+    //   - createdAt: immutable timestamp; Collector imports retain their ISO string
     //   - updatedAt: timestamp, required
     //
     // Collection: contacts
@@ -111,6 +111,12 @@ service cloud.firestore {
       hasValidTimestamps();
     }
 
+    // Preserve the existing task list contract (up to 50 entries).
+    // Per-entry validation remains a separate hardening task.
+    function validCollectorList(items) {
+      return items is list && items.size() <= 50;
+    }
+
     function isValidContact(data) {
       return hasOnlyFields(['name', 'email', 'phone', 'color', 'createdAt', 'updatedAt']) &&
         hasRequiredFields(['name', 'email', 'createdAt', 'updatedAt']) &&
@@ -143,6 +149,24 @@ service cloud.firestore {
           && request.resource.data.status in ['triage', 'todo', 'in-progress', 'feedback', 'done']
           && request.resource.data.updatedAt is timestamp;
       }
+      // Only edits of existing imported tasks; provenance is never client-writable.
+      function isValidCollectorEdit() {
+        let data = request.resource.data;
+        let changed = data.diff(resource.data).affectedKeys();
+        return resource.data.get('source', '') == 'email'
+          && changed.hasOnly(['title', 'description', 'dueDate', 'priority',
+            'category', 'assignedTo', 'subtasks', 'updatedAt'])
+          && data.keys().hasAll(['title', 'description', 'priority', 'category', 'status', 'createdAt', 'updatedAt'])
+          && isValidString(data.title, 1, 120)
+          && isValidString(data.description, 0, 1000)
+          && (data.get('dueDate', null) == null || isValidString(data.dueDate, 10, 40))
+          && data.priority in ['low', 'medium', 'urgent']
+          && data.category in ['technical-task', 'user-story']
+          && data.status in ['triage', 'todo', 'in-progress', 'feedback', 'done']
+          && validCollectorList(data.get('assignedTo', []))
+          && validCollectorList(data.get('subtasks', []))
+          && data.updatedAt == request.time;
+      }
       function validStatusChange() {
         let changed = request.resource.data.diff(resource.data).affectedKeys();
         return changed.hasAny(['status'])
@@ -153,7 +177,10 @@ service cloud.firestore {
       allow create: if isAuthenticated() && isValidTask(request.resource.data)
         && !('lastStatusEventId' in request.resource.data)
         && isValidString(request.resource.data.dueDate, 10, 40) && request.resource.data.status == 'triage' && isManualTaskCreator(request.resource.data.creator);
-      allow update: if isAuthenticated() && (isValidTask(request.resource.data) || isCollectorStatusMove()) && createdAtUnchanged()
+      allow update: if isAuthenticated()
+        && ((resource.data.get('source', '') != 'email' && isValidTask(request.resource.data))
+          || isCollectorStatusMove() || isValidCollectorEdit())
+        && createdAtUnchanged()
         && validStatusChange()
         && (resource.data.get('dueDate', null) in [null, ''] || request.resource.data.get('dueDate', null) != null)
         && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['creator']);

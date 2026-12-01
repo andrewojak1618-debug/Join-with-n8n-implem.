@@ -1,0 +1,7 @@
+{
+  "release": "projects/join-n8n-andre-2026/releases/cloud.firestore",
+  "ruleset": "projects/join-n8n-andre-2026/rulesets/809a8c2d-265b-4e36-9c67-2f5379b3a561",
+  "sourceMatches": true,
+  "localSha256": "226ebcf32f65291e701b113ef60d74073a2d48c4066e24d1209781a2e2aca32b",
+  "compileResponse": {}
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "workflow": "collector",
+    "matchedOperationalNodes": 97,
+    "settingsMatch": true,
+    "allExportEdgesMatch": true,
+    "exceptions": [
+      "ticket finalizer refactoring"
+    ]
+  },
+  {
+    "workflow": "status",
+    "matchedOperationalNodes": 16,
+    "settingsMatch": true,
+    "allExportEdgesMatch": true,
+    "exceptions": [
+      "export-only unconfigured cutoff guard"
+    ]
+  },
+  {
+    "ticketFinalizerEquivalentCases": 72
+  }
+]

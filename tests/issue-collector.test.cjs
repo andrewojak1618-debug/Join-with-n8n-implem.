@@ -17,7 +17,7 @@ function runCode(name, input, linked = {}) {
 
 /** Supplies a valid classified mail without using personal test data. */
 function validMail() {
-  return { ticket: { hasActionableRequest: true, sourceQuote: 'Login unavailable', title: 'Login blocked', description: 'Login unavailable', issueType: 'bug', category: 'technical-task', priority: 'urgent', deadline: null },
+  return { ticket: { hasActionableRequest: true, sourceQuote: 'Login unavailable', title: 'Login blocked', description: 'Login unavailable', issueType: 'bug', category: 'technical-task', priority: 'urgent', subtasks: [], deadline: null },
     gmailMessageId: 'gmail-test', mailMessageId: '<test@example.com>', senderEmail: 'sender@example.com',
     senderName: 'Sender', emailSubject: 'Original subject', emailBody: 'Login unavailable',
     deduplicationKey: 'mail-key', reservationId: 'a'.repeat(64),

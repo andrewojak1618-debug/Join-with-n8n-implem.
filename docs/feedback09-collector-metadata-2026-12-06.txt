@@ -1,0 +1,42 @@
+Feedback 09 – ausdrückliche Priorität und Unteraufgaben – 06.12.2026
+
+Anlass
+Neues Video-Feedback: https://www.loom.com/share/eace2d352e4245ceb4eafaffac5dac58
+Beanstandet: ausdrücklich hohe Priorität wurde Medium; Holz/Schrauben fehlten als Unteraufgaben.
+Der exakte Originalmailtext liegt weiterhin nicht vor. Die folgenden Beispiele sind synthetische Regressionen, keine exakte Wiederholung der Prüfermail.
+
+Korrektur
+Vier Knoten im bereinigten Export und produktiven Collector angepasst: Basic LLM Chain, Structured Output Parser, Ticketdaten prüfen, Ticketabschluss vorbereiten.
+Prompt: fachliche Prioritätsvorgaben haben Vorrang vor abgeleiteter Einschätzung; hoch/high/urgent/dringend => urgent, mittel/normal/medium => medium, niedrig/low => low. Zeilenumbrüche bleiben im Modellinput erhalten.
+Deterministische Übernahme gängiger positiver Prioritätsdeklarationen aus Betreff/Body; widersprüchliche erkannte Werte führen zur manuellen Prüfung. Negierte/zitierte Zeilen und bestimmte Steueranweisungen erzeugen keinen positiven Override. Freie Formulierungen bleiben zusätzlich Aufgabe der KI; kein universeller Sprach-/Prompt-Injection-Schutz behauptet.
+Unteraufgaben als verpflichtende Stringliste im Parser. Bis 50 Einträge mit je 1–200 Zeichen. Originaltextbeleg je Titel, keine freien Erfindungen; eindeutig beschriftete Listen werden zusätzlich direkt übernommen, inklusive Reihenfolge und Dezimalmaßen. Speicherung als {title, done:false}. Beschriftete Inline-Listen unterstützen Komma, Semikolon und und/and als Trennzeichen; komplexe zusammengesetzte Titel sollten als Aufzählung mit einem Punkt pro Zeile angegeben werden.
+Originalmail bleibt in emailBody erhalten. Keine Änderung an bestehender Beschreibungskonvention, Kontingent, Reservierungen, Zustellnachweisen oder bestehenden Tickets.
+
+Tests
+246/246 lokale Tests bestanden (241 Projekt + 5 Modell-Startprüfung), darunter 18 neue Metadaten-Regressionen.
+55/55 gezielte Tests am vorbereiteten Live-Kandidaten; nochmals 55/55 am nach Veröffentlichung aus der aktiven History zurückgelesenen Code.
+Fälle: hohe/mittlere/niedrige Priorität, englische Deklaration, Negation, Zitat, Steueranweisung, widersprüchliche Prioritäten, fehlende/erfundene/zu viele Unteraufgaben, markierte und Inline-Listen, Mengen/Maße, tatsächlicher atomarer Commit-Builder, unveränderte Originalmail, blockierter Commit bei ungültigen Daten.
+Echtes lokales Ollama qwen3:4b-instruct: zwei synthetische Baumhaus-/Holz-/Schrauben-Anfragen durch Modell plus Validierung erfolgreich, ebenso optionaler Layoutwunsch mit Steueranweisung (low, keine erfundene Unteraufgabe).
+Zusätzlicher Kontrolllauf ohne Prioritätsvorgabe lieferte ungültig priority=feature; Validierung lehnte dies korrekt ab. Dieser Modelllauf ist ausdrücklich NICHT als erfolgreiche Klassifikation gewertet. Keine stille Medium-Korrektur ungültiger Werte. Die synthetische Modellprüfung nutzte Ollamas Chat-API mit demselben Systemprompt und Ausgabeschema, nicht einen neuen vollständigen Gmail/n8n/Firestore/Proton-Lauf.
+
+Live-Übernahme
+Vorheriger Workflow privat gesichert. Vor Import keine laufenden/wartenden/neuen Ausführungen; Ausgangsversion unverändert. Aktuellen Triggercursor beibehalten.
+Import, Veröffentlichung, n8n-Dienstneustart und Rückleseprüfung abgeschlossen.
+Aktive Collector-Version: 8e06ea6c-c804-4680-afa2-b5d38c5e89b9
+Vier Knoten geändert; übrige Knoten, Verbindungen und Einstellungen erhalten.
+Statusworkflow unverändert aktiv: f6517290-7eeb-4a69-8e06-9889aeb7e0f0
+n8n healthz HTTP 200. Keine Firestore-Regeländerung; bestehende STANDARD-Datenbank bestätigt.
+
+Nachweise im lokalen Arbeitsbereich operations/join-review
+collector-metadata-regression.txt
+collector-metadata-candidate-tests.txt
+collector-metadata-published-tests.txt
+collector-metadata-model-first-result.json
+collector-metadata-model-injection-result.json
+Private Workflowbackups werden nicht ins Repository übernommen.
+
+Grenzen und nächster Schritt
+Kein neuer Mailversand, kein produktiver Testticket-/Zählerschreibvorgang, keine nachträgliche Migration alter Karten. Kein neuer Browser-/Mobil-/Safari-Test. Frontend unverändert, daher kein FTP-Upload.
+Offen: exakte Prüfermail als Regression nachreichen, neuer vollständiger Maildurchlauf mit sichtbarer hoher Priorität und zwei offenen Unteraufgaben; beobachtete Modell-Fehlklassifikation weiter berücksichtigen. Keine endgültige Abgabefreigabe.
+Historisches IC-01 unverändert, SHA-256 2765245b887d621078bae87a9e392ba90b9d7f951cbac18aa08d603792ee546b.
+Feedback 09 bleibt ausdrücklich offen. Neues fachliches Feedback ist eingegangen; ältere Aussagen, es sei nur noch die Testfenster-Rückmeldung offen, sind durch diesen Nachtrag überholt.

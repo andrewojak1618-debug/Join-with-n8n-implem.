@@ -3,7 +3,15 @@ const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
 const workflow = JSON.parse(fs.readFileSync(path.join(__dirname, '../n8n/issue-collector-workflow.json')));
-const node = name => workflow.nodes.find(item => item.name === name);
+
+
+/** Finds a workflow node by its unique display name.
+ * @param {string} name - Exact node name in the workflow export.
+ * @returns {Object|undefined} Matching node, or undefined when absent.
+ */
+function node(name) {
+  return workflow.nodes.find(item => item.name === name);
+}
 
 
 /** Supplies isolated original email and classifier output.

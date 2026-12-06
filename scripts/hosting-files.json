@@ -81,6 +81,7 @@
   "components/css/molecules/stakeholderFooter.css",
   "components/css/organisms/addTaskDialog.css",
   "components/css/organisms/appShell.css",
+  "components/css/organisms/board-detail-motion.css",
   "components/css/organisms/boardAiNote.css",
   "components/css/organisms/boardCreator.css",
   "components/css/organisms/boardDetail.css",

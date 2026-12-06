@@ -90,16 +90,26 @@ test("shows feedback when initial board loading fails", async () => {
 
 
 /**
+ * Creates a toast that records feedback messages.
+ * @param {string[]} messages - Destination for displayed messages.
+ * @returns {Object} Toast stub.
+ */
+function createCapturedToast(messages) {
+  return {
+    hidden: true,
+    set textContent(message) { messages.push(message); },
+  };
+}
+
+
+/**
  * Creates an isolated board action context with captured feedback messages.
  * @param {Object} task - Task returned as the active board task.
  * @returns {Object} Browser context and its collected messages.
  */
 function createBoardActionContext(task) {
   const messages = [];
-  const toast = {
-    hidden: true,
-    set textContent(message) { messages.push(message); },
-  };
+  const toast = createCapturedToast(messages);
   const context = loadBrowserScripts([
     "components/js/core/shared.js",
     "components/js/board/boardDetail.js",

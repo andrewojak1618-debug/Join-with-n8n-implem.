@@ -1,0 +1,20 @@
+FINALER MAILTEST UND HOSTING-WIEDERHERSTELLUNG – 06.12.2026
+
+Geprüfte Codebasis: d7a219ce3c5232c460a9a6adf66244d6f60975e8, veröffentlicht auf origin/main.
+Aktive Collector-Version: 6a15b8fd-d16d-49ac-b328-8106ff0f00c7.
+Wartbarkeitskorrektur importiert, veröffentlicht und nach Dienstneustart aus aktiver History zurückgelesen; Kandidat exakt bestätigt. Statusworkflow unverändert. n8n readiness HTTP 200. 246/246 Gesamttests und 55/55 Tests am veröffentlichten Collector bestanden.
+
+MAILTEST
+Feedback09-Abgabestand-0612-B, Eingang 18:06 MEZ. Automatischer Lauf 7631 von 18:07:58 bis 18:10:37 MEZ erfolgreich; ein KI-Versuch, kein manueller Nachlauf.
+Ticket mail-c769288c5336f6ce36dd492b0867ed4344fd3dc30743b858e82a9670126a7db7: Baumhaus bauen, triage, urgent, feature/user-story; Holz und Schrauben als zwei offene Unteraufgaben. Atomarer Commit um 18:10:34 MEZ erfolgreich. completedCount 4→5, reservedCount 1→0, Limit10. Geöffnete Zählerseite ohne Neuladen 4→5/10; Anzeige wechselte bereits bei Reservierung, Abschluss separat durch Commit belegt.
+Eingangsbestätigung HTTP200, confirmationStatus sent. Neue Proton-Nachricht um18:10 mit exakt passender Ticket-ID direkt gelesen; ältere Bestätigungen ausgeschlossen.
+
+HOSTING UND KARTENPRÜFUNG
+Beim anschließenden Board-Neuladen trat HTTP404 auf. Unabhängiger HTTPS-Aufruf bestätigte404; FTP-Hauptverzeichnis enthielt nur robots.txt. Auslöser des fehlenden Inhalts nicht nachgewiesen.
+194 freigegebene Dateien aus scripts/hosting-files.json wiederhergestellt, vor Upload gegen lokale Paketdateien abgeglichen. Nur öffentliche App-Dateien übertragen, keine internen Unterlagen oder Zugangsdaten. board.html per FTP zurückgelesen und bytegleich bestätigt. Danach 194/194 Dateien HTTPS200 und bytegleich zum lokalen Paket.
+Live-Board erneut geladen, Mitgliedsansicht D. Genau die neue Karte anhand ihrer DOM-Ticket-ID geöffnet: Triage, urgent, 0/2 Subtasks; Holz und Schrauben beide nicht angehakt. Damit ursprünglicher404-Befund und blockierte Sichtprüfung geschlossen. Kein Speichern/Statuswechsel/Anhaken durchgeführt.
+
+NACHWEISE UND GRENZEN
+feedback09-final-mail-2026-12-06.json und feedback09-hosting-restored-2026-12-06.json enthalten bereinigte Referenzen. Alte Nachweise bleiben datierte Historie. Die frühere offene Veröffentlichung der Wartbarkeitskorrektur ist erledigt; dieser Nachtrag versioniert nun auch den jüngsten Mailtest und die Hosting-/Kartenprüfung.
+Kein zusätzlicher Mailversand, Statusmail-/Replaytest, Regel- oder Workflowrelease durch diesen Dokumentationsschritt. IC-01 bleibt unverändert historisch. Keine erneute vollständige Browser-/Geräte-/Regelabnahme behauptet. Exakter ursprünglicher Prüfermailtext weiterhin nicht verfügbar; abgewiesener synthetischer Modell-Kontrolllauf und bestehende Testgrenzen bleiben dokumentiert. Ursache des fehlenden FTP-Inhalts ungeklärt.
+Feedback09 bleibt offen: Testfenster mit Datum/Beginn/Dauer abstimmen, lokalen Betrieb und Live-Erreichbarkeit vorher prüfen, tatsächliche Einreichung und abschließende Gesamtfreigabe bestätigen. Einreichungsvorlage ist vorbereitet, nicht versendet.

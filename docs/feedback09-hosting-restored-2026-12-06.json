@@ -1,0 +1,1176 @@
+{
+  "date": "2026-12-06",
+  "codeCommit": "d7a219ce3c5232c460a9a6adf66244d6f60975e8",
+  "baseUrl": "https://andre-wojak.developerakademie.net/",
+  "initialFinding": "HTTP 404 for board.html; FTP root contained only robots.txt.",
+  "removalCause": "unknown",
+  "action": "Restored 194 allowlisted files from unchanged hosting package using TLS-protected FTP.",
+  "files": [
+    {
+      "path": "addTask.html",
+      "httpStatus": 200,
+      "sha256": "a05735c6dc44ca8dc56f0ed689568cbe4f9bd59c97577b8c0b32f73990bd5b19",
+      "matchesPackage": true
+    },
+    {
+      "path": "base.css",
+      "httpStatus": 200,
+      "sha256": "40d747cf834e545ddf23cf4a00708abcfb199da84f7c6252ea1ce3e794c8abd3",
+      "matchesPackage": true
+    },
+    {
+      "path": "board.html",
+      "httpStatus": 200,
+      "sha256": "37c3add7fdfbc1c5b4915b20a072c78666fa4014fca81958785283361dd34032",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/fonts/inter-LICENSE.txt",
+      "httpStatus": 200,
+      "sha256": "5dd548d31a85f756e01d63e00d7faf1e324103ed3e9102fcbbabf2cc2db6dd39",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/fonts/inter-medium.ttf",
+      "httpStatus": 200,
+      "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/fonts/inter-regular.ttf",
+      "httpStatus": 200,
+      "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/fonts/open-sans-bold.ttf",
+      "httpStatus": 200,
+      "sha256": "75367e6da7d914eaed87883ba51b2a2b5816b5cdbb39f96ec5c81a5b032bfd5a",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/fonts/open-sans-latin-400.woff2",
+      "httpStatus": 200,
+      "sha256": "0e44026ad31376af1b56593cd4acb4f353f8e8789c51759e18f64578e4ef296a",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/fonts/open-sans-LICENSE.txt",
+      "httpStatus": 200,
+      "sha256": "9e7f12fafee50a9b4f7b3004c0fa58990805620d9debb0daf7f75de0d3ad5548",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/add_task_icons.svg",
+      "httpStatus": 200,
+      "sha256": "5f9a46afd5b93f9719ebeacd7aaa5ccf5c35937d585bf6e678e2733dc3d0c33e",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/add.svg",
+      "httpStatus": 200,
+      "sha256": "7e48e85e2367d3c388881684bb21253b1f9b7d02e14ab76f659106e216f923a8",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/arrow_downward.svg",
+      "httpStatus": 200,
+      "sha256": "fe8338dc6dd25728c1a7666fcf5f6659505eebde309a111eb6f0fbca17761d8b",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/arrow_drop_task.svg",
+      "httpStatus": 200,
+      "sha256": "7d55b7bf35f0d02e5e0d88771eb07f481a67819a52e2628320be00b187f65dc2",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/arrow_left_contact_detail.svg",
+      "httpStatus": 200,
+      "sha256": "5265f18fa8b5947c6b60c1f92e30ad8b1e59249e8a27b57ff297bb1f01e02c73",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/arrow_upward.svg",
+      "httpStatus": 200,
+      "sha256": "766c64946f7ccb697fb63abf1938c6289f38b894ff995cb2e6a2c7c3e13e96e6",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/board_icons.svg",
+      "httpStatus": 200,
+      "sha256": "8d47eb00523b2e37b689aa520c6f1ed401a385e6ddbf4f1b54aff41daa1b8fe5",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/call.svg",
+      "httpStatus": 200,
+      "sha256": "a18bfa05cc7967eab766cdfaffd9380b08f711099284fb4c8dea9625883301bc",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/cancel_icon.svg",
+      "httpStatus": 200,
+      "sha256": "7f555e48e1e71d63de2cc4e19b5c0e203e49d0441b0de2f97a201217f3c6d025",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/change_task_mobile.svg",
+      "httpStatus": 200,
+      "sha256": "d54c76e58464642bb6319b66a3055085c4b59bffc32e8f7489919ae7e5027e07",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/check_done_icons_white.svg",
+      "httpStatus": 200,
+      "sha256": "107f4251d4b7e33c2396e130f593090741f64da1f69e96c5631d8e11cf30be2b",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/check_done_icons.svg",
+      "httpStatus": 200,
+      "sha256": "d7268e36a3c033ee3350e1757d0aa162aec8c021e831cc664dda51871c0e7d2b",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/check_edit_subtask.svg",
+      "httpStatus": 200,
+      "sha256": "39e44df8680970b0ea6151c65b82511090cb74d0073664f906b62566a3993a14",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/check_icon.svg",
+      "httpStatus": 200,
+      "sha256": "4bc71974d31681aeb4981d43ee67c66c44b68a43b95659b3f4b98b1f13782740",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/check.svg",
+      "httpStatus": 200,
+      "sha256": "f659fdf80e30c054dd8d277f581edfdf44805110672124786eb44237936340ee",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/contacts_icons.svg",
+      "httpStatus": 200,
+      "sha256": "1d0eaf631363001be9abe72a47c6751c42d0c4baa6366d9092752c9d322b9d88",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/delete.svg",
+      "httpStatus": 200,
+      "sha256": "59e07e5b459f9ef5c585a4be3868969a77a186a3e4b8223484294aabaa09d5b1",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/edit_contact_detail_view.svg",
+      "httpStatus": 200,
+      "sha256": "8e390a568825dd31c5478143bbc71340138d75954bd1e982887be4ddd41a69bc",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/edit.svg",
+      "httpStatus": 200,
+      "sha256": "00bcf253a3d3625df6f8faf951049265f244d501059a138338f4f520e1f049ba",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/event_icons.svg",
+      "httpStatus": 200,
+      "sha256": "44d8507d8122f82cae820548fa4c69fcc3e81d0adacff5dff7b39d3aecbf3042",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/event.svg",
+      "httpStatus": 200,
+      "sha256": "740c7dc6365196b3c776892c67721e945cb9ce16bc642c95850cc41fa759bb39",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/favicon_white.png",
+      "httpStatus": 200,
+      "sha256": "6816b774ffc97ecefe43dbebe7d4c84cc2232ed44a98f717e3a2d19c85bcc0ea",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/globe_icon.svg",
+      "httpStatus": 200,
+      "sha256": "b49bf6a0d2c7070f035ac29261a53e886a3bc56efb411908e2217e832719afd9",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/green_arrow_down.svg",
+      "httpStatus": 200,
+      "sha256": "29c88d24b5c73a66b76560a1184a4cbf0f42e7fba20396cb041016cbb1752bdd",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/help.svg",
+      "httpStatus": 200,
+      "sha256": "30fdc61ad9b3024cd87cd4d27e0592f5d1f0515d024db86a7de341e7de41f7d4",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/Join logo vector.svg",
+      "httpStatus": 200,
+      "sha256": "80b8f110f5847e28db2a91ebe178eb33633e543bf0da5f7ce8c56b63ceef9817",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/join-request.svg",
+      "httpStatus": 200,
+      "sha256": "f55c8f24d27f6c9cfd6eb06a84b481bc815ca391d8269c09df58b64034696774",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/join-signup.svg",
+      "httpStatus": 200,
+      "sha256": "24a616d3974cd2975eb49d0c7d8f729e9b8f10192ed08b8a1a47b587080b25e9",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/lock.svg",
+      "httpStatus": 200,
+      "sha256": "e25182934a58293af6afa5d377da5a19a77ab5fb49acf2ad91d934c9640af3f2",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/Logo for Favicon construction.svg",
+      "httpStatus": 200,
+      "sha256": "f756f8ae1b7b91a7d63476962d29c63e781d84b147b3469227cd2d41c6037cc5",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/magic_wand.svg",
+      "httpStatus": 200,
+      "sha256": "5d306ebc7195418d2ab7681798e668929fb82ae4c7899ce2a5fd762a6768b0dc",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/mail.svg",
+      "httpStatus": 200,
+      "sha256": "9a5c08d6b43dbe2778be72a24fa61992d9e06179826e19b62f2f5ca77d0b5e90",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/medium_even_orange.svg",
+      "httpStatus": 200,
+      "sha256": "d03730b1d45cee97caaec0762c54a5d00ca988021136643f66f67bdbe7abcac7",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/medium_even.svg",
+      "httpStatus": 200,
+      "sha256": "129d20f3e95cef8486432c21c4eb7872b3244be51cf04eabe2eefc9734aab8fd",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/move-task-toggle.svg",
+      "httpStatus": 200,
+      "sha256": "f563e01a0880ee6577408834beed42298b136dc2029207b21f505fd5cf2dac79",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/person_add_detail_view.svg",
+      "httpStatus": 200,
+      "sha256": "abd6e6d2dacbd8ffa6e7fdadf114d0295cd85bd63dbb57a1822b94fd1b0d11e6",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/person.svg",
+      "httpStatus": 200,
+      "sha256": "3fb0ad87849227d84e85c68fcd448f6ecdc3549a8efb6b3152b867a248078d07",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/red_arrow_up.svg",
+      "httpStatus": 200,
+      "sha256": "62637460979a9ae2a3b592f4917e06df165fc6582ce851e587b6538e70e2bef4",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/search-click.svg",
+      "httpStatus": 200,
+      "sha256": "dc21de430d8f02598bb0ef3829c4b7fe707c241238108243e0ec0187a3334d5d",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/search-default.svg",
+      "httpStatus": 200,
+      "sha256": "27176cab416e96d16c9b759ecae6ff047def0e84ee0581ea6427d345bba51726",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/send-email.svg",
+      "httpStatus": 200,
+      "sha256": "9f7c91612196bab4e5feb2044502e0a843a86a779c8d8f01c92ebd70cfae2bde",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/stakeholder-work.svg",
+      "httpStatus": 200,
+      "sha256": "dbea2eb67a37a182eb7bcfd04365a06457489681e06213d1e76b885773a19a4a",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/summary_icons.svg",
+      "httpStatus": 200,
+      "sha256": "e0f22177481eb912c41c410d86d029e12f6fb6fe7cd4b689e388d145d897aba9",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/summary-board.svg",
+      "httpStatus": 200,
+      "sha256": "8d025b0d79941f5e1bc20385375bbd09fd274ff19a62535f2fffde1bbb5fba3e",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/summary-done.svg",
+      "httpStatus": 200,
+      "sha256": "78cd8d66cad279783c9bc9be6733dcdeee9920ef58fe0c94e6adebaa6f82a2e7",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/summary-feedback.svg",
+      "httpStatus": 200,
+      "sha256": "00d182d51158044a3ce4c5a025de6b5d9614b8b4887fe603da1abbf8bfc09e86",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/summary-progress.svg",
+      "httpStatus": 200,
+      "sha256": "208a9ee86ec7f91fc73780fe671f200f57acccc4ee162a2acf75fce282c02258",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/summary-todo.svg",
+      "httpStatus": 200,
+      "sha256": "8ad127a01fd84a40d793b430da335e1a7fdd922953a4480316728ca3607dd394",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/summary-urgent.svg",
+      "httpStatus": 200,
+      "sha256": "636b59b7dfe978de4c75b2c4ebafa322f2259c8cde2186a5fb0baf353e4221c7",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/team-members.svg",
+      "httpStatus": 200,
+      "sha256": "a8c090daea2e9a5cef5e1ab1fd6768c3d57746c12c9173b57dda9c5915e7d77b",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/to_do_pen_icons_white.svg",
+      "httpStatus": 200,
+      "sha256": "c7acef4d45f2ef66f832ae117ff18a89302ad369835c5dc037dd81a22396b8e3",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/to_do_pen_icons.svg",
+      "httpStatus": 200,
+      "sha256": "a136544e4ea0328281113710eb890dd7b2aad6b645f0ced225b02dd0cef8ec7b",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/urgent_icons.svg",
+      "httpStatus": 200,
+      "sha256": "cd6ece3c3be7f8f718a43e839c13bb9f505c83dc5cd84609c80d253d735a12d1",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/visibility_off.svg",
+      "httpStatus": 200,
+      "sha256": "48e35413654251f7661470a13c14cc6127c0a24b6c8f9b254d75083c772764df",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/icons/visibility.svg",
+      "httpStatus": 200,
+      "sha256": "80373e9085a8e3256f4085fa17295bdfda180b69034d28c5b228e9c62234e9c8",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/limit-megaphone.svg",
+      "httpStatus": 200,
+      "sha256": "610025cbd180108461583dd5664ebd28918fa4b31b83ef21a2c8178c98f62cd0",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/stakeholder-limit.svg",
+      "httpStatus": 200,
+      "sha256": "d6ba44db7eddf9b05245f3571e329fecf7532cc529a455099c309f67e6dd8304",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/assets/img/stakeholder-request.svg",
+      "httpStatus": 200,
+      "sha256": "9008b2093ddbed1d5366600d981db0b6d112346369ec678a61a1ceef5cd56ce9",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/addTaskValidation.css",
+      "httpStatus": 200,
+      "sha256": "118dd3afa9762d3da1ae3e2b43e3b6c7f7aa98832a8482e06affa4804561e1a0",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/assets.css",
+      "httpStatus": 200,
+      "sha256": "1271d0ca01f198460514cc97a79e85c58c77ed2301f223bc82dbcd284522942f",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/auth.css",
+      "httpStatus": 200,
+      "sha256": "ef169fdb07b74db29f578d955fdc150cf4cabf867a5989ce14b3e798e6699777",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/boardStatusPill.css",
+      "httpStatus": 200,
+      "sha256": "8f0cece2ceea2637e7c074e7e2ee0876ae5962f2bd49c0af71da122d9e7cd43e",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/buttons.css",
+      "httpStatus": 200,
+      "sha256": "a204e56090220b5c1338b3ff21fc571c7faa1e02c85063cf6ecd4fe1e2857163",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/color.css",
+      "httpStatus": 200,
+      "sha256": "31972e04c26de8c189841ec3a7d98ee4fec207bf2cfd88da9479f1ddb96556a2",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/contactDropdown.css",
+      "httpStatus": 200,
+      "sha256": "d7492c91829662e59a654aa1487296871f27e4b217eee7231d47b91e049a87a9",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/datePicker.css",
+      "httpStatus": 200,
+      "sha256": "425bcd609eee8284919fe9b8646edd9253607f96dee0810edb4f818b673f64af",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/languageSwitch.css",
+      "httpStatus": 200,
+      "sha256": "223cd99b3288755e06d335f151b34e481728e3c22083d5a886ea637710fe8cda",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/orientationNotice.css",
+      "httpStatus": 200,
+      "sha256": "789c8ac592560241167ea0cee88fc5ade24b876b9a03c4f808a1c72a13fd6949",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/pageTransition.css",
+      "httpStatus": 200,
+      "sha256": "254250bb5380ba57d4a049d1ce5f49cf695579d8fa04e63e20a4017305d8fca9",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/primaryCheck.css",
+      "httpStatus": 200,
+      "sha256": "908621050407028946c882abd6f9134a59f302cb49cb400e98a15f439792b21c",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/molecules/stakeholderFooter.css",
+      "httpStatus": 200,
+      "sha256": "5fc017e1c63a827a0ebba1816ce27e716e6f18caa0d0324551858c49ba65280c",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/organisms/addTaskDialog.css",
+      "httpStatus": 200,
+      "sha256": "7d44e5d1965019cff513c84ded610f4190d8b1f2e37de5b7e0d3051dba2658e8",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/organisms/appShell.css",
+      "httpStatus": 200,
+      "sha256": "a7ab6bad9f5eb5d201f3670e5a4c22e800b8f93a16aebae8776a952db24fa4bf",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/organisms/board-detail-motion.css",
+      "httpStatus": 200,
+      "sha256": "c74ad79e438332c4ea4dab5fe63db40dd4961e7ee486329fafb260f4be76180a",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/organisms/boardAiNote.css",
+      "httpStatus": 200,
+      "sha256": "cd9b58267546f162eacfec3440794b56a7395d2297f9beb918703554436094e9",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/organisms/boardCreator.css",
+      "httpStatus": 200,
+      "sha256": "90ccfb58f0f307014736ff5954d3928b9ace2a9b3224038d26a9c4ca2b258d04",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/organisms/boardDetail.css",
+      "httpStatus": 200,
+      "sha256": "41b4422d060635c6ab75e8f20634d6d2d7f145d152edd017a08ca5ab734fa340",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/organisms/contactsDialog.css",
+      "httpStatus": 200,
+      "sha256": "606c541a90c17323bc8fb7e5b3b2b4f88ec69d15a3e40e9e64278089b62f4413",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/organisms/contactVerticalDialog.css",
+      "httpStatus": 200,
+      "sha256": "e8d08ca9019425b341040c94bf532a3a07f23f0f118f6add9225f6da02a3d370",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/addTask.css",
+      "httpStatus": 200,
+      "sha256": "3e06949657244d224ef0620b54af39bbfc65f6eef9ad6086c19fd1e66d2e50b9",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/addTaskResponsive.css",
+      "httpStatus": 200,
+      "sha256": "1a683fb82eb9de444c781874acfd69162905e6ea0e322b6b5e2e690beec1599f",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/addTaskSubtaskItem.css",
+      "httpStatus": 200,
+      "sha256": "63c6c9875f8b389362569f0647b02f5062c51ded666bff7344b8fdce553cc38c",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/board.css",
+      "httpStatus": 200,
+      "sha256": "6a1758b4c32897d2740c2eaa9138a687c2c121a7ee4028e1fcc16a0e75cb66dd",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/boardCardMove.css",
+      "httpStatus": 200,
+      "sha256": "a9fb20edae7b292f9db3ab5b521bf8ea094587c506033e114dfaf6f50c928c5b",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/boardColumn.css",
+      "httpStatus": 200,
+      "sha256": "793e8173b4daeddff206d8e51fec396e817d49eeb1c735cefc56ffefa861f733",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/boardResponsive.css",
+      "httpStatus": 200,
+      "sha256": "23493273faacc4896f20a6c3d3b3653d1fb19e695ba1b777526396d6fe68d0aa",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/boardSearch.css",
+      "httpStatus": 200,
+      "sha256": "9e3b2080b0d46458d11ca8254c4c2e7ee86336c3a6fac35a505f2af4b66472c2",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/contacts.css",
+      "httpStatus": 200,
+      "sha256": "fabbd9e55637af81b992c8574e9a1cb97f40aa43ccb89c1d4f794a0de55eb5a0",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/contactsDetailDesktop.css",
+      "httpStatus": 200,
+      "sha256": "b82f9f647aca3ca994a588ef6fd637ebf7a81411427854c6d32428d5aec7f2c2",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/contactsMobile.css",
+      "httpStatus": 200,
+      "sha256": "54634308c3bb276fd6b9642f0bc898be7d88d914cb9ad28bd85bd80c8adae32a",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/email-mask.css",
+      "httpStatus": 200,
+      "sha256": "ca4b1bd983a9eb80c950752d1782d9655bea6ae20233a2d528b66eb5dc8160cd",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/help.css",
+      "httpStatus": 200,
+      "sha256": "53cdc7e918a3070a14595fa4e9c71ab3712501110a95b880d66dca4e85a11ebe",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/legalNotice.css",
+      "httpStatus": 200,
+      "sha256": "272a6dec4c3292957158fc43e96da475262a589e864fcac49f25026a7c92997e",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/login.css",
+      "httpStatus": 200,
+      "sha256": "69f9a482b274af1da0e1c32c984a41ef25a89ca2b6d731422cee3e67b82f469c",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/privacyPolicy.css",
+      "httpStatus": 200,
+      "sha256": "dbd69a7ca10c40a3be55f347069432a73879ba0a2c71490df4eb00bf866c0e64",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/signup.css",
+      "httpStatus": 200,
+      "sha256": "95f30594cc667d34208374531d3c5004e75b0d92d0cc5871b811ada047dcaef9",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/stakeholder.css",
+      "httpStatus": 200,
+      "sha256": "eea714dfbe2f291e023123cb7185cfde4e3639b2eb4e16b0452e244b7e6a7fe4",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/summary-responsive.css",
+      "httpStatus": 200,
+      "sha256": "dff1b4eda13c484d1257fb62a625b7d53b84067296caa85a191cf4df6f11dd66",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/summary.css",
+      "httpStatus": 200,
+      "sha256": "e7d8cd0487e28fb4229094f02769e711a4e13695f63a8cf4a0d12f7629e4be69",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/css/pages/welcome.css",
+      "httpStatus": 200,
+      "sha256": "6a488d6dfe2eccee611e07e5c16124edf9f846225c35afeaa8b652ce226a422f",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/atoms/authBackLink.html",
+      "httpStatus": 200,
+      "sha256": "6166345df592e0c60cb8bda3601edfc49a7715d3d42167fe9dd9a915194d98da",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/atoms/authLogo.html",
+      "httpStatus": 200,
+      "sha256": "6f3287e949fe4c0f16dff52421977865b2befc9c0976db21a88ad1c96e7e27fa",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/atoms/authSubmitButton.html",
+      "httpStatus": 200,
+      "sha256": "d71a101a5adebb3f7d6bf02f7f3ca8a2221e91b6a1a2467bbb26e20ca31c64f3",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/molecules/addTaskDatePicker.html",
+      "httpStatus": 200,
+      "sha256": "7a3961f11e04d63a0f339c749c1e7983d3af6b5395183035db0532a53c8e53fa",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/molecules/authFooter.html",
+      "httpStatus": 200,
+      "sha256": "0b78aadcced006a62c65b31725bd1fe1d6334c9e99c0043feed731b7bb0a967a",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/molecules/privacyConsent.html",
+      "httpStatus": 200,
+      "sha256": "ac5e418f923f09a5fa2d7d8c6bbdfdbfd22952e864a5b2c54df5368ff85d106d",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/molecules/signupTransitionLoader.html",
+      "httpStatus": 200,
+      "sha256": "e92cd72991dd590b6c1a5d418707e4ef08363d1c7ca8840ac4df843f7325e90b",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/organisms/addTaskDialog.html",
+      "httpStatus": 200,
+      "sha256": "300b5980a1c0af36186f4d4e8ce77e2e60b173ce4eaa9696c5be6cde77630c20",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/organisms/addTaskForm.html",
+      "httpStatus": 200,
+      "sha256": "915bc637d7d242d417f1beaceebc68fdcb38d792a46a300aee406b0979400ce4",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/organisms/appSidebar.html",
+      "httpStatus": 200,
+      "sha256": "ab93313b19b97e8f27d88226be7b76297a69cc400fca6f1876019801d0b5653f",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/organisms/appTopbar.html",
+      "httpStatus": 200,
+      "sha256": "a8c5ae650e495a075c77263afd7ae412c5ef43e577a472f4d4edc4010dbff40f",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/organisms/boardDetailDialog.html",
+      "httpStatus": 200,
+      "sha256": "2923dbb833f56f0361877557729b0b85a6cbed83bb3c5e62ea4f903f055d4bfd",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/organisms/contactAddDialog.html",
+      "httpStatus": 200,
+      "sha256": "6eb4a0678364bd5bc0ff814a0aa208dbe03e6ce4ced6e339779bc1fe723e0228",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/organisms/contactEditDialog.html",
+      "httpStatus": 200,
+      "sha256": "fb2884d31f6e01cc9232406d4ef03293f1c6a10e2cc0e5f4bead42dc2c783648",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/organisms/loginForm.html",
+      "httpStatus": 200,
+      "sha256": "800169ee26132ae2063a7c468dd0278b12e8b47dcff498ea2406ba2a8702219c",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/organisms/signupForm.html",
+      "httpStatus": 200,
+      "sha256": "1f4460e001941ff9356714dea40f2132dad48855c26f2e8bcfaae256c77db3f4",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/pages/addTask.html",
+      "httpStatus": 200,
+      "sha256": "e0745a5b2ea0344224bfeba6aed493318fe1b7f37426b1fde79e58dbbf61c29a",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/pages/board.html",
+      "httpStatus": 200,
+      "sha256": "31a942ee08b04f23c45222f49ca1479d877bf9126967bb10763298a2d4686885",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/pages/contacts.html",
+      "httpStatus": 200,
+      "sha256": "7f3d69eabd2b687d5bab0e4f67a8185c5bc3af54bc87425ccc609bf1fb7b97f3",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/pages/help.html",
+      "httpStatus": 200,
+      "sha256": "2f13c8c032f347f9d9f35dda81b8ac858be1f9581cf32926fc30c89081de68b7",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/pages/legalNotice.html",
+      "httpStatus": 200,
+      "sha256": "2209fb551e9c90ca8a4d9c8ea6977e5e9bcababed41d8223f506196ccdc00e1d",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/pages/login.html",
+      "httpStatus": 200,
+      "sha256": "67ae5eb54e6152ef70e6b7104286e2a30790105018b1e8a3e87a43895d62b553",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/pages/privacyPolicy.html",
+      "httpStatus": 200,
+      "sha256": "f7c8c7511e7c6d73f671802cce051d28d7ce78226ee22d25c37115aacf069112",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/pages/signup.html",
+      "httpStatus": 200,
+      "sha256": "52a912b621b30a3de861b1fb5afb31d6c8b2d63a3d5dd6ca462388a63a14e470",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/pages/summary.html",
+      "httpStatus": 200,
+      "sha256": "3cb163b55de487d6752c0bbcfed66b2882194be5c93fa22f27005b255530204a",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/html/templates/appLayout.html",
+      "httpStatus": 200,
+      "sha256": "b5bc1e170121912caebf776f99312931fca42a663b585e65e059d321a930abac",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/addTask/addTask.js",
+      "httpStatus": 200,
+      "sha256": "abbef09017ce06a1d0382f1a8960982cf8941793f7e91187a7bed316da9fc0ae",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/addTask/addTaskAssignees.js",
+      "httpStatus": 200,
+      "sha256": "821080f6e03606cce9737d2800a99f072381bfdedcc6d084f318f6bd7451c7ce",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/addTask/addTaskCategory.js",
+      "httpStatus": 200,
+      "sha256": "285ca7a9fb2a7500e131d3c7da1c4504ca4323a3c620a88c7a27885e0aa98b78",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/addTask/addTaskDatePicker.js",
+      "httpStatus": 200,
+      "sha256": "0f395def78f558d3135e3492a40f50556586e013a92a99e3fe409c925a0ca60e",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/addTask/addTaskSubtasks.js",
+      "httpStatus": 200,
+      "sha256": "7d4baf31f70ed0e0172cf3d714c4f874352ddf82eb479a9b32a0f47f36d7c80a",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/addTask/addTaskTemplates.js",
+      "httpStatus": 200,
+      "sha256": "aeebdf9906ec498172a4aec7de5b695c4f1cd552b987a97746424022b477b7b0",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/addTask/addTaskValidation.js",
+      "httpStatus": 200,
+      "sha256": "fb70b1f78a3419105c22ca50b6c8861c65cb849e0688a3d6a1a12a3050445731",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/addTask/addTaskViewData.js",
+      "httpStatus": 200,
+      "sha256": "3d8a8f98965fb8790735048bf36203dbb244499313213328c3d34fcb8a1e146f",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/auth/auth.js",
+      "httpStatus": 200,
+      "sha256": "0c7cad76483f880634357db50dc33b99a63e95f2655165a3399eb666c2db9d94",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/auth/login.js",
+      "httpStatus": 200,
+      "sha256": "a49573b82b9f8adc36f69821ef825367b0ff8d8140136cee19760610001dadc7",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/auth/passwordVisibility.js",
+      "httpStatus": 200,
+      "sha256": "25172362a9ca7871c1e7164166b5620e27898118d352ba966568e2c4b63d93f2",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/auth/signup.js",
+      "httpStatus": 200,
+      "sha256": "f78d36dca66c54ea32b2399dbfe38077ffb159fbcfbe0cc2e1312a825f3a3e72",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/board/board.js",
+      "httpStatus": 200,
+      "sha256": "c445a57bbf9aa42a2002afe6b47b0696abeaca692a973fc5139978addd4a8abd",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/board/boardAddTaskDialog.js",
+      "httpStatus": 200,
+      "sha256": "f8014cf1315da1c40a5da2934db57afb262d025b00f0c4431da8386e06122855",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/board/boardDetail.js",
+      "httpStatus": 200,
+      "sha256": "ff81ecf9621017c08d89cc25943415d62831a0ff6c5013e12c8aec589c86cd35",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/board/boardDnd.js",
+      "httpStatus": 200,
+      "sha256": "21655644f9164392ce0b02d03fc3bc49846a8ace85400bf9b66cf93bf7fcc4ae",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/board/boardEdit.js",
+      "httpStatus": 200,
+      "sha256": "907cc824b80b49bc28b407540c05e445c9e2e7c2da0412a057a8bcfb4754cfff",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/board/boardEditDropdowns.js",
+      "httpStatus": 200,
+      "sha256": "d35fecbfd0ffff61895b433861851fcad26a2395fe79c8fb8f12291424d6e123",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/board/boardEditSubtasks.js",
+      "httpStatus": 200,
+      "sha256": "b1ed73fe0696971be0fac9e0c69b71028cb9032bb84f4f00034d40d37f84d4b2",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/board/boardSearch.js",
+      "httpStatus": 200,
+      "sha256": "19d1b51cfb87c8af063f66ae621b4914e0637a1a43f3e4e4817e20b44b74172e",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/board/boardTemplates.js",
+      "httpStatus": 200,
+      "sha256": "70cf4c8f67b95a98aac6d9bb41e550652122631b3a983fc8c6cde0ab3f6088fc",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/board/boardViewData.js",
+      "httpStatus": 200,
+      "sha256": "ae19df8553062d87983bf826e0dbcbf17255095eabbee29e237f3292bd6fd99a",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/contacts/contact-validation.js",
+      "httpStatus": 200,
+      "sha256": "a38da6f6648aad1362cc39cfb0cb990ecc2e7be0bc10f0bace78899e4be11d23",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/contacts/contacts.js",
+      "httpStatus": 200,
+      "sha256": "d45348305dced1e5648c5899b5641fc4acc8f662fa6429fa7104053775e8ee14",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/contacts/contactsDialog.js",
+      "httpStatus": 200,
+      "sha256": "be01e0aed98ada1b4a3e46f562bce4a0a8364a091b70dc30dec51ee683ff708f",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/contacts/contactsStore.js",
+      "httpStatus": 200,
+      "sha256": "16c4cd32eb1f10a52a48ef191b570dcbe105abf839ac4424e2e3754fcfe58442",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/contacts/contactsTemplates.js",
+      "httpStatus": 200,
+      "sha256": "7b0341f592d85478e95078d2687cee5d48362dcda0c72ecee522c607b87f69a5",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/contacts/contactsViewData.js",
+      "httpStatus": 200,
+      "sha256": "5000bf9e050e9fe573079421df318c3ea54c575560e2016d07e877681430fcc0",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/core/appTopbar.js",
+      "httpStatus": 200,
+      "sha256": "ff48adea562d0cd76e12b7bc6c9bc3f1ace79236fb1394c03e48bb45251ddce3",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/core/appUser.js",
+      "httpStatus": 200,
+      "sha256": "06aac1f959d41056c004cd32c0a28188aa1c247daf4bfc0b1f68f6e599126925",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/core/dialogFocus.js",
+      "httpStatus": 200,
+      "sha256": "0cd58fb5d81c182eb9be734235143cd824459ccce6092de1db09a777e089db23",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/core/help.js",
+      "httpStatus": 200,
+      "sha256": "264a097617bde379831621846a2ec36d1607bc10359433510c598c7a19e57122",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/core/htmlIncludes.js",
+      "httpStatus": 200,
+      "sha256": "31c298c4ee69d26e8240e4b166e2b2ffb611f16671611471d3c44287ea5570f8",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/core/pageTransition.js",
+      "httpStatus": 200,
+      "sha256": "f2731c6f55df3754cd7c50b76aa09e4ccb8eb85223e30a91de0c83f4bbb4e13c",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/core/primaryCheck.js",
+      "httpStatus": 200,
+      "sha256": "3d3beb6ad78a09855c7c855c730970a1471602e1bf6f9bccdad5df812e8b77ed",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/core/shared.js",
+      "httpStatus": 200,
+      "sha256": "e460c1189dc4f4fc5a23ae51fb515f0f6f3a2207e20b8396d6b7745f4214be3d",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/email-mask.js",
+      "httpStatus": 200,
+      "sha256": "c9994bfa4d0ea6d84673e9bbddfbd4d4c1610887cff777a3a3273325de2505a2",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/firebase/firebaseAuth.mjs",
+      "httpStatus": 200,
+      "sha256": "13177ffb2ea07695ec2761b0a8673daefc99fdae39d737552c13856aae980675",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/firebase/firebaseConfig.js",
+      "httpStatus": 200,
+      "sha256": "51a59a8e736466662b6d9c5e2939689574e6b06d4ebde3a9d7409a0b4d030408",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/firebase/firebaseContacts.mjs",
+      "httpStatus": 200,
+      "sha256": "3cd0678e9ee7ca4d04973a7376c59fab50d8afd37f8f7ad036f04fc9d894cf0b",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/firebase/firebaseLoader.js",
+      "httpStatus": 200,
+      "sha256": "b14c576c10070712e7db025f16bbbab83a8415edcc313003bf5b029357534342",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/firebase/firebaseTasks.mjs",
+      "httpStatus": 200,
+      "sha256": "d36c0f8768003312fa8496f53158dafb4cecd99c0a87bd8e2a6a9e750462a788",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/legal/legalLanguage.js",
+      "httpStatus": 200,
+      "sha256": "2344465de40348fd2cfb5154f322dbae71a801c1ade59d5ab6578c4712672985",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/stakeholder.js",
+      "httpStatus": 200,
+      "sha256": "12d48c798f3bebbbfff45567bc5550def9015709f1e0bd997bed7cb37a5b9166",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/summary/summary.js",
+      "httpStatus": 200,
+      "sha256": "425f3dea17b72cdf9e047a3f9fd0c840e94ffbbd07b9cd1c5cab4a610b92a27e",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/tasks/tasks.js",
+      "httpStatus": 200,
+      "sha256": "f056c018615b04bc0186f0fd0aa26887ccedc47413a5e485b4e56cc279a7ca96",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/tasks/tasksStore.js",
+      "httpStatus": 200,
+      "sha256": "9b24ba1d9fa9362038156572aad48695d221c6338e928297a75fe44eab9e6f46",
+      "matchesPackage": true
+    },
+    {
+      "path": "components/js/welcome.js",
+      "httpStatus": 200,
+      "sha256": "7ddbb39da1b30b2d271c57eec90ee2a603d0ecbfe0b92663e2bbfda68e6544bb",
+      "matchesPackage": true
+    },
+    {
+      "path": "contacts.html",
+      "httpStatus": 200,
+      "sha256": "55c9d65185067f20e5a9849cf6cdd6f218a36f14b6a9d1caf72a645d538f847d",
+      "matchesPackage": true
+    },
+    {
+      "path": "email-mask.html",
+      "httpStatus": 200,
+      "sha256": "a9cbafba10b136223c7dd78d720b367a42fdd11bc0f0a3414850269d575b7b19",
+      "matchesPackage": true
+    },
+    {
+      "path": "help.html",
+      "httpStatus": 200,
+      "sha256": "7db9aa3fd0e56339fec2ee7dff2e1bf9a94d996827fc17a038f39702f90facac",
+      "matchesPackage": true
+    },
+    {
+      "path": "index.html",
+      "httpStatus": 200,
+      "sha256": "7a0601409906458d765900a377ab7df6744bbef32a427d74de253cf8404a0a6b",
+      "matchesPackage": true
+    },
+    {
+      "path": "legalNotice.html",
+      "httpStatus": 200,
+      "sha256": "c3bcefbc70d0adc6d6c5e92704d9d8af308ba74a276d46353b6a17de83387a72",
+      "matchesPackage": true
+    },
+    {
+      "path": "login.html",
+      "httpStatus": 200,
+      "sha256": "1daa31ddb471e2a4369c7198d785ce3611ef8ff9821bfab5c104c3e3ad7e2504",
+      "matchesPackage": true
+    },
+    {
+      "path": "main.js",
+      "httpStatus": 200,
+      "sha256": "89ecd80fabcffec525831a910bfc0b85a9bb6b8b167955dd9c3f35b2bd9f3980",
+      "matchesPackage": true
+    },
+    {
+      "path": "privacyPolicy.html",
+      "httpStatus": 200,
+      "sha256": "fe4a690b91e6c78c87c1a80678ddf8b1d4d2e3103c5fa338899b5705f54d4e85",
+      "matchesPackage": true
+    },
+    {
+      "path": "signup.html",
+      "httpStatus": 200,
+      "sha256": "747c53c2f42602ac7e9d9001598f67800e72cdf2dfe0b8dce22ccf619997d1bf",
+      "matchesPackage": true
+    },
+    {
+      "path": "stakeholder.html",
+      "httpStatus": 200,
+      "sha256": "22e5e9a7afc171865a2c3e908ae8e646ad1789f90333ed15ea38f2010f58f235",
+      "matchesPackage": true
+    },
+    {
+      "path": "summary.html",
+      "httpStatus": 200,
+      "sha256": "0447ec61c21998e7430c424ad87275461d85b52e276035c49af5c91cb308cae2",
+      "matchesPackage": true
+    }
+  ],
+  "boardUiVerified": true,
+  "feedback09": "open"
+}

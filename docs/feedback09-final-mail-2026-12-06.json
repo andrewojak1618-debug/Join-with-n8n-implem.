@@ -1,0 +1,46 @@
+{
+  "subject": "Feedback09-Abgabestand-0612-B",
+  "commit": "d7a219ce3c5232c460a9a6adf66244d6f60975e8",
+  "collectorVersion": "6a15b8fd-d16d-49ac-b328-8106ff0f00c7",
+  "execution": {
+    "id": 7631,
+    "status": "success",
+    "startedAt": "2026-12-06 17:07:58.824",
+    "stoppedAt": "2026-12-06 17:10:37.275"
+  },
+  "ticketId": "mail-c769288c5336f6ce36dd492b0867ed4344fd3dc30743b858e82a9670126a7db7",
+  "priority": "urgent",
+  "subtasks": [
+    "Holz",
+    "Schrauben"
+  ],
+  "commitTime": "2026-12-06T17:10:34.160614Z",
+  "counter": {
+    "before": 4,
+    "after": 5,
+    "reservedAfter": 0,
+    "limit": 10,
+    "uiTransitionWithoutReload": true
+  },
+  "confirmation": {
+    "statusCode": 200,
+    "id": "1a24c5603589a899"
+  },
+  "protonVerified": true,
+  "boardUiVerified": true,
+  "boardBlocker": null,
+  "boardVerification": {
+    "ticketId": "mail-c769288c5336f6ce36dd492b0867ed4344fd3dc30743b858e82a9670126a7db7",
+    "memberView": true,
+    "priority": "urgent",
+    "openSubtasks": [
+      "Holz",
+      "Schrauben"
+    ],
+    "completedSubtasks": 0,
+    "status": "triage",
+    "afterHostingRestore": true
+  },
+  "historicalBoardBlocker": "Initial reload returned Not Found; resolved by restoring the hosting package and subsequently verifying the exact ticket in the live board.",
+  "feedback09": "open"
+}

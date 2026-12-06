@@ -46,19 +46,23 @@ that turns incoming emails into validated, AI-assisted tickets in Triage.
 
 ## Latest Collector acceptance — 2026-12-06
 
-Explicit mail priorities and requested subtasks are now preserved in the Collector.
-The full production mail test at 17:47 MEZ passed: **urgent**, two open subtasks
-**Holz** and **Schrauben**, daily count **3 → 4/10**, and the matching confirmation
-read directly in Proton. Local regression: **246/246** tests; published Collector
-checks: **55/55**. This does not claim a new status-mail or replay test.
+Production test **Feedback09-Abgabestand-0612-B**, execution **7631**, passed
+on code commit **d7a219c**: urgent priority, open subtasks **Holz** and **Schrauben**,
+daily count **4 → 5/10**, zero remaining reservations, and the matching confirmation
+read directly in Proton. The exact new ticket was verified in the live member board.
+After a temporary hosting outage, **194/194** allowlisted files were restored and
+verified byte-identical over HTTPS. The cause of the missing FTP files is unknown.
 
-[Correction, full mail acceptance and limitations](docs/feedback09-collector-metadata-2026-12-06.txt) ·
-[Machine-readable mail evidence](docs/feedback09-metadata-mail-2026-12-06.json).
-Collector version: `8e06ea6c-c804-4680-afa2-b5d38c5e89b9`.
-An earlier synthetic request returned an invalid priority and was rejected by
-validation; that finding remains documented. The original reviewer email is not
-available. [Feedback 09](https://trello.com/c/VCJgdf6R) remains open for final review.
-Earlier dated sections below are historical evidence, not the latest open-test list.
+Collector version: 6a15b8fd-d16d-49ac-b328-8106ff0f00c7.
+Regression: **246/246** tests; published Collector checks: **55/55**.
+[Final release evidence and limits](docs/feedback09-final-release-2026-12-06.txt) ·
+[Latest mail evidence](docs/feedback09-final-mail-2026-12-06.json) ·
+[Hosting verification](docs/feedback09-hosting-restored-2026-12-06.json).
+
+The original reviewer email is unavailable; an earlier invalid model classification
+was rejected and remains documented. No new status-mail, replay or full device test
+is claimed. [Feedback 09](https://trello.com/c/VCJgdf6R) remains open pending the agreed
+test window, actual submission and final approval. Earlier dated sections are history.
 
 ## Feedback round acceptance — 2026-12-01
 

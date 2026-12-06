@@ -75,3 +75,7 @@ urgent, Holz/Schrauben offen, Tageszähler 3→4/10, passende Bestätigung direk
 Details und Grenzen: feedback09-collector-metadata-2026-12-06.txt;
 maschinenlesbare Referenzen: feedback09-metadata-mail-2026-12-06.json.
 Feedback 09 bleibt offen; keine endgültige Gesamtfreigabe. Frühere Nachweise bleiben datierte Historie.
+
+
+AKTUALISIERTER ABSCHLUSSSTAND
+Veröffentlichung der Wartbarkeitskorrektur, neuer Mailtest7631 und Hosting-/Kartenprüfung sind abgeschlossen. Siehe feedback09-final-release-2026-12-06.txt und die dort verlinkten bereinigten JSON-Nachweise. Frühere offene Zwischenstände bleiben historische Einträge; Feedback09 bleibt offen.

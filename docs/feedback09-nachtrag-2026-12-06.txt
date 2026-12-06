@@ -64,3 +64,14 @@ tatsächlichen Versand der erneuten Einreichung bestätigen und anschließend
 Gesamtfreigabe dokumentieren. Neue Nachweise ersetzen keine Zusage für 24/7.
 Keine persönlichen Altadressen, Originalmailheader, Tokens, lokalen
 Datenbanken oder entschlüsselten Credentials in diese Unterlagen übernommen.
+
+
+ERGÄNZUNG AM NACHMITTAG – 06.12.2026
+Die vorstehenden Betriebs-/Versions-/Restangaben beschreiben die Prüfung am Vormittag.
+Neues Video-Feedback führte zur Korrektur ausdrücklich genannter Prioritäten und Unteraufgaben.
+Aktive Collector-Version jetzt 8e06ea6c-c804-4680-afa2-b5d38c5e89b9.
+Der vollständige neue Maildurchlauf 7606 um 17:47 MEZ ist bestanden:
+urgent, Holz/Schrauben offen, Tageszähler 3→4/10, passende Bestätigung direkt in Proton geprüft.
+Details und Grenzen: feedback09-collector-metadata-2026-12-06.txt;
+maschinenlesbare Referenzen: feedback09-metadata-mail-2026-12-06.json.
+Feedback 09 bleibt offen; keine endgültige Gesamtfreigabe. Frühere Nachweise bleiben datierte Historie.

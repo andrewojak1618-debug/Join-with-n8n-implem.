@@ -44,6 +44,22 @@ that turns incoming emails into validated, AI-assisted tickets in Triage.
 
 [Project repository](https://github.com/andrewojak1618-debug/Join-with-n8n-implem.)
 
+## Latest Collector acceptance — 2026-12-06
+
+Explicit mail priorities and requested subtasks are now preserved in the Collector.
+The full production mail test at 17:47 MEZ passed: **urgent**, two open subtasks
+**Holz** and **Schrauben**, daily count **3 → 4/10**, and the matching confirmation
+read directly in Proton. Local regression: **246/246** tests; published Collector
+checks: **55/55**. This does not claim a new status-mail or replay test.
+
+[Correction, full mail acceptance and limitations](docs/feedback09-collector-metadata-2026-12-06.txt) ·
+[Machine-readable mail evidence](docs/feedback09-metadata-mail-2026-12-06.json).
+Collector version: `8e06ea6c-c804-4680-afa2-b5d38c5e89b9`.
+An earlier synthetic request returned an invalid priority and was rejected by
+validation; that finding remains documented. The original reviewer email is not
+available. [Feedback 09](https://trello.com/c/VCJgdf6R) remains open for final review.
+Earlier dated sections below are historical evidence, not the latest open-test list.
+
 ## Feedback round acceptance — 2026-12-01
 
 Feedback 08 is complete; Feedback 09 is preparing the updated submission evidence.

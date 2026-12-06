@@ -35,8 +35,23 @@ collector-metadata-model-first-result.json
 collector-metadata-model-injection-result.json
 Private Workflowbackups werden nicht ins Repository übernommen.
 
-Grenzen und nächster Schritt
+Historischer Zwischenstand vor dem anschließenden Mailtest
 Kein neuer Mailversand, kein produktiver Testticket-/Zählerschreibvorgang, keine nachträgliche Migration alter Karten. Kein neuer Browser-/Mobil-/Safari-Test. Frontend unverändert, daher kein FTP-Upload.
 Offen: exakte Prüfermail als Regression nachreichen, neuer vollständiger Maildurchlauf mit sichtbarer hoher Priorität und zwei offenen Unteraufgaben; beobachtete Modell-Fehlklassifikation weiter berücksichtigen. Keine endgültige Abgabefreigabe.
 Historisches IC-01 unverändert, SHA-256 2765245b887d621078bae87a9e392ba90b9d7f951cbac18aa08d603792ee546b.
 Feedback 09 bleibt ausdrücklich offen. Neues fachliches Feedback ist eingegangen; ältere Aussagen, es sei nur noch die Testfenster-Rückmeldung offen, sind durch diesen Nachtrag überholt.
+
+
+VOLLSTÄNDIGER MAILTEST BESTANDEN – 06.12.2026, 17:47 MEZ
+
+Der zuvor offene neue Maildurchlauf ist abgeschlossen. Testkennung Feedback09-Prioritaet-Unteraufgaben-0612-A.
+Nutzer versandte die vereinbarte Mail einmal aus dem Demo-Proton-Postfach um 17:43 MEZ.
+Automatischer Collector-Lauf 7606 von 17:44:26 bis 17:47:05 MEZ erfolgreich; ein KI-Versuch, kein manueller Nachlauf. Bereits die LLM-Ausgabe enthält urgent und die Unteraufgaben Holz/Schrauben.
+Ticket mail-78b5d1088caf9e750e0a9a9341201d3b0bf71c821e5d296bdd19da5372955a47: Baumhaus bauen, triage, urgent, user-story/feature, zwei offene Unteraufgaben Holz und Schrauben. Live-Mitgliedsansicht (D) nach Neuladen und Öffnen geprüft: urgent und 0/2 Subtasks mit beiden unmarkierten Checkboxen. Alte Baumhaus-Karte nicht verändert.
+Atomarer Commit um 17:47:02 MEZ: completedCount 3→4, reservedCount 1→0, Limit 10. Live-Stakeholder-Seite 4 of 10. Vorherwerte aus dem Lauf, keine behauptete Beobachtung des UI-Wechsels vor/nach Versand.
+Eingangsbestätigung HTTP 200, confirmationStatus sent, Nachricht 1a24c407b7c75bbf. Neue Bestätigung um 17:47 MEZ direkt in Proton mit exakt passender Ticket-ID gelesen; ältere Bestätigungen separat erkannt.
+
+Maschinenlesbarer bereinigter Nachweis: feedback09-metadata-mail-2026-12-06.json. Originalmailheader und private Workflow-/Credential-Backups sind nicht enthalten. Lokaler Detailnachweis: operations/join-review/feedback09-metadata-mail-result-20261206.json.
+Korrekturbasis b6e8df20c27d6e3a2ed6630fe7a72881cf8eeae3; produktive Collector-Version 8e06ea6c-c804-4680-afa2-b5d38c5e89b9. Dieser Dokumentationsnachtrag verändert keinen Workflow und kein Frontend. Kein FTP-Upload erforderlich.
+
+Reststand: Der aktuelle Mail-/Ticket-/Zähler-/Bestätigungsweg für den vereinbarten Fall ist bestanden. Kein neuer Statuswechsel, Statusmail-/Wiederholungstest oder Altbestandsumbau. Exakter ursprünglicher Prüfermailtext weiterhin nicht verfügbar; frühere synthetische Fehlklassifikation bleibt als separater Befund dokumentiert. Keine Garantie für beliebige Formulierungen. Feedback 09 bleibt offen bis zur abschließenden Abgabefreigabe; diese Nachweise ersetzen die frühere offene Mailtest-Angabe.

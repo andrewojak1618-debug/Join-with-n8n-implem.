@@ -1,0 +1,56 @@
+{
+  "test": "Feedback09-Prioritaet-Unteraufgaben-0612-A",
+  "checkedAt": "2026-12-06T16:48:00.792Z",
+  "timezone": "Europe/Berlin",
+  "correctionCommit": "b6e8df20c27d6e3a2ed6630fe7a72881cf8eeae3",
+  "collectorVersion": "8e06ea6c-c804-4680-afa2-b5d38c5e89b9",
+  "execution": {
+    "id": 7606,
+    "status": "success",
+    "startedAt": "2026-12-06T16:44:26.863Z",
+    "stoppedAt": "2026-12-06T16:47:05.787Z",
+    "aiAttempts": 1
+  },
+  "ticket": {
+    "id": "mail-78b5d1088caf9e750e0a9a9341201d3b0bf71c821e5d296bdd19da5372955a47",
+    "title": "Baumhaus bauen",
+    "status": "triage",
+    "priority": "urgent",
+    "subtasks": [
+      {
+        "title": "Holz",
+        "done": false
+      },
+      {
+        "title": "Schrauben",
+        "done": false
+      }
+    ],
+    "liveUiVerified": true
+  },
+  "counter": {
+    "date": "2026-12-06",
+    "completedBefore": 3,
+    "completedAfter": 4,
+    "reservedAfter": 0,
+    "dailyLimit": 10,
+    "liveUi": "4 of 10"
+  },
+  "commitTime": "2026-12-06T16:47:02.900452Z",
+  "confirmation": {
+    "httpStatus": 200,
+    "messageId": "1a24c407b7c75bbf",
+    "protonReceived": true,
+    "exactTicketIdVerified": true,
+    "receivedLocalTime": "17:47 MEZ"
+  },
+  "limitations": [
+    "No new status change or status-mail test",
+    "No duplicate replay",
+    "No migration of older tickets",
+    "No pre-send live UI counter transition observed",
+    "Original reviewer email unavailable; this is the agreed new test",
+    "Earlier synthetic invalid model priority remains a separate recorded finding"
+  ],
+  "feedback09": "open"
+}

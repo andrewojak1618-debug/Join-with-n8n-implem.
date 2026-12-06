@@ -1,0 +1,66 @@
+FEEDBACK 09 — NACHTRAG 06.12.2026
+
+Basis: Abgabe-Commit e82632ed3b7350f372154f3b3a2e0368931aeaf1.
+Dieser Nachtrag ersetzt überholte offene Teststände im historischen Nachweis
+vom 01.12.2026 nur für die hier ausdrücklich geprüften Bereiche.
+Zeitangaben: Europe/Berlin (MEZ). Trello: https://trello.com/c/VCJgdf6R
+
+STARTPRÜFUNG UND BETRIEB
+Gmail-/Firestore-Verbindungen erneuert; danach produktiver Zugriff erfolgreich.
+Workflow-Anzeige durch Normalisierung mehrfach serialisierter Metadaten
+wiederhergestellt. Der Workflow war vorhanden; kein Nachweis eines Verlusts
+durch die externe Festplatte. Private Backups sind nicht Teil dieser Abgabe.
+Der frühere Ollama-Fehler "model is required" war nicht erneut reproduzierbar.
+Historischer Request fehlt; genaue Ursache bleibt unbewiesen. Isolierter
+Modelltest 7053 mit zwei Eingängen erfolgreich, ohne Mail-/Firestore-Schreiben.
+
+Die Startprüfung unter scripts/review-services verlangt nun eine echte
+Modellantwort aus dem Container. Fünf isolierte Positiv-/Negativtests decken
+leeren Modellnamen, fehlendes Modell, HTTP 400, leere Antwort und Erfolg ab.
+Am 06.12. beide Dienste tatsächlich gestoppt und mit dem Startskript gestartet:
+n8n 09:02:17, Ollama 09:02:16. Preflight HTTP 200 nach 29,152 Sekunden;
+Ready erst 09:03:06, Exit-Code 0. Kein Windows-Neustart in diesem Test.
+Collector-Version de31036e-734a-40ba-a36d-1776e89d4be6 und Status-Version
+f6517290-7eeb-4a69-8e06-9889aeb7e0f0 unverändert aktiv.
+Laufzeit: n8n 2.45.4, Ollama 0.32.11, qwen3:4b-instruct.
+Die versionierten Skripte entsprechen den geprüften lokalen Dateien;
+maschinenabhängige Voraussetzungen und Anpassungspunkte stehen daneben.
+
+NEUER MAILDURCHLAUF NACH DIENSTNEUSTART
+Testkennung Feedback09-Neustart-Endtest-0612-A, Eingang 09:19 MEZ.
+Automatischer Collector-Lauf 7100, 09:20:33–09:22:32, success, ein KI-Versuch.
+Ticket: Filter für Aufgaben ohne zugewiesene Person; anfangs triage,
+issueType feature, user-story, medium, keine Deadline/Zuweisung/Subtasks.
+Externer Demo-Ersteller korrekt; Beschreibung mit erwartetem Verhalten und
+KI-Hinweis. Atomarer Ticket-/Zähler-Commit 09:22:30 erfolgreich.
+Tageszähler completedCount 1→2, reservedCount 0, Limit 10; Live-Seite 2/10.
+Keine erneute Beobachtung des Anzeigewechsels ohne Neuladen in diesem Test.
+Reservierung completed, quotaState completed, Ablage filed.
+Bestätigung HTTP 200, genau ein passender Gmail-Sendetreffer um 09:22.
+Passende neue Ticket-ID und Empfang in Proton ausdrücklich vom Nutzer bestätigt.
+Die zuerst genannte ältere Bestätigung wurde nicht als neuer Nachweis gezählt.
+
+STATUSMAIL
+Einmaliger Wechsel dieses Tickets Triage→To do über die lokale Mitglieds-UI,
+danach Karte in To do sichtbar. Statusworkflow 7113, 09:32:50–09:32:52, success.
+Ein Statusereignis, Versand HTTP 200, Zustellnachweis sent. Betreff
+"Join: Neuer Ticketstatus – Offen"; Offen entspricht todo/To do.
+Genau ein passender Gmail-Sendetreffer; Nutzer bestätigt genau eine passende
+Statusmail in Proton. Beobachtungszeitraum begrenzt, kein Zukunftsversprechen.
+Technische Referenzen in feedback09-nachweise-2026-12-06.json.
+
+ABGRENZUNG UND RESTSTAND
+Keine neue vollständige Browser-/Regel-/Import-Abnahme behauptet. Deren
+Nachweise vom 01.12. bleiben gültige separate Teilprüfungen. Echter Safari
+zurückgestellt; Mobil ist Viewport-Emulation. Listen-Detailvalidierung,
+semantische Datumsprüfung und Mandantentrennung bleiben separate Härtung.
+Gemeinsame Demo-Daten und bestehende Beschreibungsgrenzen bleiben unverändert.
+Der neue Mailtest erfolgte direkt aus Proton; Formularübergabe separat geprüft.
+Historische Ollama-Detailursache bleibt offen, aktueller Betrieb erfolgreich.
+Kein neuer Hosting- oder Workflow-Release durch diesen Dokumentationsnachtrag.
+
+Feedback 09 bleibt offen: Testfenster mit Datum/Beginn/Dauer abstimmen,
+tatsächlichen Versand der erneuten Einreichung bestätigen und anschließend
+Gesamtfreigabe dokumentieren. Neue Nachweise ersetzen keine Zusage für 24/7.
+Keine persönlichen Altadressen, Originalmailheader, Tokens, lokalen
+Datenbanken oder entschlüsselten Credentials in diese Unterlagen übernommen.

@@ -89,3 +89,8 @@ Grenzen und Restpunkte
 - Beschreibung maximal 1000 Zeichen: längere Altimporte müssen vor gewöhnlicher Bearbeitung gekürzt werden; emailBody bleibt unverändert. Kein neuer Browser-Speichertest oder vollständiger Maildurchlauf behauptet.
 - Feedback 09 bleibt für abschließende Abnahme/Abgabekoordination offen; kein Commit/Push.
 - Detailnachweis: docs/feedback09-edit-rules-result.json; reproduzierbarer Test: tests/firestore/collector-edit.rules.cjs und README.txt.
+
+Fortschreibung 06.12.2026
+Die späteren Betriebs- und Mailabnahmen stehen in
+feedback09-nachtrag-2026-12-06.txt und feedback09-nachweise-2026-12-06.json.
+Die oben datierten Zwischenstände bleiben als Historie erhalten.

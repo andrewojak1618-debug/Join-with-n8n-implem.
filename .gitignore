@@ -21,3 +21,5 @@ tests/local/
 /hosting-dist/
 /.firebase/
 /firebase-debug.log*
+
+/scripts/review-services/startup.log

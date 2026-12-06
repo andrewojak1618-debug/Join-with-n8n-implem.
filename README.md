@@ -1234,3 +1234,16 @@ restricted imported-ticket editing and the Feedback 09 evidence files. Local
 Feedback 07 preview pages are excluded. The resulting commit ID and verified
 remote revision are recorded on the Feedback 09 Trello card. Final submission
 and the agreed review period remain separate pending steps.
+
+### Operational acceptance addendum — 2026-12-06
+
+The service restart, real-model readiness check, new ticket/counter/receipt
+flow and subsequent status-mail test passed. See
+[the dated addendum](docs/feedback09-nachtrag-2026-12-06.txt) and
+[sanitized evidence](docs/feedback09-nachweise-2026-12-06.json).
+The tested Windows service scripts and offline tests are retained under
+[scripts/review-services](scripts/review-services/README.txt); review the
+machine-specific prerequisites before running them elsewhere. They are not
+included in the public hosting package. No credentials or runtime databases
+are included. Feedback 09 remains open pending review-window coordination,
+confirmation of resubmission dispatch and final acceptance.

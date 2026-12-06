@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Europe/Berlin",
+  "baseCommit": "e82632ed3b7350f372154f3b3a2e0368931aeaf1",
+  "trello": "https://trello.com/c/VCJgdf6R",
+  "startup": {"exitCode": 0, "httpStatus": 200, "model": "qwen3:4b-instruct", "durationMs": 29152, "readyAt": "2026-12-06T09:03:06+01:00", "windowsReboot": false},
+  "mail": {"executionId": 7100, "status": "success", "ticketId": "mail-d5a2df2c93171558aee8beae46d65c9d5648438e8c513e2ac57a37b13a792a89", "completedBefore": 1, "completedAfter": 2, "reservedAfter": 0, "limit": 10, "confirmationMessageId": "1a24a728cbc024b0", "matchingSentResults": 1, "protonReceipt": "user-confirmed"},
+  "statusMail": {"executionId": 7113, "eventId": "14d56961-8e43-4953-9b9e-0967269fa98c", "from": "triage", "to": "todo", "httpStatus": 200, "deliveryState": "sent", "messageId": "1a24a7c0505d075a", "matchingSentResults": 1, "protonReceiptCount": "exactly-one-user-confirmed"},
+  "cardStatus": "open",
+  "pending": ["agreed review window", "confirmation of resubmission dispatch", "final acceptance"]
+}

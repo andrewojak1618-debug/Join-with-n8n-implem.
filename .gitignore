@@ -23,3 +23,7 @@ tests/local/
 /firebase-debug.log*
 
 /scripts/review-services/startup.log
+
+# Local widescreen previews
+/feedback07-summary-preview.html
+/feedback07-width-preview.html

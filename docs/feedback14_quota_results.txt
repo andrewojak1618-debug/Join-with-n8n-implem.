@@ -1,0 +1,20 @@
+✔ concurrent requests admit exactly one remaining slot and preserve the limit (660.4441ms)
+✔ duplicate quota operations and completion create only one ticket (305.6251ms)
+✔ failure release is idempotent and preserves other reservations (254.6969ms)
+✔ accepted commit with lost response is reconciled without releasing its completed slot (118.1601ms)
+✔ release and late completion cannot both win (120.218ms)
+✔ missing counter creation survives concurrent first requests (127.3755ms)
+✔ recovery after a new day uses the stored old date and preserves the new day (198.6827ms)
+✔ incomplete reads and wrong owners never produce a write (26.2029ms)
+✔ a fresh process recovers a persisted reservation without resetting its counter (403.4833ms)
+✔ stale release after another commit cannot decrement a completed slot (146.8077ms)
+✔ unclear uncommitted write can be fenced and repeated without losing a slot (139.9895ms)
+✔ bounded conflict recovery still recognizes an accepted final write (87.9902ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2789.3427

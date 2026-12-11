@@ -1,0 +1,152 @@
+[
+  {
+    "cardWidths": [
+      220
+    ],
+    "cards": 21,
+    "clientWidth": 1425,
+    "documentWidth": 1425,
+    "overflow": 0,
+    "subtaskCards": [
+      {
+        "inset": 16,
+        "scroll": 220,
+        "width": 220
+      },
+      {
+        "inset": 16,
+        "scroll": 220,
+        "width": 220
+      },
+      {
+        "inset": 16,
+        "scroll": 220,
+        "width": 220
+      }
+    ],
+    "viewport": [
+      1440,
+      900
+    ]
+  },
+  {
+    "cardWidths": [
+      220
+    ],
+    "cards": 21,
+    "clientWidth": 3385,
+    "documentWidth": 3385,
+    "overflow": 0,
+    "subtaskCards": [
+      {
+        "inset": 16,
+        "scroll": 220,
+        "width": 220
+      },
+      {
+        "inset": 16,
+        "scroll": 220,
+        "width": 220
+      },
+      {
+        "inset": 16,
+        "scroll": 220,
+        "width": 220
+      }
+    ],
+    "viewport": [
+      3400,
+      1440
+    ]
+  },
+  {
+    "cardWidths": [
+      220
+    ],
+    "cards": 21,
+    "clientWidth": 3825,
+    "documentWidth": 3825,
+    "overflow": 0,
+    "subtaskCards": [
+      {
+        "inset": 16,
+        "scroll": 220,
+        "width": 220
+      },
+      {
+        "inset": 16,
+        "scroll": 220,
+        "width": 220
+      },
+      {
+        "inset": 16,
+        "scroll": 220,
+        "width": 220
+      }
+    ],
+    "viewport": [
+      3840,
+      2160
+    ]
+  },
+  {
+    "cardWidths": [
+      248
+    ],
+    "cards": 21,
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "overflow": 0,
+    "subtaskCards": [
+      {
+        "inset": 16,
+        "scroll": 248,
+        "width": 248
+      },
+      {
+        "inset": 16,
+        "scroll": 248,
+        "width": 248
+      },
+      {
+        "inset": 16,
+        "scroll": 248,
+        "width": 248
+      }
+    ],
+    "viewport": [
+      390,
+      844
+    ]
+  },
+  {
+    "cardWidths": [
+      248
+    ],
+    "cards": 21,
+    "clientWidth": 305,
+    "documentWidth": 305,
+    "overflow": 0,
+    "subtaskCards": [
+      {
+        "inset": 16,
+        "scroll": 248,
+        "width": 248
+      },
+      {
+        "inset": 16,
+        "scroll": 248,
+        "width": 248
+      },
+      {
+        "inset": 16,
+        "scroll": 248,
+        "width": 248
+      }
+    ],
+    "viewport": [
+      320,
+      568
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-09",
+  "mainId": "JoinCollectorV2Draft",
+  "quotaId": "JoinCollectorV2Quota",
+  "errorId": "JoinCollectorV2Errors",
+  "mainNodes": 42,
+  "quotaNodes": 8,
+  "account": "jissuecollector@gmail.com",
+  "database": "projects/join-n8n-andre-2026/databases/(default)",
+  "edition": "STANDARD",
+  "labels": {
+    "YOUR_FIREBASE_PROJECT": "join-n8n-andre-2026",
+    "YOUR_DONE_LABEL_ID": "Label_1",
+    "YOUR_REVIEW_LABEL_ID": "Label_2",
+    "YOUR_LABEL_MANUAL_REVIEW": "Label_2"
+  },
+  "placeholders": 0,
+  "pins": 0,
+  "credentials": "existing references only; no secrets exported",
+  "active": false,
+  "status": "configured and imported inactive; roundtrip exact; no cutover",
+  "regression": {
+    "passed": 73,
+    "failed": 0
+  },
+  "comparisonToMailTest": "All executable node parameters and credential references match accepted test B, except intended Gmail input scope and quota target ID; test-only guard removed",
+  "legacyPaused": true
+}

@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-11",
+  "subject": "V2-Fliesstext-Endtest-1112-Proton-A",
+  "executionId": 8653,
+  "mode": "trigger",
+  "status": "success",
+  "publishedVersion": "bf2ed46f-9acd-4283-861e-c4577f9b3d36",
+  "startedAt": "2026-12-11T19:43:48.003Z",
+  "stoppedAt": "2026-12-11T19:46:12.390Z",
+  "durationSeconds": 144.387,
+  "taskId": "mail-8217bd058a9f7bba3437a6a2a59a6a72f1070e9f049e8b4d297accbb1f27d1b9",
+  "ticket": {
+    "title": "Neue Aufgabe: Bau eines Holzregals",
+    "status": "triage",
+    "priority": "urgent",
+    "subtasks": [
+      {
+        "title": "Holz",
+        "done": false
+      },
+      {
+        "title": "Schrauben",
+        "done": false
+      }
+    ],
+    "dueDate": "2026-12-13",
+    "freshReadHttp": 200
+  },
+  "modelSubtasks": [
+    "Holz und Schrauben"
+  ],
+  "validatedSubtasks": [
+    "Holz",
+    "Schrauben"
+  ],
+  "aiAttemptCount": 1,
+  "dailyBeforeCompletion": {
+    "completedCount": 0,
+    "reservedCount": 1,
+    "dailyLimit": 10
+  },
+  "dailyFreshRead": {
+    "completedCount": 1,
+    "reservedCount": 0,
+    "dailyLimit": 10
+  },
+  "reservationStatus": "completed",
+  "quotaState": "completed",
+  "confirmation": {
+    "gmailId": "1a266a217322591f",
+    "sentCount": 1,
+    "http": 200,
+    "sendCompletedAt": "2026-12-11T19:43:48.880Z",
+    "modelStartedAt": "2026-12-11T19:43:51.386Z",
+    "protonConfirmed": true,
+    "protonStatus": "User confirmed exactly one matching message on 2026-12-11"
+  },
+  "originalLabels": [
+    "UNREAD",
+    "Label_1"
+  ],
+  "v2Active": true,
+  "legacyPaused": true,
+  "readOnlyAudit": true,
+  "boundaries": [
+    "No manual replay; automatic production run",
+    "Gmail sent evidence is not independent recipient confirmation",
+    "No new negative, duplicate or status-mail test",
+    "Read-only CLI audit initially hit busy broker port; separate port used without service restart",
+    "Three read-only audit workflows remain inactive; no production state changed by audit"
+  ]
+}

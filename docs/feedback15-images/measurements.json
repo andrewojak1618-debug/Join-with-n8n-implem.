@@ -1,0 +1,72 @@
+[
+  {
+    "boardWidth": 1169,
+    "cardOverflow": 0,
+    "cardWidths": [
+      220
+    ],
+    "clientWidth": 1425,
+    "documentWidth": 1425,
+    "minFooterInset": 16,
+    "viewport": [
+      1440,
+      900
+    ]
+  },
+  {
+    "boardWidth": 1184,
+    "cardOverflow": 0,
+    "cardWidths": [
+      220
+    ],
+    "clientWidth": 3400,
+    "documentWidth": 3400,
+    "minFooterInset": 16,
+    "viewport": [
+      3400,
+      1440
+    ]
+  },
+  {
+    "boardWidth": 1184,
+    "cardOverflow": 0,
+    "cardWidths": [
+      220
+    ],
+    "clientWidth": 3840,
+    "documentWidth": 3840,
+    "minFooterInset": 16,
+    "viewport": [
+      3840,
+      2160
+    ]
+  },
+  {
+    "boardWidth": 343,
+    "cardOverflow": 0,
+    "cardWidths": [
+      248
+    ],
+    "clientWidth": 375,
+    "documentWidth": 375,
+    "minFooterInset": 16,
+    "viewport": [
+      390,
+      844
+    ]
+  },
+  {
+    "boardWidth": 273,
+    "cardOverflow": 0,
+    "cardWidths": [
+      248
+    ],
+    "clientWidth": 305,
+    "documentWidth": 305,
+    "minFooterInset": 16,
+    "viewport": [
+      320,
+      568
+    ]
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "mail-cf7b9821f0d2d7e48a61cda0ebc6f3f9c6e653188644d2311fa4b3c9ff229f44",
+    "dueDate": "2026-12-09",
+    "fields": {
+      "title": {
+        "stringValue": "Regal bauen"
+      },
+      "description": {
+        "stringValue": "Bitte Regal bauen.\n\nDieses Ticket wurde KI-generiert."
+      },
+      "dueDate": {
+        "stringValue": "2026-12-09"
+      },
+      "issueType": {
+        "stringValue": "feature"
+      },
+      "category": {
+        "stringValue": "user-story"
+      },
+      "priority": {
+        "stringValue": "urgent"
+      },
+      "status": {
+        "stringValue": "triage"
+      },
+      "assignedTo": {
+        "arrayValue": {}
+      },
+      "subtasks": {
+        "arrayValue": {
+          "values": [
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Holz"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            },
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Schrauben"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "createdAt": {
+        "stringValue": "2026-12-08T17:35:59.262Z"
+      },
+      "updatedAt": {
+        "stringValue": "2026-12-08T17:35:59.262Z"
+      },
+      "creator": {
+        "mapValue": {
+          "fields": {
+            "type": {
+              "stringValue": "extern"
+            },
+            "name": {
+              "stringValue": "Demo"
+            },
+            "email": {
+              "stringValue": "demo@example.com"
+            }
+          }
+        }
+      },
+      "source": {
+        "stringValue": "email"
+      },
+      "senderEmail": {
+        "stringValue": "demo@example.com"
+      },
+      "senderName": {
+        "stringValue": "Demo"
+      },
+      "mailMessageId": {
+        "stringValue": "<feedback14-tomorrow@example.com>"
+      },
+      "deduplicationKey": {
+        "stringValue": "[\"jissuecollector@gmail.com\",\"<feedback14-tomorrow@example.com>\"]"
+      },
+      "emailSubject": {
+        "stringValue": "Regal bauen"
+      },
+      "gmailMessageId": {
+        "stringValue": "synthetic-tomorrow"
+      },
+      "emailBody": {
+        "stringValue": "Bitte Regal bauen. Bitte morgen liefern.\nPriorität: hoch.\nUnteraufgaben: Holz und Schrauben"
+      }
+    }
+  },
+  {
+    "id": "mail-e9a188bc576469e97d8110f5759910cecf10a624a65811747d34b04634dd5d27",
+    "dueDate": "2026-12-10",
+    "fields": {
+      "title": {
+        "stringValue": "Regal bauen"
+      },
+      "description": {
+        "stringValue": "Bitte Regal bauen.\n\nDieses Ticket wurde KI-generiert."
+      },
+      "dueDate": {
+        "stringValue": "2026-12-10"
+      },
+      "issueType": {
+        "stringValue": "feature"
+      },
+      "category": {
+        "stringValue": "user-story"
+      },
+      "priority": {
+        "stringValue": "urgent"
+      },
+      "status": {
+        "stringValue": "triage"
+      },
+      "assignedTo": {
+        "arrayValue": {}
+      },
+      "subtasks": {
+        "arrayValue": {
+          "values": [
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Holz"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            },
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Schrauben"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "createdAt": {
+        "stringValue": "2026-12-08T17:35:59.961Z"
+      },
+      "updatedAt": {
+        "stringValue": "2026-12-08T17:35:59.961Z"
+      },
+      "creator": {
+        "mapValue": {
+          "fields": {
+            "type": {
+              "stringValue": "extern"
+            },
+            "name": {
+              "stringValue": "Demo"
+            },
+            "email": {
+              "stringValue": "demo@example.com"
+            }
+          }
+        }
+      },
+      "source": {
+        "stringValue": "email"
+      },
+      "senderEmail": {
+        "stringValue": "demo@example.com"
+      },
+      "senderName": {
+        "stringValue": "Demo"
+      },
+      "mailMessageId": {
+        "stringValue": "<feedback14-two-days@example.com>"
+      },
+      "deduplicationKey": {
+        "stringValue": "[\"jissuecollector@gmail.com\",\"<feedback14-two-days@example.com>\"]"
+      },
+      "emailSubject": {
+        "stringValue": "Regal bauen"
+      },
+      "gmailMessageId": {
+        "stringValue": "synthetic-two-days"
+      },
+      "emailBody": {
+        "stringValue": "Bitte Regal bauen. Bitte in zwei Tagen liefern.\nPriorität: hoch.\nUnteraufgaben: Holz und Schrauben"
+      }
+    }
+  },
+  {
+    "id": "mail-bae8c76a7af9c1d5edb9472d4e677a740ac370d012a914b989b868c3d2d26b4f",
+    "dueDate": "2027-01-02",
+    "fields": {
+      "title": {
+        "stringValue": "Regal bauen"
+      },
+      "description": {
+        "stringValue": "Bitte Regal bauen.\n\nDieses Ticket wurde KI-generiert."
+      },
+      "dueDate": {
+        "stringValue": "2027-01-02"
+      },
+      "issueType": {
+        "stringValue": "feature"
+      },
+      "category": {
+        "stringValue": "user-story"
+      },
+      "priority": {
+        "stringValue": "urgent"
+      },
+      "status": {
+        "stringValue": "triage"
+      },
+      "assignedTo": {
+        "arrayValue": {}
+      },
+      "subtasks": {
+        "arrayValue": {
+          "values": [
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Holz"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            },
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Schrauben"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "createdAt": {
+        "stringValue": "2026-12-08T17:36:00.938Z"
+      },
+      "updatedAt": {
+        "stringValue": "2026-12-08T17:36:00.938Z"
+      },
+      "creator": {
+        "mapValue": {
+          "fields": {
+            "type": {
+              "stringValue": "extern"
+            },
+            "name": {
+              "stringValue": "Demo"
+            },
+            "email": {
+              "stringValue": "demo@example.com"
+            }
+          }
+        }
+      },
+      "source": {
+        "stringValue": "email"
+      },
+      "senderEmail": {
+        "stringValue": "demo@example.com"
+      },
+      "senderName": {
+        "stringValue": "Demo"
+      },
+      "mailMessageId": {
+        "stringValue": "<feedback14-new-year@example.com>"
+      },
+      "deduplicationKey": {
+        "stringValue": "[\"jissuecollector@gmail.com\",\"<feedback14-new-year@example.com>\"]"
+      },
+      "emailSubject": {
+        "stringValue": "Regal bauen"
+      },
+      "gmailMessageId": {
+        "stringValue": "synthetic-new-year"
+      },
+      "emailBody": {
+        "stringValue": "Bitte Regal bauen. Bitte morgen liefern.\nPriorität: hoch.\nUnteraufgaben: Holz und Schrauben"
+      }
+    }
+  },
+  {
+    "id": "mail-5c82b7cbc5c8269a41f6810d84b78666b851d88d27060ffab1b21efa41000961",
+    "dueDate": "2026-12-10",
+    "fields": {
+      "title": {
+        "stringValue": "Regal bauen"
+      },
+      "description": {
+        "stringValue": "Bitte Regal bauen.\n\nDieses Ticket wurde KI-generiert."
+      },
+      "dueDate": {
+        "stringValue": "2026-12-10"
+      },
+      "issueType": {
+        "stringValue": "feature"
+      },
+      "category": {
+        "stringValue": "user-story"
+      },
+      "priority": {
+        "stringValue": "urgent"
+      },
+      "status": {
+        "stringValue": "triage"
+      },
+      "assignedTo": {
+        "arrayValue": {}
+      },
+      "subtasks": {
+        "arrayValue": {
+          "values": [
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Holz"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            },
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Schrauben"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "createdAt": {
+        "stringValue": "2026-12-08T17:36:01.491Z"
+      },
+      "updatedAt": {
+        "stringValue": "2026-12-08T17:36:01.491Z"
+      },
+      "creator": {
+        "mapValue": {
+          "fields": {
+            "type": {
+              "stringValue": "extern"
+            },
+            "name": {
+              "stringValue": "Demo"
+            },
+            "email": {
+              "stringValue": "demo@example.com"
+            }
+          }
+        }
+      },
+      "source": {
+        "stringValue": "email"
+      },
+      "senderEmail": {
+        "stringValue": "demo@example.com"
+      },
+      "senderName": {
+        "stringValue": "Demo"
+      },
+      "mailMessageId": {
+        "stringValue": "<feedback14-start-finish@example.com>"
+      },
+      "deduplicationKey": {
+        "stringValue": "[\"jissuecollector@gmail.com\",\"<feedback14-start-finish@example.com>\"]"
+      },
+      "emailSubject": {
+        "stringValue": "Regal bauen"
+      },
+      "gmailMessageId": {
+        "stringValue": "synthetic-start-finish"
+      },
+      "emailBody": {
+        "stringValue": "Bitte Regal bauen. Morgen beginnen, in zwei Tagen fertig.\nPriorität: hoch.\nUnteraufgaben: Holz und Schrauben"
+      }
+    }
+  },
+  {
+    "id": "mail-b697fe35ed5160fe06ceeefb956e4f76224034ffc331d52cce40f27b9947a184",
+    "dueDate": "2026-12-10",
+    "fields": {
+      "title": {
+        "stringValue": "Regal bauen"
+      },
+      "description": {
+        "stringValue": "Bitte Regal bauen.\n\nDieses Ticket wurde KI-generiert."
+      },
+      "dueDate": {
+        "stringValue": "2026-12-10"
+      },
+      "issueType": {
+        "stringValue": "feature"
+      },
+      "category": {
+        "stringValue": "user-story"
+      },
+      "priority": {
+        "stringValue": "urgent"
+      },
+      "status": {
+        "stringValue": "triage"
+      },
+      "assignedTo": {
+        "arrayValue": {}
+      },
+      "subtasks": {
+        "arrayValue": {
+          "values": [
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Holz"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            },
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Schrauben"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "createdAt": {
+        "stringValue": "2026-12-08T17:36:02.033Z"
+      },
+      "updatedAt": {
+        "stringValue": "2026-12-08T17:36:02.033Z"
+      },
+      "creator": {
+        "mapValue": {
+          "fields": {
+            "type": {
+              "stringValue": "extern"
+            },
+            "name": {
+              "stringValue": "Demo"
+            },
+            "email": {
+              "stringValue": "demo@example.com"
+            }
+          }
+        }
+      },
+      "source": {
+        "stringValue": "email"
+      },
+      "senderEmail": {
+        "stringValue": "demo@example.com"
+      },
+      "senderName": {
+        "stringValue": "Demo"
+      },
+      "mailMessageId": {
+        "stringValue": "<feedback14-replacement@example.com>"
+      },
+      "deduplicationKey": {
+        "stringValue": "[\"jissuecollector@gmail.com\",\"<feedback14-replacement@example.com>\"]"
+      },
+      "emailSubject": {
+        "stringValue": "Regal bauen"
+      },
+      "gmailMessageId": {
+        "stringValue": "synthetic-replacement"
+      },
+      "emailBody": {
+        "stringValue": "Bitte Regal bauen. Lieferung morgen, neuer Liefertermin in zwei Tagen.\nPriorität: hoch.\nUnteraufgaben: Holz und Schrauben"
+      }
+    }
+  },
+  {
+    "id": "mail-a7461ba726c7f4b76ec2eef5ee7d5b49a7d7f34b16b662f56d072c6a8034c3d0",
+    "dueDate": null,
+    "fields": {
+      "title": {
+        "stringValue": "Regal bauen"
+      },
+      "description": {
+        "stringValue": "Bitte Regal bauen.\n\nDieses Ticket wurde KI-generiert."
+      },
+      "dueDate": {
+        "nullValue": null
+      },
+      "issueType": {
+        "stringValue": "feature"
+      },
+      "category": {
+        "stringValue": "user-story"
+      },
+      "priority": {
+        "stringValue": "urgent"
+      },
+      "status": {
+        "stringValue": "triage"
+      },
+      "assignedTo": {
+        "arrayValue": {}
+      },
+      "subtasks": {
+        "arrayValue": {
+          "values": [
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Holz"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            },
+            {
+              "mapValue": {
+                "fields": {
+                  "title": {
+                    "stringValue": "Schrauben"
+                  },
+                  "done": {
+                    "booleanValue": false
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "createdAt": {
+        "stringValue": "2026-12-08T17:36:02.560Z"
+      },
+      "updatedAt": {
+        "stringValue": "2026-12-08T17:36:02.560Z"
+      },
+      "creator": {
+        "mapValue": {
+          "fields": {
+            "type": {
+              "stringValue": "extern"
+            },
+            "name": {
+              "stringValue": "Demo"
+            },
+            "email": {
+              "stringValue": "demo@example.com"
+            }
+          }
+        }
+      },
+      "source": {
+        "stringValue": "email"
+      },
+      "senderEmail": {
+        "stringValue": "demo@example.com"
+      },
+      "senderName": {
+        "stringValue": "Demo"
+      },
+      "mailMessageId": {
+        "stringValue": "<feedback14-no-date@example.com>"
+      },
+      "deduplicationKey": {
+        "stringValue": "[\"jissuecollector@gmail.com\",\"<feedback14-no-date@example.com>\"]"
+      },
+      "emailSubject": {
+        "stringValue": "Regal bauen"
+      },
+      "gmailMessageId": {
+        "stringValue": "synthetic-no-date"
+      },
+      "emailBody": {
+        "stringValue": "Bitte Regal bauen. Keine Frist.\nPriorität: hoch.\nUnteraufgaben: Holz und Schrauben"
+      }
+    }
+  }
+]

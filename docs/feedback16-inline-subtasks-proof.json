@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-09",
+  "workflow": "JoinCollectorV2Draft",
+  "publishedVersion": "bf2ed46f-9acd-4283-861e-c4577f9b3d36",
+  "active": true,
+  "legacyActive": false,
+  "onlyActiveGmailWorkflow": "JoinCollectorV2Draft",
+  "changedNodes": [
+    "Ticketdaten prüfen"
+  ],
+  "connectionsAndSettingsUnchanged": true,
+  "sourceSha256": "522fdafd44bd9b3f607d65e8e77882863b4e8f59fb0a5943242a026fb4c78ace",
+  "sourceExportPublishedEqual": true,
+  "regression": {
+    "passed": 341,
+    "failed": 0,
+    "newTests": 16
+  },
+  "publishedCodeRetest": {
+    "passed": 24,
+    "failed": 0,
+    "databaseWrite": false,
+    "mailSent": false,
+    "note": "Runs published Code-node source locally with synthetic inputs; includes ticket write-plan assertions. Omitted neverError uses the existing false default."
+  },
+  "checks": [
+    "German/English labelled inline lists",
+    "sentence boundaries",
+    "decimal amounts",
+    "bullets and numbered lists",
+    "quoted and negated headings",
+    "unlabelled materials",
+    "count/title limits",
+    "priority plus subtasks",
+    "source/export equality"
+  ],
+  "structureReview": {
+    "inspectedSourceUnits": 67,
+    "maxFunctionBodyLines": 14,
+    "validationFunctions": 17,
+    "longestValidationFunctionBody": 14,
+    "validationLines": 249,
+    "allowedException": "getBoardTaskTemplate: 15 lines of HTML-template output",
+    "checks": [
+      "named-function length and JSDoc presence",
+      "400-line source limit",
+      "no production console.log",
+      "new filenames in kebab-case",
+      "two blank lines between named functions",
+      "syntax",
+      "publication wording"
+    ],
+    "corrected": "Added complete parameter/return documentation to five existing validation helpers.",
+    "limits": "Structural scan and targeted manual review, not a proof of all application behavior."
+  },
+  "readme": {
+    "lines": 65,
+    "content": "Functions, architecture, V2 flow, project structure and operating prerequisites; no test/feedback chronology."
+  },
+  "historicalDocumentSha256": "2765245b887d621078bae87a9e392ba90b9d7f951cbac18aa08d603792ee546b",
+  "boundaries": [
+    "No new end-to-end Proton mail after this change",
+    "No ticket/counter writes during the tests",
+    "No workflow restart or legacy activation",
+    "No commit or push in this step"
+  ]
+}

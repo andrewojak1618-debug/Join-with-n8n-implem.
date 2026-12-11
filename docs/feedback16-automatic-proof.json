@@ -1,0 +1,43 @@
+{
+  "execution": 8329,
+  "taskStatus": 200,
+  "ticket": {
+    "title": "Aufgabe zum Bau eines Holzregals",
+    "priority": "urgent",
+    "status": "triage",
+    "dueDate": "2026-12-10"
+  },
+  "subtasks": [
+    {
+      "title": "Holz",
+      "done": false
+    },
+    {
+      "title": "Schrauben",
+      "done": false
+    }
+  ],
+  "reservation": {
+    "status": "completed",
+    "quotaState": "completed",
+    "confirmationStatus": "sent",
+    "confirmationMessageId": "1a2570dfc21c541f",
+    "aiAttemptCount": "1",
+    "aiAttemptExecutionId": "8329",
+    "aiStartedAt": "2026-12-08T19:07:45.650Z"
+  },
+  "counter": {
+    "completedCount": "2",
+    "reservedCount": "0",
+    "dailyLimit": "10"
+  },
+  "receipts": {
+    "messages": [
+      {
+        "id": "1a2570dfc21c541f",
+        "threadId": "1a2570dfc21c541f"
+      }
+    ],
+    "resultSizeEstimate": 1
+  }
+}

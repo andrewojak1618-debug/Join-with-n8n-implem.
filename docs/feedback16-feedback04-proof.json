@@ -1,0 +1,30 @@
+{
+  "checkedOn": "2026-12-09",
+  "subject": "Feedback04-Final-2311-D",
+  "gmailId": "1a208fd09c6397e8",
+  "reference": "mail-04d7bc549b0ddddd9beb82c2492d3b8aa1d3b48dbe5cbcec5ec2500191a0a4bc",
+  "receivedAt": "2026-11-23T15:18:39Z",
+  "labels": [
+    "Label_2",
+    "INBOX"
+  ],
+  "reservationHttp": 200,
+  "reservationStatus": "manual_review",
+  "quotaState": "released",
+  "aiAttemptCount": 1,
+  "executionId": "6245",
+  "executionStillAvailable": false,
+  "ticketHttp": 404,
+  "manualReplyStatus": "sent",
+  "manualReplyId": "1a208fed083ea20c",
+  "manualReplyHttp": 200,
+  "manualReplyLabels": [
+    "SENT"
+  ],
+  "manualReplySubject": "Join - Nachricht erhalten",
+  "finding": "Original requests a contact-name search. Historical no-actionable-request classification contradicts this content. Exact root cause cannot be reconstructed without execution 6245.",
+  "disposition": "Unresolved historical manual-review case; no replay, no second reply, no ticket creation or label changes during this read-only audit.",
+  "legacyPaused": true,
+  "v2MainPaused": true,
+  "v2QuotaPaused": true
+}

@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "isolated": true,
+  "credentials": 0,
+  "results": [
+    {
+      "mode": "filtered",
+      "status": "success",
+      "requests": 0,
+      "successContinuation": false,
+      "filterInputItems": 15,
+      "filterOutputItems": 0
+    },
+    {
+      "mode": "control",
+      "status": "success",
+      "requests": 1,
+      "successContinuation": true,
+      "filterInputItems": 1,
+      "filterOutputItems": 1,
+      "sendDurationMs": 44
+    },
+    {
+      "mode": "rejected",
+      "status": "error",
+      "requests": 1,
+      "successContinuation": false,
+      "filterInputItems": 1,
+      "filterOutputItems": 1,
+      "errorNode": "Eingangsbestätigung senden",
+      "errorMessage": "Bad request - please check your parameters",
+      "sendDurationMs": 53
+    },
+    {
+      "mode": "unavailable",
+      "status": "error",
+      "requests": 1,
+      "successContinuation": false,
+      "filterInputItems": 1,
+      "filterOutputItems": 1,
+      "errorNode": "Eingangsbestätigung senden",
+      "errorMessage": "Service unavailable - try again later or consider setting this node to retry automatically (in the node settings)",
+      "sendDurationMs": 47
+    },
+    {
+      "mode": "accepted-disconnect",
+      "status": "error",
+      "requests": 1,
+      "successContinuation": false,
+      "filterInputItems": 1,
+      "filterOutputItems": 1,
+      "errorNode": "Eingangsbestätigung senden",
+      "errorMessage": "The connection to the server was closed unexpectedly, perhaps it is offline. You can retry the request immediately or wait and retry later.",
+      "sendDurationMs": 50
+    },
+    {
+      "mode": "timeout",
+      "status": "error",
+      "requests": 1,
+      "successContinuation": false,
+      "filterInputItems": 1,
+      "filterOutputItems": 1,
+      "errorNode": "Eingangsbestätigung senden",
+      "errorMessage": "The connection was aborted, perhaps the server is offline",
+      "sendDurationMs": 1047
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+✔ accepts a valid board edit due date (2.4677ms)
+✔ distinguishes a missing board edit due date (0.157ms)
+✔ rejects an impossible board edit due date before saving (0.203ms)
+✔ trims board edit strings before building the stored task (0.2813ms)
+✔ saves imported tickets without a deadline (0.4066ms)
+✔ offers the adjacent board columns as move targets (9.6363ms)
+✔ uses directional icons relative to the current board column (2.5745ms)
+✔ renders one column's tasks ordered by creation time, oldest first (1.9444ms)
+✔ renders a moved task immediately and persists its new status (17.5578ms)
+✔ returns all board tasks for an empty search term (5.3912ms)
+✔ finds title matches from the first character (4.0338ms)
+✔ finds tasks by description and handles missing text fields (3.9697ms)
+✔ normalizes whitespace and letter case before filtering (2.105ms)
+✔ shows the no-results notice only for an unsuccessful search (2.7271ms)
+✔ shortens a long board URL in the compact card preview (1.7522ms)
+✔ still shortens ordinary long board descriptions (0.1495ms)
+✔ creates a readable short description from meaningful phrases (2.1114ms)
+✔ ignores links when creating a short description (0.4348ms)
+✔ removes action and filler words from a readable preview (0.1591ms)
+✔ keeps an action word when it belongs to a noun phrase (0.1318ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 373.1542

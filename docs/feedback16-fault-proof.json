@@ -1,0 +1,238 @@
+{
+  "cases": [
+    {
+      "kind": "limit",
+      "id": 8367,
+      "status": "success",
+      "last": "Mail wegen Tageslimit markieren",
+      "reservationId": "95e0edc4af3da7a6a346b0f93b002ab73f02aa403f330606a3cfb7b121d608ae",
+      "reservation": {
+        "aiAttemptCount": {
+          "integerValue": "0"
+        },
+        "deduplicationKey": {
+          "stringValue": "[\"jissuecollector@gmail.com\",\"<feedback16-fault-b-limit@example.com>\"]"
+        },
+        "id": {
+          "stringValue": "feedback16-limit"
+        },
+        "messageId": {
+          "stringValue": "<feedback16-fault-b-limit@example.com>"
+        },
+        "subject": {
+          "stringValue": "Feedback16-Fehlerabnahme-limit"
+        },
+        "executionId": {
+          "stringValue": "8367"
+        },
+        "startedAt": {
+          "timestampValue": "2026-12-08T19:33:03.041Z"
+        },
+        "confirmationStatus": {
+          "stringValue": "sent"
+        },
+        "confirmationMessageId": {
+          "stringValue": "1a257252bfb69ecf"
+        },
+        "limitDate": {
+          "stringValue": "2026-12-08"
+        },
+        "status": {
+          "stringValue": "limit_reached"
+        },
+        "limitReachedAt": {
+          "timestampValue": "2026-12-08T19:33:03.980Z"
+        },
+        "errorMessage": {
+          "stringValue": "Tageslimit von 10 automatischen Tickets erreicht. Manuelle Nachbearbeitung erforderlich."
+        },
+        "limitReplyStatus": {
+          "stringValue": "sent"
+        },
+        "limitReplyMessageId": {
+          "stringValue": "1a257252c133d98c"
+        }
+      },
+      "ticketStatus": 404,
+      "ack": "1a257252bfb69ecf",
+      "limit": "1a257252c133d98c",
+      "limitBody": "To: join-demo-andre@proton.me\r\nSubject: Join - Tageslimit erreicht\r\nAuto-Submitted: auto-replied\r\nX-Auto-Response-Suppress: All\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\n\r\nHeute sind alle zehn automatischen Ticketplätze belegt. Für deine Anfrage wurde kein Ticket erstellt. Deine E-Mail ist zur manuellen Nachbearbeitung vorgemerkt.",
+      "aiCalls": 0
+    },
+    {
+      "kind": "ai-error",
+      "id": 8369,
+      "status": "error",
+      "last": "KI-Verarbeitung fehlgeschlagen",
+      "reservationId": "c1f17e7ebd58706719c261be322b8659191024abddab75ddfed70c0ac7dfd8d0",
+      "reservation": {
+        "deduplicationKey": {
+          "stringValue": "[\"jissuecollector@gmail.com\",\"<feedback16-fault-b-ai-error@example.com>\"]"
+        },
+        "id": {
+          "stringValue": "feedback16-ai-error"
+        },
+        "messageId": {
+          "stringValue": "<feedback16-fault-b-ai-error@example.com>"
+        },
+        "subject": {
+          "stringValue": "Feedback16-Fehlerabnahme-ai-error"
+        },
+        "executionId": {
+          "stringValue": "8369"
+        },
+        "startedAt": {
+          "timestampValue": "2026-12-08T19:33:19.507Z"
+        },
+        "confirmationStatus": {
+          "stringValue": "sent"
+        },
+        "confirmationMessageId": {
+          "stringValue": "1a257256be9175e7"
+        },
+        "quotaDate": {
+          "stringValue": "2026-12-08"
+        },
+        "aiAttemptCount": {
+          "integerValue": "1"
+        },
+        "aiAttemptExecutionId": {
+          "stringValue": "8369"
+        },
+        "aiStartedAt": {
+          "timestampValue": "2026-12-08T19:33:20.282Z"
+        },
+        "quotaState": {
+          "stringValue": "released"
+        },
+        "status": {
+          "stringValue": "manual_review"
+        }
+      },
+      "ticketStatus": 404,
+      "ack": "1a257256be9175e7",
+      "aiCalls": 1
+    },
+    {
+      "kind": "storage-error",
+      "id": 8374,
+      "status": "error",
+      "last": "Ticket und Tageszähler speichern",
+      "reservationId": "714fb1ecd33dc4c72a2c1bd4eddedc55a1d61db4f892064eee692e7c05435d14",
+      "reservation": {
+        "deduplicationKey": {
+          "stringValue": "[\"jissuecollector@gmail.com\",\"<feedback16-fault-b-storage-error@example.com>\"]"
+        },
+        "id": {
+          "stringValue": "feedback16-storage-error"
+        },
+        "messageId": {
+          "stringValue": "<feedback16-fault-b-storage-error@example.com>"
+        },
+        "subject": {
+          "stringValue": "Feedback16-Fehlerabnahme-storage-error"
+        },
+        "status": {
+          "stringValue": "processing"
+        },
+        "executionId": {
+          "stringValue": "8374"
+        },
+        "startedAt": {
+          "timestampValue": "2026-12-08T19:33:30.803Z"
+        },
+        "confirmationStatus": {
+          "stringValue": "sent"
+        },
+        "confirmationMessageId": {
+          "stringValue": "1a2572597ac3b1b3"
+        },
+        "quotaState": {
+          "stringValue": "reserved"
+        },
+        "quotaDate": {
+          "stringValue": "2026-12-08"
+        },
+        "aiAttemptCount": {
+          "integerValue": "1"
+        },
+        "aiAttemptExecutionId": {
+          "stringValue": "8374"
+        },
+        "aiStartedAt": {
+          "timestampValue": "2026-12-08T19:33:31.543Z"
+        }
+      },
+      "ticketStatus": 404,
+      "ack": "1a2572597ac3b1b3",
+      "aiCalls": 1
+    }
+  ],
+  "reports": [
+    {
+      "id": 8364,
+      "report": {
+        "workflow": "Join – Issue Collector V2",
+        "node": "Tagesplatz reservieren",
+        "execution": "8362",
+        "reportedAt": "2026-12-08T19:31:02.970Z",
+        "message": "Technischer Verarbeitungsschritt fehlgeschlagen. Zugeordnete n8n-Ausführung prüfen.",
+        "httpStatus": "nicht verfügbar"
+      },
+      "statusCode": 200,
+      "messageId": "1a25723549868c28",
+      "canaryLeaked": false
+    },
+    {
+      "id": 8373,
+      "report": {
+        "workflow": "Join – Issue Collector V2",
+        "node": "Unbekannter Verarbeitungsschritt",
+        "execution": "8369",
+        "reportedAt": "2026-12-08T19:33:20.586Z",
+        "message": "Technischer Verarbeitungsschritt fehlgeschlagen. Zugeordnete n8n-Ausführung prüfen.",
+        "httpStatus": "nicht verfügbar"
+      },
+      "statusCode": 200,
+      "messageId": "1a257256ec4b5b01",
+      "canaryLeaked": false
+    },
+    {
+      "id": 8378,
+      "report": {
+        "workflow": "Join – Issue Collector V2",
+        "node": "Ticket und Tageszähler speichern",
+        "execution": "8374",
+        "reportedAt": "2026-12-08T19:33:32.371Z",
+        "message": "Ticket-Speicherung fehlgeschlagen oder unklar. Commit und Dokumentversionen vor Wiederholung prüfen.",
+        "httpStatus": "nicht verfügbar"
+      },
+      "statusCode": 200,
+      "messageId": "1a257259d4df6c5a",
+      "canaryLeaked": false
+    }
+  ],
+  "oldCollector": {
+    "active": 0,
+    "activeVersionId": null
+  },
+  "counter": {
+    "name": "projects/demo-feedback16-faults/databases/(default)/documents/issue-collector-daily-limits/2026-12-08",
+    "fields": {
+      "completedCount": {
+        "integerValue": "0"
+      },
+      "dailyLimit": {
+        "integerValue": "10"
+      },
+      "reservedCount": {
+        "integerValue": "1"
+      }
+    },
+    "createTime": "2026-12-08T19:31:01.501889Z",
+    "updateTime": "2026-12-08T19:33:31.485027Z"
+  },
+  "protonConfirmed": "User confirmed all three intended mails exactly once",
+  "scope": "Real n8n webhook/main/subworkflow/error-trigger and real Gmail; synthetic input, deterministic injected AI failure, emulator Firestore, mocked Gmail labels. Error-copy source allowlist adapted to test ID; production unchanged.",
+  "openIssue": "KI-Verarbeitung fehlgeschlagen is absent from KNOWN_NODES; operator report shows unknown step"
+}

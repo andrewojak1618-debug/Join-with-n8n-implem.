@@ -1,0 +1,192 @@
+[
+  {
+    "cardOverflow": 0,
+    "cards": 21,
+    "height": 900,
+    "listItems": 4,
+    "nav": [
+      {
+        "height": 40,
+        "text": "Summary",
+        "width": 186,
+        "x": 23,
+        "y": 136
+      },
+      {
+        "height": 40,
+        "text": "Add Task",
+        "width": 186,
+        "x": 23,
+        "y": 178
+      },
+      {
+        "height": 40,
+        "text": "Board",
+        "width": 186,
+        "x": 23,
+        "y": 220
+      },
+      {
+        "height": 40,
+        "text": "Contacts",
+        "width": 186,
+        "x": 23,
+        "y": 262
+      }
+    ],
+    "overflow": false,
+    "width": 1440
+  },
+  {
+    "cardOverflow": 0,
+    "cards": 21,
+    "height": 1440,
+    "listItems": 4,
+    "nav": [
+      {
+        "height": 40,
+        "text": "Summary",
+        "width": 186,
+        "x": 23,
+        "y": 136
+      },
+      {
+        "height": 40,
+        "text": "Add Task",
+        "width": 186,
+        "x": 23,
+        "y": 178
+      },
+      {
+        "height": 40,
+        "text": "Board",
+        "width": 186,
+        "x": 23,
+        "y": 220
+      },
+      {
+        "height": 40,
+        "text": "Contacts",
+        "width": 186,
+        "x": 23,
+        "y": 262
+      }
+    ],
+    "overflow": false,
+    "width": 3400
+  },
+  {
+    "cardOverflow": 0,
+    "cards": 21,
+    "height": 2160,
+    "listItems": 4,
+    "nav": [
+      {
+        "height": 40,
+        "text": "Summary",
+        "width": 186,
+        "x": 23,
+        "y": 136
+      },
+      {
+        "height": 40,
+        "text": "Add Task",
+        "width": 186,
+        "x": 23,
+        "y": 178
+      },
+      {
+        "height": 40,
+        "text": "Board",
+        "width": 186,
+        "x": 23,
+        "y": 220
+      },
+      {
+        "height": 40,
+        "text": "Contacts",
+        "width": 186,
+        "x": 23,
+        "y": 262
+      }
+    ],
+    "overflow": false,
+    "width": 3840
+  },
+  {
+    "cardOverflow": 0,
+    "cards": 21,
+    "height": 844,
+    "listItems": 4,
+    "nav": [
+      {
+        "height": 80,
+        "text": "Summary",
+        "width": 92.25,
+        "x": 0,
+        "y": 764
+      },
+      {
+        "height": 80,
+        "text": "Add Task",
+        "width": 92.25,
+        "x": 94.25,
+        "y": 764
+      },
+      {
+        "height": 80,
+        "text": "Board",
+        "width": 92.25,
+        "x": 188.5,
+        "y": 764
+      },
+      {
+        "height": 80,
+        "text": "Contacts",
+        "width": 92.25,
+        "x": 282.75,
+        "y": 764
+      }
+    ],
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "cardOverflow": 0,
+    "cards": 21,
+    "height": 568,
+    "listItems": 4,
+    "nav": [
+      {
+        "height": 80,
+        "text": "Summary",
+        "width": 76.453125,
+        "x": 0,
+        "y": 488
+      },
+      {
+        "height": 80,
+        "text": "Add Task",
+        "width": 74.1796875,
+        "x": 78.453125,
+        "y": 488
+      },
+      {
+        "height": 80,
+        "text": "Board",
+        "width": 74.1796875,
+        "x": 154.6328125,
+        "y": 488
+      },
+      {
+        "height": 80,
+        "text": "Contacts",
+        "width": 74.1796875,
+        "x": 230.8125,
+        "y": 488
+      }
+    ],
+    "overflow": false,
+    "width": 320
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "checkedOn": "2026-12-09",
+  "historicalTest": {
+    "gmailId": "1a208fd09c6397e8",
+    "status": "historical_test_closed",
+    "closedAt": "2026-12-09T18:25:28.316Z",
+    "previousStatus": "manual_review",
+    "existingFieldsChanged": [
+      "status"
+    ],
+    "quotaState": "released",
+    "manualReplyMessageId": "1a208fed083ea20c",
+    "labels": [
+      "Label_1"
+    ],
+    "mailSent": false,
+    "ticketCreated": false
+  },
+  "quota": {
+    "id": "JoinCollectorV2Quota",
+    "active": true,
+    "version": "410718bd-c845-45fc-9b8b-9bb6f256818b"
+  },
+  "preflight": {
+    "collectorId": "JoinCollectorV2Draft",
+    "ok": true,
+    "tests": 11,
+    "durationMs": 35026,
+    "model": "qwen3:4b-instruct",
+    "checkedAt": "2026-12-09T18:28:49.696Z",
+    "mailReadiness": "not-tested"
+  },
+  "legacyPaused": true,
+  "v2MainPaused": true
+}

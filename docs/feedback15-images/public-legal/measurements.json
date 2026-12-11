@@ -1,0 +1,312 @@
+[
+  {
+    "external": true,
+    "height": 900,
+    "internalHidden": true,
+    "links": [
+      {
+        "height": 48,
+        "text": "Log In",
+        "width": 232,
+        "x": 0,
+        "y": 136
+      },
+      {
+        "height": 36,
+        "text": "Privacy Policy",
+        "width": 119.578125,
+        "x": 48,
+        "y": 764
+      },
+      {
+        "height": 36,
+        "text": "Legal notice",
+        "width": 106.2890625,
+        "x": 48,
+        "y": 800
+      }
+    ],
+    "overflow": false,
+    "page": "Join | Privacy Policy",
+    "width": 1440
+  },
+  {
+    "external": true,
+    "height": 1440,
+    "internalHidden": true,
+    "links": [
+      {
+        "height": 48,
+        "text": "Log In",
+        "width": 232,
+        "x": 0,
+        "y": 136
+      },
+      {
+        "height": 36,
+        "text": "Privacy Policy",
+        "width": 119.578125,
+        "x": 48,
+        "y": 1304
+      },
+      {
+        "height": 36,
+        "text": "Legal notice",
+        "width": 106.2890625,
+        "x": 48,
+        "y": 1340
+      }
+    ],
+    "overflow": false,
+    "page": "Join | Privacy Policy",
+    "width": 3400
+  },
+  {
+    "external": true,
+    "height": 2160,
+    "internalHidden": true,
+    "links": [
+      {
+        "height": 48,
+        "text": "Log In",
+        "width": 232,
+        "x": 0,
+        "y": 136
+      },
+      {
+        "height": 36,
+        "text": "Privacy Policy",
+        "width": 119.578125,
+        "x": 48,
+        "y": 2024
+      },
+      {
+        "height": 36,
+        "text": "Legal notice",
+        "width": 106.2890625,
+        "x": 48,
+        "y": 2060
+      }
+    ],
+    "overflow": false,
+    "page": "Join | Privacy Policy",
+    "width": 3840
+  },
+  {
+    "external": true,
+    "height": 844,
+    "internalHidden": true,
+    "links": [
+      {
+        "height": 76,
+        "text": "Log In",
+        "width": 80,
+        "x": 16,
+        "y": 766
+      },
+      {
+        "height": 76,
+        "text": "Privacy Policy",
+        "width": 123.578125,
+        "x": 125.1328125,
+        "y": 766
+      },
+      {
+        "height": 76,
+        "text": "Legal notice",
+        "width": 110.2890625,
+        "x": 248.7109375,
+        "y": 766
+      }
+    ],
+    "overflow": false,
+    "page": "Join | Privacy Policy",
+    "width": 390
+  },
+  {
+    "external": true,
+    "height": 568,
+    "internalHidden": true,
+    "links": [
+      {
+        "height": 76,
+        "text": "Log In",
+        "width": 80,
+        "x": 16,
+        "y": 490
+      },
+      {
+        "height": 76,
+        "text": "Privacy Policy",
+        "width": 123.578125,
+        "x": 55.1328125,
+        "y": 490
+      },
+      {
+        "height": 76,
+        "text": "Legal notice",
+        "width": 110.2890625,
+        "x": 178.7109375,
+        "y": 490
+      }
+    ],
+    "overflow": false,
+    "page": "Join | Privacy Policy",
+    "width": 320
+  },
+  {
+    "external": true,
+    "height": 900,
+    "internalHidden": true,
+    "links": [
+      {
+        "height": 48,
+        "text": "Log In",
+        "width": 232,
+        "x": 0,
+        "y": 136
+      },
+      {
+        "height": 36,
+        "text": "Privacy Policy",
+        "width": 119.578125,
+        "x": 48,
+        "y": 764
+      },
+      {
+        "height": 36,
+        "text": "Legal notice",
+        "width": 106.2890625,
+        "x": 48,
+        "y": 800
+      }
+    ],
+    "overflow": false,
+    "page": "Join | Legal Notice",
+    "width": 1440
+  },
+  {
+    "external": true,
+    "height": 1440,
+    "internalHidden": true,
+    "links": [
+      {
+        "height": 48,
+        "text": "Log In",
+        "width": 232,
+        "x": 0,
+        "y": 136
+      },
+      {
+        "height": 36,
+        "text": "Privacy Policy",
+        "width": 119.578125,
+        "x": 48,
+        "y": 1304
+      },
+      {
+        "height": 36,
+        "text": "Legal notice",
+        "width": 106.2890625,
+        "x": 48,
+        "y": 1340
+      }
+    ],
+    "overflow": false,
+    "page": "Join | Legal Notice",
+    "width": 3400
+  },
+  {
+    "external": true,
+    "height": 2160,
+    "internalHidden": true,
+    "links": [
+      {
+        "height": 48,
+        "text": "Log In",
+        "width": 232,
+        "x": 0,
+        "y": 136
+      },
+      {
+        "height": 36,
+        "text": "Privacy Policy",
+        "width": 119.578125,
+        "x": 48,
+        "y": 2024
+      },
+      {
+        "height": 36,
+        "text": "Legal notice",
+        "width": 106.2890625,
+        "x": 48,
+        "y": 2060
+      }
+    ],
+    "overflow": false,
+    "page": "Join | Legal Notice",
+    "width": 3840
+  },
+  {
+    "external": true,
+    "height": 844,
+    "internalHidden": true,
+    "links": [
+      {
+        "height": 76,
+        "text": "Log In",
+        "width": 80,
+        "x": 16,
+        "y": 766
+      },
+      {
+        "height": 76,
+        "text": "Privacy Policy",
+        "width": 123.578125,
+        "x": 125.1328125,
+        "y": 766
+      },
+      {
+        "height": 76,
+        "text": "Legal notice",
+        "width": 110.2890625,
+        "x": 248.7109375,
+        "y": 766
+      }
+    ],
+    "overflow": false,
+    "page": "Join | Legal Notice",
+    "width": 390
+  },
+  {
+    "external": true,
+    "height": 568,
+    "internalHidden": true,
+    "links": [
+      {
+        "height": 76,
+        "text": "Log In",
+        "width": 80,
+        "x": 16,
+        "y": 490
+      },
+      {
+        "height": 76,
+        "text": "Privacy Policy",
+        "width": 123.578125,
+        "x": 55.1328125,
+        "y": 490
+      },
+      {
+        "height": 76,
+        "text": "Legal notice",
+        "width": 110.2890625,
+        "x": 178.7109375,
+        "y": 490
+      }
+    ],
+    "overflow": false,
+    "page": "Join | Legal Notice",
+    "width": 320
+  }
+]

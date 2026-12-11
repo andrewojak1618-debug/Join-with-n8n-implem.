@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08",
+  "result": "passed",
+  "reservationHttpStatus": 409,
+  "falseBranchItems": 1,
+  "receiptNodes": 0,
+  "aiNodes": 0,
+  "ticketWriteNodes": 0,
+  "ticketReservationAndCounterUnchanged": true,
+  "receiptSearchUnchanged": true,
+  "counter": "2/10",
+  "aiAttemptCount": 1
+}

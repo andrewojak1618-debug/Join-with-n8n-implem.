@@ -43,7 +43,7 @@ async function getHtmlContent(path) {
  * @returns {Promise<string>} The HTML text of the file.
  */
 async function fetchHtml(path) {
-  const response = await fetch(path);
+  const response = await fetch(path, { cache: "no-cache" });
   if (!response.ok) throw new Error(`HTML could not be loaded: ${path} (HTTP ${response.status})`);
   return response.text();
 }

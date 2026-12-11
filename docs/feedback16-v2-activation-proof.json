@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-09",
+  "mainId": "JoinCollectorV2Draft",
+  "active": true,
+  "version": "f680d8e5-8bf9-4739-a721-7f69f566cb24",
+  "legacyPaused": true,
+  "activeGmailWorkflowIds": [
+    "JoinCollectorV2Draft"
+  ],
+  "newMailsSinceInventory": 0,
+  "initialTriggerCursor": 1796842411,
+  "preflight": {
+    "ok": true,
+    "durationMs": 29153,
+    "checkedAt": "2026-12-09T18:54:46.513Z",
+    "tests": 11,
+    "fix": "workflow_history has nodes but no settings column; workflow settings read from workflow_entity"
+  },
+  "testSubject": "V2-Produktiv-Endtest-0912-Proton-A",
+  "testSender": "join-demo-andre@proton.me",
+  "testRecipient": "jissuecollector@gmail.com",
+  "testSent": false,
+  "mailAcceptance": "pending"
+}

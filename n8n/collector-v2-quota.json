@@ -1,0 +1,256 @@
+{
+  "id": "JoinCollectorV2Quota",
+  "name": "Join – V2 – Kontingent",
+  "active": false,
+  "nodes": [
+    {
+      "id": "Kontingent-Auftrag",
+      "name": "Kontingent-Auftrag",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "inputSource": "passthrough"
+      }
+    },
+    {
+      "id": "Kontingent-Kontext",
+      "name": "Kontingent-Kontext",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "jsCode": "/**\r\n * Validates the operation and stable reservation identity.\r\n * @param {Object} input Operation, Reservierung, Tagesdatum und optionale Ticketfelder.\r\n * @returns {Object} Validierter Schreibkontext mit Dokumentnamen und Versuchszähler.\r\n */\nfunction context(input) {\n  if (input.names) return { ...input, attempt: input.attempt + 1 };\n  const data = input.data;\n  const match = data?.reservation?.name?.match(/^(projects\\/[^/]+\\/databases\\/\\(default\\)\\/documents)\\/issue-collector-mails\\/([a-f0-9]{64})$/);\n  const date = data?.quota?.date || data?.limitDate;\n  const owner = data?.reservation?.fields?.executionId?.stringValue || data?.reservation?.executionId;\n  if (!match || !/^\\d{4}-\\d{2}-\\d{2}$/.test(date) || !/^\\d+$/.test(owner)) throw new Error('Invalid quota context');\n  if (new Date(date + 'T00:00:00Z').toISOString().slice(0, 10) !== date) throw new Error('Invalid quota date');\n  return { action: input.action, data, date, owner, id: match[2], attempt: 0,\n    now: $now.toUTC().toISO(), ticketFields: input.ticketFields, aiAttemptId: input.aiAttemptId,\r\n    names: { mail: data.reservation.name, counter: match[1] + '/issue-collector-daily-limits/' + date,\n      ticket: match[1] + '/tasks/mail-' + match[2] }, root: match[1] };\n}\n\n\nreturn $input.all().map((item, index) => ({ json: context(item.json), pairedItem: { item: index } }));\n"
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ 'https://firestore.googleapis.com/v1/' + $('Kontingent-Kontext').item.json.root + ':batchGet' }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "googleFirebaseCloudFirestoreOAuth2Api",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { documents: Object.values($json.names) } }}",
+        "options": {
+          "timeout": 10000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true,
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        480,
+        0
+      ],
+      "id": "Gespeicherten Zustand lesen",
+      "name": "Gespeicherten Zustand lesen"
+    },
+    {
+      "id": "Kontingent planen",
+      "name": "Kontingent planen",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        0
+      ],
+      "parameters": {
+        "jsCode": "/**\r\n * Builds a version-guarded update without replacing unrelated fields.\r\n * @param {{name: string, updateTime: string}} document Versioniertes Dokument.\r\n * @param {Object} fields Zu aktualisierende REST-Felder.\r\n * @returns {Object} Schreiboperation mit Feldmaske und Versionsvorbedingung.\r\n */\nfunction patch(document, fields) {\n  if (!document?.name || !document.updateTime) throw new Error('Missing document version');\n  return { update: { name: document.name, fields }, updateMask: { fieldPaths: Object.keys(fields) },\n    currentDocument: { updateTime: document.updateTime } };\n}\n\n\n/**\r\n * Reads a stored string field.\r\n * @param {Object|null} document REST-Dokument mit optionalen Feldern.\r\n * @param {string} key Name des auszulesenden Feldes.\r\n * @returns {string|undefined} Gespeicherter Stringwert, falls vorhanden.\r\n */\nfunction value(document, key) {\n  return document?.fields?.[key]?.stringValue;\n}\n\n\n/**\r\n * Encodes a string for Firestore REST.\r\n * @param {string} value Zu kodierender Text.\r\n * @returns {{stringValue: string}} REST-Stringfeld.\r\n */\nfunction string(value) {\n  return { stringValue: value };\n}\n\n\n/**\r\n * Validates the exact counter, preserving other reservations.\r\n * @param {Object|null} counter Tageszähler im REST-Format.\r\n * @returns {{reserved: number, completed: number}} Validierte Zählerstände; ungültige Daten lösen einen Fehler aus.\r\n */\nfunction counts(counter) {\n  const reserved = Number(counter?.fields?.reservedCount?.integerValue);\n  const completed = Number(counter?.fields?.completedCount?.integerValue);\n  const limit = Number(counter?.fields?.dailyLimit?.integerValue);\n  if (!Number.isSafeInteger(reserved) || !Number.isSafeInteger(completed)\n    || reserved < 0 || completed < 0 || limit !== 10 || reserved + completed > 10) {\n    throw new Error('Invalid quota; manual inspection required');\n  }\n  return { reserved, completed };\n}\n\n\n/**\r\n * Checks explicit snapshot coverage instead of treating errors as absence.\r\n * @param {Object} context Kontext mit den erwarteten Dokumentnamen.\r\n * @param {Object[]} rows Ergebnisse des Dokumentabrufs mit found oder missing.\r\n * @returns {Object} Vollständig zugeordnete Dokumente; fehlende Dokumente sind null.\r\n */\nfunction snapshot(context, rows) {\n  if (!Array.isArray(rows)) throw new Error('Invalid snapshot response');\n  const result = {};\n  for (const [key, name] of Object.entries(context.names)) {\n    const matches = rows.filter(row => row.found?.name === name || row.missing === name);\n    if (matches.length !== 1) throw new Error('Incomplete snapshot: ' + key);\n    result[key] = matches[0].found || null;\n  }\n  if (!result.mail) throw new Error('Reservation not found');\n  return result;\n}\n\n\n/**\r\n * Returns persisted context after reconciliation.\r\n * @param {Object} context Aktueller Bearbeitungskontext.\r\n * @param {Object} mail Persistiertes Reservierungsdokument.\r\n * @param {string} state Ergebnis dieser Bearbeitung.\r\n * @returns {Object} Abgeglichener Kontext ohne weitere Schreiboperationen.\r\n */\nfunction outcome(context, mail, state) {\n  return { ...context, writes: [], disposition: state,\n    data: { ...context.data, reservation: mail,\n      quota: { date: context.date, state: value(mail, 'quotaState'), counterName: context.names.counter } } };\n}\n\n\n/**\r\n * Accepts an already completed commit only when all identity fields agree.\r\n * @param {Object} context Kontext mit erwarteter Ticketidentität.\r\n * @param {Object} documents Abgerufene Reservierung und Ticket.\r\n * @returns {boolean} Ob ein konsistenter Abschluss bereits vorliegt.\r\n */\nfunction completed(context, documents) {\n  const { mail, ticket } = documents;\n  if (!ticket && value(mail, 'status') !== 'completed') return false;\n  if (!ticket || value(mail, 'status') !== 'completed' || value(mail, 'quotaState') !== 'completed'\n    || value(mail, 'taskId') !== 'mail-' + context.id) throw new Error('Inconsistent ticket/reservation');\n  return true;\n}\n\n\n/**\r\n * Requires the original owner and date before any quota mutation.\r\n * @param {Object} context Erwarteter Besitzer und Quota-Tag.\r\n * @param {Object} mail Persistierte Reservierung.\r\n * @returns {void} Wirft einen Fehler bei abweichendem Besitzer oder Tag.\r\n */\nfunction checkOwner(context, mail) {\n  if (value(mail, 'executionId') !== context.owner) throw new Error('Reservation owner changed');\n  const date = value(mail, 'quotaDate');\n  if (date && date !== context.date) throw new Error('Wrong quota date');\n}\n\n\n/**\r\n * Atomically creates a missing counter, guarded by reservation and ticket state.\r\n * @param {Object} context Kontext mit Zähler- und Ticketnamen.\r\n * @param {Object} mail Versionierte Reservierung.\r\n * @returns {Object[]} Atomare Prüf- und Schreiboperationen für einen neuen Tageszähler.\r\n */\nfunction initialize(context, mail) {\n  const fields = { dailyLimit: { integerValue: '10' }, reservedCount: { integerValue: '0' },\n    completedCount: { integerValue: '0' } };\n  return [ { verify: mail.name, currentDocument: { updateTime: mail.updateTime } },\n    { verify: context.names.ticket, currentDocument: { exists: false } },\n    { update: { name: context.names.counter, fields }, currentDocument: { exists: false } } ];\n}\n\n\n/**\r\n * Reserves exactly one slot or persists the limit result once.\r\n * @param {Object} context Bearbeitungskontext für die Reservierung.\r\n * @param {Object} documents Reservierung und optionaler Tageszähler.\r\n * @returns {Object} Schreibplan oder bereits persistiertes Ergebnis.\r\n */\nfunction reserve(context, documents) {\n  const { mail, counter } = documents;\n  if (value(mail, 'quotaState') === 'reserved') {\n    if (value(mail, 'status') !== 'processing' || counts(counter).reserved < 1) throw new Error('Inconsistent reserved slot');\n    return outcome(context, mail, 'reserved');\n  }\n  if (value(mail, 'status') === 'limit_reached') return outcome(context, mail, 'limit');\n  if (value(mail, 'status') !== 'processing' || value(mail, 'quotaState')) throw new Error('Reservation closed');\n  if (!counter) return { ...context, writes: initialize(context, mail) };\n  return reserveWrites(context, mail, counter);\n}\n\n\n/**\r\n * Updates either the slot count or a durable limit outcome.\r\n * @param {Object} context Kontext mit Tagesdatum.\r\n * @param {Object} mail Versionierte Reservierung.\r\n * @param {Object} counter Versionierter Tageszähler.\r\n * @returns {Object} Schreibplan für genau einen Platz oder das erreichte Limit.\r\n */\nfunction reserveWrites(context, mail, counter) {\n  const { reserved, completed } = counts(counter);\n  const fields = reserved + completed === 10\n    ? { status: string('limit_reached'), limitDate: string(context.date), limitReplyStatus: string('pending') }\n    : { quotaState: string('reserved'), quotaDate: string(context.date) };\n  const writes = [patch(mail, fields)];\n  if (reserved + completed < 10) writes.push(patch(counter, { reservedCount: { integerValue: String(reserved + 1) } }));\n  else writes.push({ verify: counter.name, currentDocument: { updateTime: counter.updateTime } });\n  return { ...context, writes };\n}\n\n\n/**\r\n * Erhält begrenzte fachliche Prüfgründe bei der gezielten Platzfreigabe.\r\n * @param {Object} context Bearbeitungskontext mit optionalen Validierungsfehlern.\r\n * @returns {Object} Begrenzte Prüffelder im REST-Format oder ein leeres Objekt.\r\n */\n// Die Nachbearbeitung bleibt auch nach dem Ende des n8n-Laufs nachvollziehbar.\nfunction reviewFields(context) {\n  const errors = context.data.validation?.errors;\n  if (!Array.isArray(errors) || !errors.length) return {};\n  const values = errors.filter(error => typeof error === 'string').slice(0, 10)\n    .map(error => string(error.slice(0, 300)));\n  return { reviewReasons: { arrayValue: { values } } };\n}\n\n\n/**\r\n * Fences a failed owner even when it never obtained a daily slot.\r\n * @param {Object} context Kontext des ursprünglichen Bearbeiters.\r\n * @param {Object} documents Reservierung und optionaler Zähler.\r\n * @returns {Object} Schreibplan zur Freigabe oder persistiertes Endergebnis.\r\n */\nfunction release(context, documents) {\n  const { mail, counter } = documents;\n  if (value(mail, 'quotaState') === 'released') return outcome(context, mail, 'released');\n  if (value(mail, 'status') === 'limit_reached') return outcome(context, mail, 'limit');\n  if (value(mail, 'status') !== 'processing') throw new Error('Unexpected reservation status');\n  const writes = [patch(mail, { status: string('manual_review'), quotaState: string('released'), ...reviewFields(context) }),\n    { verify: context.names.ticket, currentDocument: { exists: false } }];\n  if (value(mail, 'quotaState') === 'reserved') {\n    const { reserved } = counts(counter);\n    if (reserved < 1) throw new Error('No reserved slot to release');\n    writes.push(patch(counter, { reservedCount: { integerValue: String(reserved - 1) } }));\n  } else if (value(mail, 'quotaState')) throw new Error('Unknown quota state');\n  return { ...context, writes };\n}\n\n\n/**\r\n * Commits the validated ticket with quota and reservation in one operation.\r\n * @param {Object} context Validierter Kontext mit Ticketfeldern und Abschlusszeit.\r\n * @param {Object} documents Versionierte Reservierung und Tageszähler.\r\n * @returns {Object} Atomarer Schreibplan für Ticket, Zähler und Reservierung.\r\n */\nfunction complete(context, documents) {\n  const { mail, counter } = documents;\n  if (value(mail, 'status') !== 'processing' || value(mail, 'quotaState') !== 'reserved') throw new Error('Reservation fenced');\n  const { reserved, completed } = counts(counter);\n  if (reserved < 1 || !context.ticketFields || context.data.validation?.valid !== true) throw new Error('Invalid completion');\n  const ticket = { update: { name: context.names.ticket, fields: context.ticketFields }, currentDocument: { exists: false } };\n  const quota = patch(counter, { reservedCount: { integerValue: String(reserved - 1) },\n    completedCount: { integerValue: String(completed + 1) } });\n  const reservation = patch(mail, { status: string('completed'), quotaState: string('completed'),\n    taskId: string('mail-' + context.id), completedAt: { timestampValue: context.now } });\n  return { ...context, writes: [ticket, quota, reservation] };\n}\n\n\n/**\r\n * Plans one bounded compare-and-swap attempt from authoritative documents.\r\n * @param {Object} context Aktion und Versuchszähler des Schreibkontexts.\r\n * @param {Object[]} rows Autoritative Dokumentantworten.\r\n * @returns {Object} Begrenzter Schreibversuch oder abgeglichenes Ergebnis.\r\n */\nfunction plan(context, rows) {\r\n  const documents = snapshot(context, rows);\n  checkOwner(context, documents.mail);\n  if (completed(context, documents)) return outcome(context, documents.mail, 'completed');\n  const operation = { reserve, complete, release, 'start-ai': startAi }[context.action];\r\n  if (!operation) throw new Error('Unsupported quota action');\n  const result = operation(context, documents);\n  if (result.writes.length && context.attempt >= 8) throw new Error('Quota unresolved; recover after connectivity returns');\n  return result;\n}\n\n\n/**\r\n * Validates the persisted count before incrementing it.\r\n * @param {Object} mail Versioned reservation with an integer counter.\r\n * @returns {number} Safe non-negative attempt count.\r\n */\r\n// Reject malformed counters instead of silently resetting them.\r\nfunction attemptCount(mail) {\r\n  const raw = mail.fields?.aiAttemptCount?.integerValue;\r\n  const count = Number(raw);\r\n  if (!/^\\d+$/.test(String(raw)) || !Number.isSafeInteger(count) || count >= Number.MAX_SAFE_INTEGER) {\r\n    throw new Error('Invalid AI attempt count');\r\n  }\r\n  return count;\r\n}\r\n\r\n\r\n/**\r\n * Records one durable AI start intent per execution before invoking the model.\r\n * @param {Object} context Operation with a stable execution attempt identifier.\r\n * @param {Object} documents Authoritative reservation and daily counter.\r\n * @returns {Object} Version-guarded update or reconciled start result.\r\n */\r\n// Re-reading after a lost commit response must not count the same start twice.\r\nfunction startAi(context, documents) {\r\n  const { mail, counter } = documents;\r\n  if (!/^\\d+$/.test(context.aiAttemptId || '')) throw new Error('Invalid AI attempt identity');\r\n  if (value(mail, 'status') !== 'processing' || value(mail, 'quotaState') !== 'reserved'\r\n    || value(mail, 'confirmationStatus') !== 'sent' || counts(counter).reserved < 1) throw new Error('AI start fenced');\r\n  const count = attemptCount(mail);\r\n  if (value(mail, 'aiAttemptExecutionId') === context.aiAttemptId) {\r\n    if (count < 1) throw new Error('Inconsistent AI start');\r\n    return outcome(context, mail, 'ai-started');\r\n  }\r\n  const fields = { aiAttemptCount: { integerValue: String(count + 1) },\r\n    aiAttemptExecutionId: string(context.aiAttemptId), aiStartedAt: { timestampValue: context.now } };\r\n  return { ...context, writes: [patch(mail, fields),\r\n    { verify: counter.name, currentDocument: { updateTime: counter.updateTime } }] };\r\n}\r\n\r\n\r\nreturn $input.all().map((item, index) => {\r\n  const context = $('Kontingent-Kontext').itemMatching(index).json;\n  const response = item.json;\n  if (response.statusCode !== 200) throw new Error('Quota snapshot failed');\n  return { json: plan(context, response.body), pairedItem: { item: index } };\n});\n"
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "2e4cc7ec-5ea2-44f6-8e51-b82d9aa7fa66",
+              "leftValue": "={{ $json.writes.length > 0 }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        960,
+        0
+      ],
+      "id": "Schreiben erforderlich?",
+      "name": "Schreiben erforderlich?"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ 'https://firestore.googleapis.com/v1/' + $('Kontingent-Kontext').item.json.root + ':commit' }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "googleFirebaseCloudFirestoreOAuth2Api",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { writes: $json.writes } }}",
+        "options": {
+          "timeout": 10000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true,
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1200,
+        0
+      ],
+      "id": "Kontingent atomar schreiben",
+      "name": "Kontingent atomar schreiben",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "Schreibergebnis abgleichen",
+      "name": "Schreibergebnis abgleichen",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1440,
+        0
+      ],
+      "parameters": {
+        "jsCode": "/**\r\n * Distinguishes version conflicts from malformed or unauthorized writes.\r\n * @param {Object} response Schreibantwort mit optionalem HTTP-Status und Fehlerkörper.\r\n * @returns {boolean} Ob erneutes Lesen und Abgleichen zulässig ist.\r\n */\nfunction retryable(response) {\n  if (!response.statusCode) return true;\n  if ([200, 429, 500, 502, 503, 504].includes(response.statusCode)) return true;\n  const reason = response.body?.error?.status;\n  return [400, 409, 412].includes(response.statusCode)\n    && ['FAILED_PRECONDITION', 'ABORTED', 'ALREADY_EXISTS'].includes(reason);\n}\n\n\nreturn $input.all().map((item, index) => {\n  if (!retryable(item.json)) throw new Error('Quota commit rejected: ' + item.json.statusCode);\n  return { json: $('Kontingent-Kontext').itemMatching(index).json, pairedItem: { item: index } };\n});\n"
+      }
+    },
+    {
+      "id": "Kontingent-Ergebnis",
+      "name": "Kontingent-Ergebnis",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1680,
+        0
+      ],
+      "parameters": {
+        "jsCode": "return $input.all();"
+      }
+    }
+  ],
+  "connections": {
+    "Kontingent-Auftrag": {
+      "main": [
+        [
+          {
+            "node": "Kontingent-Kontext",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Kontingent-Kontext": {
+      "main": [
+        [
+          {
+            "node": "Gespeicherten Zustand lesen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gespeicherten Zustand lesen": {
+      "main": [
+        [
+          {
+            "node": "Kontingent planen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Kontingent planen": {
+      "main": [
+        [
+          {
+            "node": "Schreiben erforderlich?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schreiben erforderlich?": {
+      "main": [
+        [
+          {
+            "node": "Kontingent atomar schreiben",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Kontingent-Ergebnis",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Kontingent atomar schreiben": {
+      "main": [
+        [
+          {
+            "node": "Schreibergebnis abgleichen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schreibergebnis abgleichen": {
+      "main": [
+        [
+          {
+            "node": "Kontingent-Kontext",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Berlin"
+  },
+  "staticData": null
+}

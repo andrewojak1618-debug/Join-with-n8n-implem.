@@ -1,0 +1,324 @@
+{
+  "human": {
+    "id": "synthetic-mail",
+    "messageId": "<synthetic@example.com>",
+    "subject": "Bitte Login prüfen",
+    "text": "Bitte Login prüfen",
+    "from": {
+      "value": [
+        {
+          "address": "demo@example.com"
+        }
+      ]
+    },
+    "reservation": {
+      "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "updateTime": "synthetic-version"
+    }
+  },
+  "excluded": [
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "demo@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      },
+      "headers": {
+        "Auto-Submitted": "auto-replied"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "demo@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      },
+      "headers": {
+        "auto-submitted": "auto-generated"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "demo@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      },
+      "headers": {
+        "X-Autoreply": "yes"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "demo@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      },
+      "headers": {
+        "X-Autorespond": "true"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "demo@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      },
+      "headers": {
+        "Precedence": "bulk"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "demo@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      },
+      "headers": {
+        "Precedence": "list"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "demo@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      },
+      "headers": {
+        "Return-Path": "<>"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "demo@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      },
+      "headers": {
+        "Content-Type": "multipart/report; report-type=delivery-status"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "j.issuecollector+test@googlemail.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "no-reply@accounts.google.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "mailer-daemon@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "postmaster@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "demo@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      },
+      "payload": {
+        "headers": [
+          {
+            "name": "Auto-Submitted",
+            "value": "auto-replied"
+          }
+        ]
+      }
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "demo@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      },
+      "headerLines": [
+        {
+          "key": "auto-submitted",
+          "line": "Auto-Submitted: auto-replied"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-mail",
+      "messageId": "<synthetic@example.com>",
+      "subject": "Bitte Login prüfen",
+      "text": "Bitte Login prüfen",
+      "from": {
+        "value": [
+          {
+            "address": "demo@example.com"
+          }
+        ]
+      },
+      "reservation": {
+        "name": "reservations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "updateTime": "synthetic-version"
+      },
+      "headers": [
+        {
+          "name": "auto-submitted",
+          "value": "no"
+        },
+        {
+          "name": "Auto-Submitted",
+          "value": "auto-replied"
+        }
+      ]
+    }
+  ]
+}

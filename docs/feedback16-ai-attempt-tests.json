@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-08",
+  "tests": {
+    "passed": 67,
+    "failed": 0,
+    "files": [
+      "ai-attempt-count.test.cjs",
+      "quota_contract.test.cjs",
+      "collector-v2.test.cjs",
+      "collector-v2-filter.test.cjs",
+      "deadline_contract.test.cjs",
+      "deadline_resolver.test.cjs"
+    ]
+  },
+  "checks": {
+    "syntax": true,
+    "diffWhitespace": true,
+    "exportSourceEquality": true
+  },
+  "definition": "aiAttemptCount counts durable model start intents per execution, before Basic LLM Chain; commit reconciliation is idempotent.",
+  "automaticTest": {
+    "id": "JoinV2AutomaticMailTest",
+    "quotaId": "JoinV2AutomaticQuotaTest",
+    "subject": "V2-Automatik-0812-Proton-B",
+    "active": false,
+    "activationApprovalPending": true
+  },
+  "oldCollectorPaused": true
+}

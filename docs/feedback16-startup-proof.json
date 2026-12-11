@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-09",
+  "scope": "n8n container and Ollama process restart; unloaded model cold start, not Windows reboot",
+  "cold": {
+    "at": "2026-12-09T17:10:47.1334098Z",
+    "restartElapsedMs": 8257,
+    "loadedModelsBeforeProbe": 0,
+    "newPids": [
+      47696
+    ],
+    "oldPids": [
+      42036
+    ]
+  },
+  "startup": {
+    "totalElapsedMs": 60421,
+    "startupExitCode": 0
+  },
+  "preflight": {
+    "check": "ollama-model-preflight",
+    "ok": true,
+    "model": "qwen3:4b-instruct",
+    "collectorId": "JoinV2AutomaticMailTest",
+    "legacyPaused": true,
+    "mailReadiness": "not-tested",
+    "loadDurationMs": 28707.4949,
+    "status": 200,
+    "durationMs": 29161,
+    "checkedAt": "2026-12-09T17:11:38.742Z"
+  },
+  "warm": {
+    "check": "ollama-model-preflight",
+    "ok": true,
+    "model": "qwen3:4b-instruct",
+    "collectorId": "JoinV2AutomaticMailTest",
+    "legacyPaused": true,
+    "mailReadiness": "not-tested",
+    "loadDurationMs": 194.4115,
+    "status": 200,
+    "durationMs": 395,
+    "checkedAt": "2026-12-09T17:17:55.786Z"
+  },
+  "afterIdleReload": {
+    "check": "ollama-model-preflight",
+    "ok": true,
+    "model": "qwen3:4b-instruct",
+    "collectorId": "JoinV2AutomaticMailTest",
+    "legacyPaused": true,
+    "mailReadiness": "not-tested",
+    "loadDurationMs": 28916.0205,
+    "status": 200,
+    "durationMs": 29463,
+    "checkedAt": "2026-12-09T17:17:24.761Z"
+  },
+  "before": {
+    "at": "2026-12-09T17:09:34.225Z",
+    "workflows": [
+      {
+        "id": "iYkvPWWluNJv2Vid",
+        "active": 0,
+        "activeVersionId": null
+      },
+      {
+        "id": "JoinV2AutomaticMailTest",
+        "active": 0,
+        "activeVersionId": null
+      },
+      {
+        "id": "JoinV2AutomaticQuotaTest",
+        "active": 1,
+        "activeVersionId": "0e540ade-a768-4fb5-bd65-7e19a1cd63a8"
+      },
+      {
+        "id": "JoinCollectorV2Errors",
+        "active": 1,
+        "activeVersionId": "28b3cbdc-925e-45fb-9033-719c4252dee6"
+      }
+    ],
+    "running": []
+  },
+  "after": {
+    "at": "2026-12-09T17:16:52.081Z",
+    "workflows": [
+      {
+        "id": "iYkvPWWluNJv2Vid",
+        "active": 0,
+        "activeVersionId": null
+      },
+      {
+        "id": "JoinV2AutomaticMailTest",
+        "active": 0,
+        "activeVersionId": null
+      },
+      {
+        "id": "JoinV2AutomaticQuotaTest",
+        "active": 1,
+        "activeVersionId": "0e540ade-a768-4fb5-bd65-7e19a1cd63a8"
+      },
+      {
+        "id": "JoinCollectorV2Errors",
+        "active": 1,
+        "activeVersionId": "28b3cbdc-925e-45fb-9033-719c4252dee6"
+      }
+    ],
+    "running": []
+  },
+  "readiness": "ok",
+  "tests": {
+    "passed": 11,
+    "failed": 0
+  },
+  "mailTest": false,
+  "mutations": "No collector activation, mail, or Firestore writes by this test",
+  "remaining": [
+    "Production configuration and controlled switch",
+    "Final documentation and handoff"
+  ]
+}

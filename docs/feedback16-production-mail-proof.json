@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-09",
+  "executionId": 8526,
+  "mode": "trigger",
+  "status": "success",
+  "startedAt": "2026-12-09T18:57:47.858Z",
+  "stoppedAt": "2026-12-09T18:59:38.247Z",
+  "durationSeconds": 110.389,
+  "subject": "V2-Produktiv-Endtest-0912-Proton-A",
+  "taskId": "mail-b1ee38f94e0cacadaf83b4052067d2f7f6b04afc1768c73f82da2c99bca9a072",
+  "title": "Bau eines Holzregals",
+  "taskStatus": "triage",
+  "priority": "urgent",
+  "subtasks": [
+    {
+      "title": "Holz",
+      "done": false
+    },
+    {
+      "title": "Schrauben",
+      "done": false
+    }
+  ],
+  "dueDate": "2026-12-11",
+  "aiAttemptCount": 1,
+  "daily": {
+    "completedCount": 1,
+    "reservedCount": 0,
+    "dailyLimit": 10
+  },
+  "reservationStatus": "completed",
+  "quotaState": "completed",
+  "confirmation": {
+    "gmailId": "1a25c2b413367397",
+    "count": 1,
+    "sentAt": "2026-12-09T18:57:48.848Z",
+    "aiStartedAt": "2026-12-09T18:57:51.627Z",
+    "protonConfirmed": true,
+    "evidence": "User confirmed exactly one matching message; screenshot shows matching reference and 19:57"
+  },
+  "mailLabels": [
+    "UNREAD",
+    "Label_1"
+  ],
+  "legacyPaused": true
+}

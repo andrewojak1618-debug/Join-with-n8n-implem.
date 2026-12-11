@@ -1,0 +1,90 @@
+{
+  "id": "JoinCollectorV2Errors",
+  "name": "Join – Collector V2 – Fehlerbericht",
+  "active": false,
+  "nodes": [
+    {
+      "id": "76b9a45f-f08f-4c0f-af8c-5b450b08d1f7",
+      "name": "Technischer Fehler",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "630b87a3-3c1c-40de-a713-22076a2f69bf",
+      "name": "Bericht bereinigen",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        280,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const OPERATOR_EMAIL = 'join-demo-andre@proton.me';\nconst SOURCE_WORKFLOW = 'JoinCollectorV2Draft';\nconst BUSINESS_NODES = new Set(['Validierung fehlgeschlagen']);\nconst KNOWN_NODES = new Set(['Basic LLM Chain', 'KI-Verarbeitung fehlgeschlagen', 'Ticketdaten prüfen',\n  'Ticket und Tageszähler speichern', 'Eingangsbestätigung senden',\n  'Bestätigung als versendet speichern', 'Mail reservieren HTTP',\n  'Tageszähler lesen', 'Tageszähler anlegen', 'Tagesplatz reservieren',\n  'Tageszähler für Abschluss lesen', 'Ticketabschluss vorbereiten',\n  'Eingangsmail als erledigt markieren', 'Eingangsmail archivieren']);\n\n\n/** Limits reports to the configured source and excludes expected business outcomes.\n * @param {object} event - Error Trigger input.\n * @returns {boolean} Whether a technical report is required.\n */\nfunction shouldReport(event) {\n  return event.workflow?.id === SOURCE_WORKFLOW\n    && !BUSINESS_NODES.has(event.execution?.lastNodeExecuted);\n}\n\n\n/** Selects a useful diagnostic without copying untrusted error text.\n * @param {string} node - Known failing node.\n * @returns {string} Operator guidance.\n */\nfunction diagnosis(node) {\n  if (node === 'Basic LLM Chain' || node === 'KI-Verarbeitung fehlgeschlagen') return 'KI-Verarbeitung fehlgeschlagen. Modellverfügbarkeit und Ausführung prüfen.';\n  if (node === 'Eingangsbestätigung senden') return 'Mailversand fehlgeschlagen oder unklar. Vor erneutem Versand den Zustellstatus prüfen.';\n  if (node === 'Ticket und Tageszähler speichern') return 'Ticket-Speicherung fehlgeschlagen oder unklar. Commit und Dokumentversionen vor Wiederholung prüfen.';\n  return 'Technischer Verarbeitungsschritt fehlgeschlagen. Zugeordnete n8n-Ausführung prüfen.';\n}\n\n\n/** Extracts a small allowlisted report instead of forwarding arbitrary payloads.\n * @param {object} event - Error Trigger input.\n * @returns {object} Sanitized report fields.\n */\nfunction reportFields(event) {\n  const execution = event.execution || {};\n  const node = KNOWN_NODES.has(execution.lastNodeExecuted) ? execution.lastNodeExecuted : 'Unbekannter Verarbeitungsschritt';\n  const id = String(execution.id || '');\n  const status = Number(execution.error?.httpCode);\n  return { workflow: 'Join – Issue Collector V2', node,\n    execution: /^\\d{1,20}$/.test(id) ? id : 'nicht verfügbar',\n    reportedAt: $now.toUTC().toISO(), message: diagnosis(node),\n    httpStatus: Number.isInteger(status) && status >= 400 && status <= 599 ? String(status) : 'nicht verfügbar' };\n}\n\n\n/** Builds an automatic operator mail using only sanitized fields.\n * @param {object} report - Allowlisted report.\n * @returns {string} Base64url MIME body.\n */\nfunction reportMime(report) {\n  const lines = ['To: ' + OPERATOR_EMAIL, 'Subject: Join - technischer Fehlerbericht',\n    'Auto-Submitted: auto-generated', 'X-Auto-Response-Suppress: All',\n    'MIME-Version: 1.0', 'Content-Type: text/plain; charset=UTF-8', '',\n    'Workflow: ' + report.workflow, 'Knoten: ' + report.node,\n    'Berichtszeit (UTC): ' + report.reportedAt, 'Ausführung: ' + report.execution,\n    'HTTP-Status: ' + report.httpStatus, '', report.message,\n    '', 'Dieser Bericht gibt keinen Tagesplatz frei und löst keinen erneuten Versand aus.'];\n  return Buffer.from(lines.join('\\r\\n')).toString('base64url');\n}\n\n\nreturn $input.all().flatMap((item, index) => {\n  if (!shouldReport(item.json)) return [];\n  const report = reportFields(item.json);\n  return [{ json: { report, raw: reportMime(report) }, pairedItem: { item: index } }];\n});\n"
+      }
+    },
+    {
+      "name": "Betreiberbericht senden",
+      "id": "05a86faf-77a4-4736-bc52-5246d3a4a07e",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        560,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://gmail.googleapis.com/gmail/v1/users/me/messages/send",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "gmailOAuth2",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { raw: $json.raw } }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": false,
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "notes": "Assign the Gmail OAuth2 connection for jissuecollector@gmail.com. Credentials are intentionally excluded from this export."
+    }
+  ],
+  "connections": {
+    "Technischer Fehler": {
+      "main": [
+        [
+          {
+            "node": "Bericht bereinigen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Bericht bereinigen": {
+      "main": [
+        [
+          {
+            "node": "Betreiberbericht senden",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Berlin",
+    "saveDataErrorExecution": "all",
+    "saveDataSuccessExecution": "all"
+  }
+}

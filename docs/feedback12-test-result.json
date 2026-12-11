@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "isolatedCredentials": 0,
+  "mockRequests": 3,
+  "secretCanaryLeaked": false,
+  "errorWorkflowActive": true,
+  "executions": [
+    {
+      "id": 4,
+      "status": "success",
+      "nodes": [
+        "Technischer Fehler",
+        "Bericht bereinigen",
+        "Betreiberbericht senden"
+      ],
+      "reportItems": 1
+    },
+    {
+      "id": 6,
+      "status": "success",
+      "nodes": [
+        "Technischer Fehler",
+        "Bericht bereinigen",
+        "Betreiberbericht senden"
+      ],
+      "reportItems": 1
+    },
+    {
+      "id": 8,
+      "status": "success",
+      "nodes": [
+        "Technischer Fehler",
+        "Bericht bereinigen"
+      ],
+      "reportItems": 0
+    },
+    {
+      "id": 10,
+      "status": "error",
+      "nodes": [
+        "Technischer Fehler",
+        "Bericht bereinigen",
+        "Betreiberbericht senden"
+      ],
+      "errorNode": "Betreiberbericht senden",
+      "reportItems": 1
+    }
+  ]
+}

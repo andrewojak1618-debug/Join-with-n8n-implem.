@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-08",
+  "semanticComparison": [
+    {
+      "id": "JoinCollectorV2Draft",
+      "semanticMatch": true,
+      "credentialFree": true,
+      "pins": 0
+    },
+    {
+      "id": "JoinCollectorV2Quota",
+      "semanticMatch": true,
+      "credentialFree": true,
+      "pins": 0
+    },
+    {
+      "id": "JoinCollectorV2Errors",
+      "semanticMatch": true,
+      "credentialFree": true,
+      "pins": 0
+    }
+  ],
+  "roundTrip": {
+    "workflows": 3,
+    "nodes": [
+      42,
+      8,
+      3
+    ],
+    "nodesConnectionsSettingsExact": true,
+    "allInactive": true,
+    "credentials": 0,
+    "pins": 0
+  },
+  "normalization": "Ignore object-key order; omitted neverError is equivalent to explicit false on the two Gmail send HTTP nodes",
+  "scope": "Importable credential-free templates; no operational production configuration or activation verified"
+}

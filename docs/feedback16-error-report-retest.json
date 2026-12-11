@@ -1,0 +1,21 @@
+{
+  "report": {
+    "workflow": "Join – Issue Collector V2",
+    "node": "KI-Verarbeitung fehlgeschlagen",
+    "execution": "8369",
+    "reportedAt": "2026-12-08T19:44:24.958Z",
+    "message": "KI-Verarbeitung fehlgeschlagen. Modellverfügbarkeit und Ausführung prüfen.",
+    "httpStatus": "nicht verfügbar"
+  },
+  "statusCode": 200,
+  "messageId": "1a2572f923d80ac7",
+  "rawErrorLeaked": false,
+  "correctNode": true,
+  "unknownNode": false,
+  "testsPassed": 17,
+  "testExecution": 8390,
+  "liveVersion": "28b3cbdc-925e-45fb-9033-719c4252dee6",
+  "protonReceipt": "User confirmed exactly one mail with correct node",
+  "scope": "Recorded Error Trigger event 8369 reprocessed by corrected formatter; actual Gmail send, no new AI/main workflow run",
+  "oldCollectorPaused": true
+}

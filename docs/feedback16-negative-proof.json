@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-08",
+  "regression": {
+    "passed": 72,
+    "failed": 0
+  },
+  "emulator": {
+    "passed": 14,
+    "failed": 0
+  },
+  "sourceHashes": {
+    "code/quota-context.js": "6f063d0b5f4a9a148e25e0d2bf640b245d3f8a8a14944ddd1408df4ae5a41dfd",
+    "code/quota-planner.js": "c03284f77bdf5136bef3ea911ab57178a44b0bba40d3e7fc8aa693a6af1a4d98",
+    "code/quota-reconcile.js": "b90b71e620d731020075d6cbcb1266b40a3778e4465e54197f6e4fd9d44a6b73",
+    "issue-collector-v2-draft.json": "92c32cb926d8a9857cdacd7ece02fa52919b935301b3501481dc40ebba79baca",
+    "collector-v2-quota.json": "1625579b148e0f211109a660d787c0fb057814e63d3e7550cca47f61fbd5db26"
+  },
+  "scope": "Current source code, actual Firestore emulator commits and workflow contract tests; no new live n8n fault injection or real error/limit email",
+  "oldCollectorPaused": true,
+  "remaining": [
+    "Current n8n end-to-end injected AI/storage/limit failures and operator/limit mail observations",
+    "Version supplemental tests and evidence with final submission documentation"
+  ]
+}

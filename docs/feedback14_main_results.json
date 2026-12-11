@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "credentials": 0,
+  "reserved": 0,
+  "completed": 6,
+  "results": [
+    {
+      "key": "tomorrow",
+      "executionId": 59,
+      "status": "success",
+      "decision": "resolved",
+      "dueDate": "2026-12-09",
+      "receivedDate": "2026-12-08",
+      "last": "Eingangsmail archivieren"
+    },
+    {
+      "key": "two-days",
+      "executionId": 62,
+      "status": "success",
+      "decision": "resolved",
+      "dueDate": "2026-12-10",
+      "receivedDate": "2026-12-08",
+      "last": "Eingangsmail archivieren"
+    },
+    {
+      "key": "new-year",
+      "executionId": 65,
+      "status": "success",
+      "decision": "resolved",
+      "dueDate": "2027-01-02",
+      "receivedDate": "2027-01-01",
+      "last": "Eingangsmail archivieren"
+    },
+    {
+      "key": "start-finish",
+      "executionId": 68,
+      "status": "success",
+      "decision": "resolved",
+      "dueDate": "2026-12-10",
+      "receivedDate": "2026-12-08",
+      "last": "Eingangsmail archivieren"
+    },
+    {
+      "key": "replacement",
+      "executionId": 71,
+      "status": "success",
+      "decision": "resolved",
+      "dueDate": "2026-12-10",
+      "receivedDate": "2026-12-08",
+      "last": "Eingangsmail archivieren"
+    },
+    {
+      "key": "no-date",
+      "executionId": 74,
+      "status": "success",
+      "decision": "none",
+      "dueDate": null,
+      "receivedDate": "2026-12-08",
+      "last": "Eingangsmail archivieren"
+    },
+    {
+      "key": "conflict",
+      "executionId": 77,
+      "status": "error",
+      "decision": "manual_review",
+      "dueDate": null,
+      "receivedDate": "2026-12-08",
+      "last": "Validierung fehlgeschlagen"
+    },
+    {
+      "key": "invalid-date",
+      "executionId": 80,
+      "status": "error",
+      "decision": "manual_review",
+      "dueDate": null,
+      "receivedDate": "2026-12-08",
+      "last": "Validierung fehlgeschlagen"
+    },
+    {
+      "key": "missing-receipt",
+      "executionId": 83,
+      "status": "error",
+      "decision": "manual_review",
+      "dueDate": null,
+      "receivedDate": null,
+      "last": "Validierung fehlgeschlagen"
+    },
+    {
+      "key": "unsupported",
+      "executionId": 86,
+      "status": "error",
+      "decision": "manual_review",
+      "dueDate": null,
+      "receivedDate": "2026-12-08",
+      "last": "Validierung fehlgeschlagen"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "JoinCollectorV2Recovery",
+  "name": "Join – V2 – einzelne Reservierung klären",
+  "active": false,
+  "nodes": [
+    {
+      "id": "Manual",
+      "name": "Manuell starten",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "Input",
+      "name": "Gespeicherte Identität eintragen",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\"action\":\"release\",\"data\":{\"reservation\":{\"name\":\"projects/YOUR_FIREBASE_PROJECT/databases/(default)/documents/issue-collector-mails/YOUR_RESERVATION_HASH\",\"executionId\":\"YOUR_ORIGINAL_EXECUTION_ID\"},\"quota\":{\"date\":\"YOUR_ORIGINAL_QUOTA_DATE\"}}}",
+        "options": {}
+      }
+    },
+    {
+      "id": "Quota",
+      "name": "Reservierung sicher klären",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.3,
+      "position": [
+        480,
+        0
+      ],
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "value": "JoinCollectorV2Quota",
+          "mode": "id"
+        },
+        "workflowInputs": {
+          "mappingMode": "passThrough",
+          "value": {}
+        },
+        "mode": "each",
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      }
+    },
+    {
+      "id": "Note",
+      "name": "Bedienhinweis",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -300
+      ],
+      "parameters": {
+        "width": 800,
+        "height": 250,
+        "content": "## Nur gezielte Nachbearbeitung\nVorher ursprünglichen n8n-Lauf beenden/Abbruch bestätigen. Hash, executionId und quotaDate aus der gespeicherten Mailreservierung übernehmen. Keine heutige Datumsannahme.\n\nErgebnis completed: Ticket existiert, kein Platz freigegeben. released: Platz einmalig freigegeben, Mail zur manuellen Prüfung; alte Abschlussversuche sind gesperrt. limit: keine Änderung. Fehler/unklar: nichts pauschal zurücksetzen, Ursache prüfen.\n\nKein Mailversand, kein neues Ticket, keine Datenlöschung. Bei unklarem Bestätigungsversand Zustellnachweis prüfen, niemals automatisch erneut senden."
+      }
+    }
+  ],
+  "connections": {
+    "Manuell starten": {
+      "main": [
+        [
+          {
+            "node": "Gespeicherte Identität eintragen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gespeicherte Identität eintragen": {
+      "main": [
+        [
+          {
+            "node": "Reservierung sicher klären",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Berlin"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08",
+  "environment": "Isolated n8n database and Firestore emulator; Gmail and AI mocked",
+  "passed": true,
+  "credentials": 0,
+  "results": [
+    { "kind": "success", "id": 16, "acknowledgements": 1, "limitReplies": 0, "aiCalls": 1 },
+    { "kind": "duplicate", "id": 19, "acknowledgements": 0, "limitReplies": 0, "aiCalls": 0 },
+    { "kind": "ai-error-released", "id": 20, "acknowledgements": 1, "limitReplies": 0, "aiCalls": 1 },
+    { "kind": "invalid-released", "id": 23, "acknowledgements": 1, "limitReplies": 0, "aiCalls": 1 },
+    { "kind": "limit", "id": 26, "acknowledgements": 1, "limitReplies": 1, "aiCalls": 0 },
+    { "kind": "limit-repeat", "id": 28, "acknowledgements": 0, "limitReplies": 0, "aiCalls": 0 }
+  ]
+}

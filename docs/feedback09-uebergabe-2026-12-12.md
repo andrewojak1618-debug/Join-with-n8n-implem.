@@ -2,7 +2,7 @@
 
 **Stand** · Technische Nachweise liegen vor. Die erneute Einreichung, das Testfenster und die Gesamtfreigabe stehen aus. Beide Karten bleiben offen.
 
-- [Join live](https://andre-wojak.developerakademie.net/) · [Feedback 16](https://trello.com/c/2okbraH8)
+- [Prüfansicht mit V2-Importdatei](https://andre-wojak.developerakademie.net/collector-v2.html) · [Join live](https://andre-wojak.developerakademie.net/) · [Feedback 16](https://trello.com/c/2okbraH8)
 - [Join – Issue Collector V2 – Neuaufbau](../n8n/issue-collector-v2.json) · [Knotenplan](collector-v2-main-path.md) · [Feedback 09](https://trello.com/c/VCJgdf6R)
 - [Messwerte und Ticketreferenz](feedback16-mail-status-2026-12-12.json) · [Frühere Prüfungen](feedback16-evidence-index.md) · [Umschaltung und Rückkehrweg](feedback16-v2-cutover.md)
 

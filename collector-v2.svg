@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="5524" height="1296" viewBox="-40 -424 5524 1296" role="img" aria-labelledby="title">
+<title id="title">Join – Issue Collector V2 – Neuaufbau · 41 Knoten</title>
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path fill="#64748b" d="M0 0 L6 3 L0 6Z"/></marker></defs>
+<g font-family="Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#192b4a">
+<path d="M148 48 C194 48 194 48 237 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M388 48 C434 48 434 48 477 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M628 48 C674 48 674 48 717 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M868 48 C914 48 914 48 957 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M1108 48 C1154 48 1154 48 1197 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M1348 48 C1394 48 1394 48 1437 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M1588 48 C1634 48 1634 48 1677 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M1828 48 C1810 48 1810 -144 1789 -144" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M1940 -144 C1930 -144 1930 208 1917 208" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M2180 48 C2290 48 2290 48 2397 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3028 48 C3010 48 3010 -160 2989 -160" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3028 73 C3018 73 3018 448 3005 448" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M2788 48 C2834 48 2834 48 2877 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3508 -160 C3490 -160 3490 -320 3469 -320" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3620 -320 C3714 -320 3714 -336 3805 -336" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3620 -295 C3666 -295 3666 496 3709 496" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3956 -336 C3938 -336 3938 -144 3917 -144" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M4244 -144 C4258 -144 4258 -144 4269 -144" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M4420 -144 C4434 -144 4434 -160 4445 -160" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M4420 -119 C4402 -119 4402 64 4381 64" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M4596 -160 C4586 -160 4586 48 4573 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M4724 48 C4770 48 4770 48 4813 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M2068 208 C2050 208 2050 48 2029 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3156 448 C3138 448 3138 784 3117 784" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3268 784 C3306 784 3306 784 3341 784" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3492 784 C3538 784 3538 784 3581 784" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3732 784 C3794 784 3794 784 3853 784" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M4964 48 C5010 48 5010 48 5053 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M5204 48 C5250 48 5250 48 5293 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3610 -160 L3522 -269" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<path d="M3850 -176 L3587 -269" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<path d="M2548 48 C2594 48 2594 48 2637 48" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3860 496 C3898 496 3898 496 3933 496" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M4084 496 C4130 496 4130 496 4173 496" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M4532 64 C4514 64 4514 304 4493 304" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M4644 304 C4674 304 4674 304 4701 304" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M4068 -144 C4082 -144 4082 -144 4093 -144" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M4852 304 C4922 304 4922 304 4989 304" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3140 -160 C3162 -160 3162 -160 3181 -160" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M3332 -160 C3346 -160 3346 -160 3357 -160" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" />
+<g transform="translate(0 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#bb472b" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#bb472b"/><text x="74" y="55">Gmail Trigger</text></g>
+<g transform="translate(240 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Automatische</text><text x="74" y="63.5">Mails ausfiltern</text></g>
+<g transform="translate(480 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Mail eindeutig</text><text x="74" y="63.5">kennzeichnen</text></g>
+<g transform="translate(720 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Mail reservieren</text><text x="74" y="63.5">HTTP</text></g>
+<g transform="translate(960 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#087862" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#087862"/><text x="74" y="46.5">Reservierung</text><text x="74" y="63.5">erfolgreich?</text></g>
+<g transform="translate(1200 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Maildaten</text><text x="74" y="63.5">wiederherstellen</text></g>
+<g transform="translate(1440 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5" textLength="130" lengthAdjust="spacingAndGlyphs">Eingangsbestätigung</text><text x="74" y="63.5">vorbereiten</text></g>
+<g transform="translate(1680 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5" textLength="130" lengthAdjust="spacingAndGlyphs">Eingangsbestätigung</text><text x="74" y="63.5">senden</text></g>
+<g transform="translate(1792 -192)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="38">Bestätigung als</text><text x="74" y="55">versendet</text><text x="74" y="72">speichern</text></g>
+<g transform="translate(2032 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Tageslimit</text><text x="74" y="63.5">vorbereiten</text></g>
+<g transform="translate(2880 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#087862" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#087862"/><text x="74" y="46.5">Tageskontingent</text><text x="74" y="63.5">frei?</text></g>
+<g transform="translate(2640 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#663fba" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#663fba"/><text x="74" y="46.5">Tagesplatz</text><text x="74" y="63.5">reservieren</text></g>
+<g transform="translate(3360 -208)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="38">Maildaten mit</text><text x="74" y="55">Tagesplatz</text><text x="74" y="72">bereitstellen</text></g>
+<g transform="translate(3472 -368)"><rect width="148" height="96" rx="14" fill="white" stroke="#663fba" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#663fba"/><text x="74" y="55">Basic LLM Chain</text></g>
+<g transform="translate(3808 -384)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Ticketdaten</text><text x="74" y="63.5">vorbereiten</text></g>
+<g transform="translate(4096 -192)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Ticketdaten</text><text x="74" y="63.5">prüfen</text></g>
+<g transform="translate(4272 -192)"><rect width="148" height="96" rx="14" fill="white" stroke="#087862" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#087862"/><text x="74" y="46.5">Ticketdaten</text><text x="74" y="63.5">gültig?</text></g>
+<g transform="translate(4448 -208)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Tageszähler für</text><text x="74" y="63.5">Abschluss lesen</text></g>
+<g transform="translate(4576 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Ticketabschluss</text><text x="74" y="63.5">vorbereiten</text></g>
+<g transform="translate(4816 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#663fba" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#663fba"/><text x="74" y="38">Ticket und</text><text x="74" y="55">Tageszähler</text><text x="74" y="72">speichern</text></g>
+<g transform="translate(1920 160)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="38">Maildaten nach</text><text x="74" y="55">Bestätigung</text><text x="74" y="72">bereitstellen</text></g>
+<g transform="translate(3008 400)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="38">Tageslimit</text><text x="74" y="55">erreicht</text><text x="74" y="72">speichern</text></g>
+<g transform="translate(3120 736)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Limitantwort</text><text x="74" y="63.5">vorbereiten</text></g>
+<g transform="translate(3344 736)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Limitantwort</text><text x="74" y="63.5">senden</text></g>
+<g transform="translate(3584 736)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="38">Limitantwort als</text><text x="74" y="55">versendet</text><text x="74" y="72">speichern</text></g>
+<g transform="translate(3856 736)"><rect width="148" height="96" rx="14" fill="white" stroke="#bb472b" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#bb472b"/><text x="74" y="38">Mail wegen</text><text x="74" y="55">Tageslimit</text><text x="74" y="72">markieren</text></g>
+<g transform="translate(4992 256)"><rect width="148" height="96" rx="14" fill="white" stroke="#bb472b" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#bb472b"/><text x="74" y="46.5">Validierung</text><text x="74" y="63.5">fehlgeschlagen</text></g>
+<g transform="translate(5056 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#bb472b" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#bb472b"/><text x="74" y="38">Eingangsmail als</text><text x="74" y="55">erledigt</text><text x="74" y="72">markieren</text></g>
+<g transform="translate(5296 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#bb472b" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#bb472b"/><text x="74" y="46.5">Eingangsmail</text><text x="74" y="63.5">archivieren</text></g>
+<g transform="translate(3536 -160)"><rect width="148" height="96" rx="14" fill="white" stroke="#663fba" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#663fba"/><text x="74" y="55" textLength="130" lengthAdjust="spacingAndGlyphs">Ollama Chat Model</text></g>
+<g transform="translate(3776 -176)"><rect width="148" height="96" rx="14" fill="white" stroke="#663fba" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#663fba"/><text x="74" y="46.5" textLength="130" lengthAdjust="spacingAndGlyphs">Structured Output</text><text x="74" y="63.5">Parser</text></g>
+<g transform="translate(2400 0)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Reservierung</text><text x="74" y="63.5">anfordern</text></g>
+<g transform="translate(3712 448)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">KI-Fehler</text><text x="74" y="63.5">freigeben</text></g>
+<g transform="translate(4384 16)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Validierung</text><text x="74" y="63.5">freigeben</text></g>
+<g transform="translate(3936 448)"><rect width="148" height="96" rx="14" fill="white" stroke="#663fba" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#663fba"/><text x="74" y="46.5">Tagesplatz nach</text><text x="74" y="63.5">KI-Fehler klären</text></g>
+<g transform="translate(4496 256)"><rect width="148" height="96" rx="14" fill="white" stroke="#663fba" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#663fba"/><text x="74" y="38">Tagesplatz nach</text><text x="74" y="55">Validierung</text><text x="74" y="72">klären</text></g>
+<g transform="translate(4176 448)"><rect width="148" height="96" rx="14" fill="white" stroke="#bb472b" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#bb472b"/><text x="74" y="46.5">KI-Verarbeitung</text><text x="74" y="63.5">fehlgeschlagen</text></g>
+<g transform="translate(3920 -192)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">Lieferfrist</text><text x="74" y="63.5">auflösen</text></g>
+<g transform="translate(4704 256)"><rect width="148" height="96" rx="14" fill="white" stroke="#bb472b" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#bb472b"/><text x="74" y="38">Mail zur</text><text x="74" y="55" textLength="130" lengthAdjust="spacingAndGlyphs">manuellen Prüfung</text><text x="74" y="72">markieren</text></g>
+<g transform="translate(2992 -208)"><rect width="148" height="96" rx="14" fill="white" stroke="#3158ca" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#3158ca"/><text x="74" y="46.5">KI-Start</text><text x="74" y="63.5">anfordern</text></g>
+<g transform="translate(3184 -208)"><rect width="148" height="96" rx="14" fill="white" stroke="#663fba" stroke-width="2"/>
+    <rect x="54" y="7" width="40" height="4" rx="2" fill="#663fba"/><text x="74" y="46.5">KI-Start</text><text x="74" y="63.5">speichern</text></g>
+</g></svg>

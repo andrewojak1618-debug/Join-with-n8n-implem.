@@ -2,7 +2,7 @@
 
 [Live-Demo](https://andre-wojak.developerakademie.net/) · [Repository](https://github.com/andrewojak1618-debug/Join-with-n8n-implem.)
 
-**[Hauptworkflow für die Prüfung öffnen](n8n/issue-collector-v2.json)** · [Knotenplan](docs/collector-v2-main-path.md)
+**[V2-Prüfansicht öffnen](https://andre-wojak.developerakademie.net/collector-v2.html)** · [n8n-Importdatei](n8n/issue-collector-v2.json) · [Knotenplan](docs/collector-v2-main-path.md)
 
 Join verbindet ein gemeinsames Kanbanboard mit einem KI-gestützten E-Mail-Eingang.
 Mitglieder und Gäste arbeiten mit denselben Aufgaben und Kontakten.

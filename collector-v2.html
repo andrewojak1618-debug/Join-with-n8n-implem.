@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join – Issue Collector V2 – Neuaufbau</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f5f7fc; color: #172745; font: 1rem/1.5 system-ui,sans-serif }
+    main { max-width: 1280px; margin: auto; padding: 3vw max(16px,4vw) }
+    header, nav { display: flex; flex-wrap: wrap; align-items: center; gap: 12px }
+    header { justify-content: space-between; margin-bottom: 32px }
+    strong, a { color: #284ac0 }
+    h1 { font-size: clamp(26px,4vw,48px); line-height: 1.15; letter-spacing: -.035em; margin: 0 }
+    p { max-width: 78ch; margin: 16px 0 24px }
+    nav a, button { padding: 10px 16px; border-radius: 10px; text-decoration: none; font: inherit; font-weight: 600 }
+    nav a, button[aria-pressed=true] { color: white; background: #304fc4 }
+    button { background: white; color: #203667; border: 1px solid #c5cfe6; cursor: pointer }
+    nav a:hover, button:hover { background: #142a70; color: white }
+    section { margin: 28px 0; border-radius: 18px; border: 1px solid #dce3f2; background: white; overflow: hidden }
+    .tools { display: flex; gap: 8px; flex-wrap: wrap; padding: 16px }
+    .canvas { overflow: auto; background: radial-gradient(#d5ddef 1px, transparent 1px) 0 0/18px 18px, #fafbff }
+    img { display: block; width: 100%; height: auto }
+    .detail img { width: 5524px; max-width: none }
+    .detail { max-height: 55vh }
+    section p { font-size: .94rem; margin: 16px; color: #435571 }
+    h2 { font-size: 1.25rem }
+    li { margin-bottom: 8px }
+  </style>
+</head>
+<body>
+  <main>
+    <header><strong>JOIN &nbsp; / &nbsp; n8n</strong><a href="./">Zur Live-Demo →</a></header>
+    <h1>Issue Collector V2 – Neuaufbau</h1>
+    <p>Ein Gmail-Eingang und 41 Knoten. Join bestätigt den Eingang vor der KI-Auswertung, prüft die Ticketdaten und speichert das Ticket zusammen mit dem Tageszähler.</p>
+    <nav aria-label="Abgabe">
+      <a href="https://github.com/andrewojak1618-debug/Join-with-n8n-implem./blob/aeb1a65608abea473e3612ac8eb6871afcf26825/n8n/issue-collector-v2.json">V2-Importdatei auf GitHub ↗</a>
+      <a href="collector-v2.svg" target="_blank" rel="noopener">Knotenplan öffnen ↗</a>
+    </nav>
+    <section aria-label="Workflow aus dem V2-Export">
+      <div class="tools" hidden></div>
+      <div class="canvas" tabindex="0" aria-label="Knotenplan, im Detail scrollbar">
+        <img src="collector-v2.svg" alt="Vom Gmail-Trigger über Bestätigung, Kontingent, KI und Validierung zur Ticketanlage und Archivierung. Separate Abzweige für Limit und Fehler.">
+      </div>
+      <p>Die Grafik übernimmt Positionen und Verbindungen aus dem Export. Wähle einen Abschnitt zum Vergrößern. Im Detail kannst du horizontal und vertikal scrollen.</p>
+    </section>
+    <h2>In n8n prüfen</h2>
+    <ol>
+      <li>Auf GitHub über „Download raw file“ die Datei <b>issue-collector-v2.json</b> speichern.</li>
+      <li>In einem leeren n8n-Workflow „Import from File“ wählen und mit „Zoom to Fit“ den gesamten Ablauf anzeigen.</li>
+      <li>Für die Ansicht sind keine Zugangsdaten nötig. Der Export startet inaktiv. Für den Betrieb müssen die Verbindungen und <a href="https://github.com/andrewojak1618-debug/Join-with-n8n-implem./tree/aeb1a65608abea473e3612ac8eb6871afcf26825/n8n">Hilfsworkflows</a> eingerichtet werden.</li>
+    </ol>
+    <a href="privacyPolicy.html">Datenschutz</a> · <a href="legalNotice.html">Impressum</a>
+  </main>
+  <script>
+    const canvas = document.querySelector('.canvas');
+    const tools = document.querySelector('.tools');
+    const sections = [['Übersicht', 0, 0], ['Eingang', 114, 472], ['Bestätigung', 1794, 472],
+      ['Kontingent', 2994, 472], ['KI', 3586, 104], ['Ticket', 4930, 472], ['Fehler', 4040, 920], ['Limit', 3234, 1208]];
+
+    /** Zeigt einen Ausschnitt des V2-Plans und markiert die gewählte Ansicht. */
+    function showSection(button, x, y) {
+      for (const item of tools.children) item.setAttribute('aria-pressed', String(item === button));
+      canvas.classList.toggle('detail', x !== 0);
+      canvas.scrollTo(x - canvas.clientWidth / 2, y - canvas.clientHeight / 2);
+    }
+
+    for (const [label, x, y] of sections) {
+      const button = document.createElement('button');
+      button.textContent = label;
+      button.setAttribute('aria-pressed', String(x === 0));
+      button.onclick = () => showSection(button, x, y);
+      tools.append(button);
+    }
+    tools.hidden = false;
+  </script>
+</body>
+</html>

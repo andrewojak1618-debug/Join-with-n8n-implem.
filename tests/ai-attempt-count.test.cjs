@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const test = require('node:test');
 const fs = require('node:fs');
-const main = require('../n8n/issue-collector-v2-draft.json');
+const main = require('../n8n/issue-collector-v2.json');
 const source = fs.readFileSync(__dirname + '/../n8n/code/quota-planner.js', 'utf8');
 
 
@@ -96,4 +96,26 @@ test('main path persists start after quota and before the model; limit path bypa
   assert.equal(next('Maildaten mit Tagesplatz bereitstellen'), 'Basic LLM Chain');
   assert.notEqual(main.connections['Tageskontingent frei?'].main[1][0].node, 'KI-Start anfordern');
   assert.equal(main.nodes.find(node => node.name === 'Basic LLM Chain').retryOnFail, false);
+});
+
+test('release protects the ticket and both versions while freeing exactly one slot', () => {
+  const data = fixture();
+  data.context.action = 'release';
+  data.counter.fields.reservedCount.integerValue = '2';
+  const [mail, ticket, counter] = plan(data).writes;
+  assert.equal(mail.currentDocument.updateTime, 'm1');
+  assert.equal(mail.update.fields.status.stringValue, 'manual_review');
+  assert.equal(mail.update.fields.quotaState.stringValue, 'released');
+  assert.deepEqual(ticket, { verify: 'ticket', currentDocument: { exists: false } });
+  assert.equal(counter.currentDocument.updateTime, 'c1');
+  assert.deepEqual(counter.update.fields, { reservedCount: { integerValue: '1' } });
+});
+
+test('release rejects an empty counter and never releases twice', () => {
+  const data = fixture();
+  data.context.action = 'release';
+  data.counter.fields.reservedCount.integerValue = '0';
+  assert.throws(() => plan(data), /No reserved slot/);
+  data.mail.fields.quotaState.stringValue = 'released';
+  assert.deepEqual(plan(data).writes, []);
 });

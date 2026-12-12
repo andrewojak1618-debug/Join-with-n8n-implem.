@@ -1,6 +1,8 @@
-# Join – Issue Collector
+# Join – Issue Collector V2 – Neuaufbau
 
 [Live-Demo](https://andre-wojak.developerakademie.net/) · [Repository](https://github.com/andrewojak1618-debug/Join-with-n8n-implem.)
+
+**[Hauptworkflow für die Prüfung öffnen](n8n/issue-collector-v2.json)** · [Knotenplan](docs/collector-v2-main-path.md)
 
 Join verbindet ein gemeinsames Kanbanboard mit einem KI-gestützten E-Mail-Eingang.
 Mitglieder und Gäste arbeiten mit denselben Aufgaben und Kontakten.
@@ -45,7 +47,6 @@ Versandergebnisse benötigen einen gezielten Abgleich statt eines blinden Neuver
 ## Projektstruktur
 
 - `components/`: wiederverwendbare HTML-, CSS- und JavaScript-Bausteine.
-- `n8n/issue-collector-v2-draft.json`: portabler V2-Hauptworkflow; der Dateiname bezeichnet den Export, nicht den Aktivierungszustand der Installation.
 - `n8n/collector-v2-quota.json`: Tageskontingent und atomarer Ticketabschluss.
 - `n8n/collector-error-workflow.json`: technische Fehlerberichte.
 - `n8n/collector-v2-recovery.json`: gezielte Wiederherstellung nach geprüftem Verarbeitungszustand.
@@ -60,6 +61,6 @@ Die Website ist statisch gehostet. E-Mail-Verarbeitung benötigt zusätzlich lau
 n8n und Ollama sowie gültige Gmail- und Firestore-Verbindungen. Beim Import werden
 Projekt-/Label-Platzhalter und Credential-Zuordnungen lokal eingerichtet; die
 Exporte enthalten keine Zugangsdaten. Quota- und Fehlerworkflow müssen vor dem
-Hauptablauf verfügbar sein. Der bisherige Collector bleibt pausiert; es darf nur
-ein Collector-Maileingang aktiv sein. Lokale Konfiguration und private Sicherungen
-gehören nicht ins Repository.
+Hauptablauf verfügbar sein. Im Hauptworkflow die fünf Kontingent-Aufrufe und den
+Fehlerworkflow den importierten IDs zuordnen. Erst dann den einzigen Gmail-Trigger
+aktivieren. Private Konfiguration bleibt lokal.

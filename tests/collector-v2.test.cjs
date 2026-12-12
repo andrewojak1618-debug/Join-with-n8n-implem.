@@ -1,6 +1,6 @@
 const assert = require('node:assert/strict');
 const test = require('node:test');
-const workflow = require('../n8n/issue-collector-v2-draft.json');
+const workflow = require('../n8n/issue-collector-v2.json');
 const node = name => workflow.nodes.find(entry => entry.name === name);
 
 /** Evaluates an actual n8n condition with an isolated response.
@@ -55,7 +55,7 @@ function counter(reserved = 1, completed = 9) {
 }
 
 
-test('draft remains inactive, credential-free and has no dangling graph or expression references', () => {
+test('V2 export remains inactive, credential-free and has no dangling graph or expression references', () => {
   assert.equal(workflow.active, false);
   const names = new Set(workflow.nodes.map(entry => entry.name));
   assert.equal(names.size, workflow.nodes.length);
@@ -131,4 +131,20 @@ test('quota blocks an eleventh ticket and invalid finalization', () => {
   assert.throws(() => condition('Tageskontingent frei?', { disposition: 'released' }));
   assert.throws(() => run('Ticketabschluss vorbereiten', [counter(1, 10)], { 'Ticketdaten gültig?': [mail()] }));
   assert.throws(() => run('Ticketabschluss vorbereiten', [counter(0, 9)], { 'Ticketdaten gültig?': [mail()] }));
+});
+
+test('the submission has exactly one Gmail intake and no pinned workflow data', () => {
+  const fs = require('node:fs');
+  const files = fs.readdirSync(__dirname + '/../n8n', { recursive: true });
+  const intake = [];
+  for (const file of files.filter(name => name.endsWith('.json'))) {
+    const item = require('../n8n/' + file);
+    assert.equal(Object.keys(item.pinData || {}).length, 0);
+    for (const entry of item.nodes) {
+      assert.equal(entry.credentials, undefined);
+      if (entry.type === 'n8n-nodes-base.gmailTrigger') intake.push(file);
+    }
+  }
+  assert.deepEqual(intake, ['issue-collector-v2.json']);
+  assert.equal(workflow.name, 'Join – Issue Collector V2 – Neuaufbau');
 });

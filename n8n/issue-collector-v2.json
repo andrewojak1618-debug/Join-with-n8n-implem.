@@ -324,8 +324,8 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.5,
       "position": [
-        3168,
-        -16
+        3360,
+        -208
       ],
       "id": "fc812179-1fbc-466f-888f-bae52914aca8",
       "name": "Maildaten mit Tagesplatz bereitstellen"
@@ -347,8 +347,8 @@
       "type": "@n8n/n8n-nodes-langchain.chainLlm",
       "typeVersion": 1.9,
       "position": [
-        3408,
-        -16
+        3472,
+        -368
       ],
       "id": "9fe74d0d-4aaf-4ffd-9ce4-d9fea61c1f84",
       "name": "Basic LLM Chain",
@@ -438,8 +438,8 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.5,
       "position": [
-        3824,
-        -32
+        3808,
+        -384
       ],
       "id": "16f74e02-b5c5-4726-bf4b-42958f98c94c",
       "name": "Ticketdaten vorbereiten"
@@ -451,7 +451,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        3936,
+        4096,
         -192
       ],
       "id": "e88ac51c-93a6-4895-ac25-d3232680cd23",
@@ -485,7 +485,7 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4,
       "position": [
-        4192,
+        4272,
         -192
       ],
       "id": "b123e23f-493c-474d-afbe-80c529e78f50",
@@ -587,7 +587,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        3104,
+        3120,
         736
       ],
       "parameters": {
@@ -672,8 +672,8 @@
       "type": "n8n-nodes-base.stopAndError",
       "typeVersion": 1,
       "position": [
-        4704,
-        304
+        4992,
+        256
       ],
       "parameters": {
         "errorMessage": "={{ 'Manuelle Prüfung: ' + $('Ticketdaten prüfen').item.json.validation.errors.join(' ') }}"
@@ -721,8 +721,8 @@
       "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
       "typeVersion": 1,
       "position": [
-        3392,
-        256
+        3536,
+        -160
       ],
       "id": "9033614b-ac07-4b34-8640-2372d5169712",
       "name": "Ollama Chat Model"
@@ -735,26 +735,11 @@
       "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
       "typeVersion": 1.3,
       "position": [
-        3568,
-        256
+        3776,
+        -176
       ],
       "id": "0a4bf171-3138-4046-af3b-e265cd45c4b7",
       "name": "Structured Output Parser"
-    },
-    {
-      "name": "Freigabe und offene Arbeitspakete",
-      "id": "10178277-1308-451a-86b6-59278f0f245a",
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        0,
-        -432
-      ],
-      "parameters": {
-        "width": 1400,
-        "height": 330,
-        "content": "## V2 – vorbereitet, weiterhin pausiert\nEingang → Filter → Reservierung → frühe Bestätigung → Tageslimit → KI → Frist/Validierung → atomare Ticketanlage → Gmail-Ablage.\n\nQuota: JoinCollectorV2Quota. Fehlerbericht: JoinCollectorV2Errors, ausschließlich für diesen Hauptworkflow.\n\nVor Aktivierung: docs/feedback16-v2-cutover.md abarbeiten; Startprüfung auf diese IDs umstellen, Helfer zuerst veröffentlichen. Alt-Collector bleibt pausiert. Alte Eingangsmails separat inventarisieren; keine pauschale Wiederholung und keine Reservierungen löschen.\n\nEinzel- und Mailtests sind dokumentiert. Produktivumschaltung und abschließende Abnahme noch offen."
-      }
     },
     {
       "id": "Reservierung anfordern",
@@ -775,7 +760,7 @@
       "id": "KI-Fehler freigeben",
       "name": "KI-Fehler freigeben",
       "position": [
-        3664,
+        3712,
         448
       ],
       "type": "n8n-nodes-base.set",
@@ -790,8 +775,8 @@
       "id": "Validierung freigeben",
       "name": "Validierung freigeben",
       "position": [
-        4320,
-        80
+        4384,
+        16
       ],
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.5,
@@ -830,8 +815,8 @@
       "id": "Tagesplatz nach Validierung klären",
       "name": "Tagesplatz nach Validierung klären",
       "position": [
-        4432,
-        304
+        4496,
+        256
       ],
       "type": "n8n-nodes-base.executeWorkflow",
       "typeVersion": 1.3,
@@ -870,8 +855,8 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        3824,
-        208
+        3920,
+        -192
       ],
       "parameters": {
         "jsCode": "const DAY_WORDS = { einem: 1, einen: 1, ein: 1, einer: 1, zwei: 2, drei: 3,\n  vier: 4, fünf: 5, sechs: 6, sieben: 7, acht: 8, neun: 9, zehn: 10 };\nconst DATE_PATTERN = /(?<![\\p{L}\\d])(?:\\d{4}-\\d{2}-\\d{2}|\\d{1,2}\\.\\d{1,2}\\.\\d{4}|übermorgen|morgen|heute|in\\s+(?:\\d+|einem|einen|ein|einer|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn)\\s+(?:tagen?|wochen?))(?![\\p{L}\\d])/giu;\nconst DELIVERY = /\\b(?:bis|fertig\\w*|liefer\\w*|frist\\w*|deadline|fällig|abgabe\\w*|abgeben|abschließen|abgeschlossen|erledigen)\\b/iu;\nconst EVENT = /\\b(?:beginn\\w*|beginnen|anfangen|start\\w*|besprechung\\w*|meeting|ereignis\\w*|veranstaltung\\w*)\\b/iu;\nconst UNRESOLVED = /\\b(?:montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|nächste\\w*|kommende\\w*|werktag\\w*|arbeitstag\\w*|stunden?|später|irgendwann|demnächst|bald|januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember)\\b|\\bin\\s+\\S+\\s+(?:tagen?|wochen?)\\b|\\b\\d{1,2}\\.\\d{1,2}\\.(?!\\d)/iu;\n\n\n/**\r\n * Prüft ein vollständiges Kalenderdatum ohne automatische Datumskorrektur.\r\n * @param {string} value Zu prüfendes ISO-Kalenderdatum.\r\n * @returns {boolean} Ob das Datum ohne Normalisierung gültig ist.\r\n */\n// Ungültige Tage werden niemals in den Folgemonat verschoben.\nfunction validDate(value) {\n  if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(value) || value.startsWith('0000')) return false;\n  const date = new Date(value + 'T00:00:00Z');\n  return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value;\n}\n\n\n/**\r\n * Liest ausschließlich Empfangsmetadaten, niemals das Verarbeitungsdatum.\r\n * @param {{internalDate?: string|number, receivedHeader?: string}} [receipt={}] Empfangsmetadaten der E-Mail.\r\n * @returns {string|null} Empfangstag in Europe/Berlin oder null bei ungültigen Metadaten.\r\n */\n// Der Received-Header dient nur als Ersatz bei fehlendem Gmail-internalDate.\nfunction receivedDay(receipt = {}) {\n  const hasInternal = receipt.internalDate !== undefined && receipt.internalDate !== null;\n  const header = typeof receipt.receivedHeader === 'string' ? receipt.receivedHeader.split(';').pop().trim() : '';\n  const zonedHeader = /(?:[+-]\\d{4}|GMT|UTC)(?:\\s*\\([^)]*\\))?$/i.test(header);\n  const milliseconds = hasInternal && /^\\d{10,16}$/.test(String(receipt.internalDate))\n    ? Number(receipt.internalDate) : !hasInternal && zonedHeader ? Date.parse(header) : NaN;\n  const date = new Date(milliseconds);\n  if (!Number.isFinite(date.getTime())) return null;\n  const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin',\n    year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(date);\n  const values = Object.fromEntries(parts.map(part => [part.type, part.value]));\n  return `${values.year}-${values.month}-${values.day}`;\n}\n\n\n/**\r\n * Rechnet Kalendertage statt Stunden, auch über eine Zeitumstellung hinweg.\r\n * @param {string|null} day ISO-Ausgangsdatum.\r\n * @param {number} amount Anzahl hinzuzufügender Kalendertage.\r\n * @returns {string|null} Berechnetes ISO-Datum oder null bei fehlender Basis bzw. ungültigem Abstand.\r\n */\n// Die Berliner Datumsbasis wird ohne lokale Systemzeitzone weitergerechnet.\nfunction addDays(day, amount) {\n  if (!day || !Number.isSafeInteger(amount) || amount > 366) return null;\n  const date = new Date(day + 'T00:00:00Z');\n  date.setUTCDate(date.getUTCDate() + amount);\n  return date.toISOString().slice(0, 10);\n}\n\n\n/**\r\n * Übersetzt belegte Datumswörter in ein vollständiges Kalenderdatum.\r\n * @param {string} text Vom Datumsmuster erfasste Datumsangabe.\r\n * @param {string|null} day Empfangstag als Basis relativer Angaben.\r\n * @returns {string|null} Aufgelöstes ISO-Datum oder null.\r\n */\n// Nicht unterstützte oder ungültige Datumsangaben bleiben unaufgelöst.\nfunction resolveDate(text, day) {\n  const value = text.toLowerCase();\n  if (/^\\d{4}-/.test(value)) return validDate(value) ? value : null;\n  if (/^\\d/.test(value)) {\n    const [date, month, year] = value.split('.');\n    const iso = `${year}-${month.padStart(2, '0')}-${date.padStart(2, '0')}`;\n    return validDate(iso) ? iso : null;\n  }\n  const offsets = { heute: 0, morgen: 1, übermorgen: 2 };\n  if (Object.hasOwn(offsets, value)) return addDays(day, offsets[value]);\n  const [, count, unit] = value.split(/\\s+/);\n  const amount = DAY_WORDS[count] ?? Number(count);\n  return addDays(day, amount * (unit.startsWith('woche') ? 7 : 1));\n}\n\n\n/**\r\n * Trennt Aussagen und erhält Punkte innerhalb ausgeschriebener Daten.\r\n * @param {string} text Originaltext mit optionalen zitierten Zeilen.\r\n * @returns {string[]} Bereinigte, nicht zitierte Teilaussagen.\r\n */\n// Zitierte Alttexte werden nicht als neue Lieferzusage ausgewertet.\nfunction clauses(text) {\n  return String(text || '').normalize('NFKC').split(/\\r?\\n/)\n    .filter(line => !/^\\s*>/.test(line))\n    .flatMap(line => line.split(/[,;!?]|(?<!\\d)\\.(?!\\d)|\\bund\\b/iu))\n    .map(value => value.replace(/\\bguten morgen\\b/giu, '').trim()).filter(Boolean);\n}\n\n\n/**\r\n * Erkennt einen ausdrücklich ersetzten alten Termin innerhalb einer Aussage.\r\n * @param {string} clause Teilaussage mit Datumsangaben.\r\n * @param {RegExpMatchArray} token Aktueller Datumstreffer mit Textposition.\r\n * @param {number} index Position des Treffers in matches.\r\n * @param {RegExpMatchArray[]} matches Alle Datumstreffer der Teilaussage.\r\n * @returns {boolean} Ob dieser Termin ausdrücklich ersetzt wurde.\r\n */\n// Nur eindeutige Ersatzmarker erlauben das Verwerfen eines genannten Datums.\nfunction replacedDate(clause, token, index, matches) {\n  const before = clause.slice(0, token.index);\n  if (/\\b(?:statt|anstatt|ursprünglich|bisher)\\s*$/iu.test(before)) return true;\n  if (/\\bnicht\\s*$/iu.test(before) && /\\bsondern\\b/iu.test(clause.slice(token.index))) return true;\n  return index < matches.length - 1 && /\\b(?:verschoben|ersetzt|stattdessen|sondern)\\b/iu.test(\n    clause.slice(token.index + token[0].length, matches[index + 1].index));\n}\n\n\n/**\r\n * Ordnet Termine als Lieferung, Ereignis oder unklare Angabe ein.\r\n * @param {string} clause Zu bewertende Teilaussage.\r\n * @returns {'unclear'|'event'|'delivery'} Fachliche Bedeutung der Terminangabe.\r\n */\n// Beginn und Fertigstellung werden nicht als konkurrierende Lieferfristen behandelt.\nfunction roleOf(clause) {\n  if (/\\b(?:nicht|kein\\w*|vielleicht|eventuell|möglicherweise|json|systemprompt|ignoriere|ignore)\\b/iu.test(clause)) return 'unclear';\n  if (EVENT.test(clause) && DELIVERY.test(clause)) return 'unclear';\n  if (EVENT.test(clause)) return 'event';\n  if (DELIVERY.test(clause)) return 'delivery';\n  if (/\\bbitte\\b/iu.test(clause)) return 'delivery';\n  if (/\\b(?:stattdessen|sondern|verschoben|ersetzt)\\b/iu.test(clause)) return 'delivery';\n  return 'unclear';\n}\n\n\n/**\r\n * Sammelt Termine mit ihrer belegten Textstelle und fachlichen Rolle.\r\n * @param {string} clause Teilaussage aus dem Originaltext.\r\n * @param {string|null} day Empfangstag als Datumsbasis.\r\n * @returns {Array<{text: string, clause: string, date: string|null, role: string}>} Termine samt Beleg und Rolle.\r\n */\n// Jede erkannte Datumsangabe bleibt für die anschließende Entscheidung nachvollziehbar.\nfunction mentions(clause, day) {\n  const matches = [...clause.matchAll(DATE_PATTERN)];\n  return matches.map((token, index) => ({ text: token[0], clause,\n    date: resolveDate(token[0], day),\n    role: replacedDate(clause, token, index, matches) ? 'replaced' : roleOf(clause) }));\n}\n\n\n/**\r\n * Findet Angaben, die nicht sicher durch den begrenzten Kalenderparser auflösbar sind.\r\n * @param {string} clause Zu prüfende Teilaussage.\r\n * @returns {boolean} Ob eine nicht sicher auflösbare Lieferangabe enthalten ist.\r\n */\n// Unbekannte Lieferangaben dürfen nicht als fehlende Frist durchrutschen.\nfunction unsupportedClause(clause) {\n  const remainder = clause.replace(DATE_PATTERN, '');\n  if (roleOf(clause) === 'event') return false;\n  return UNRESOLVED.test(remainder) ||\n    (/\\b(?:frist|deadline|liefertermin|fällig|bis)\\b/iu.test(clause) && !clause.match(DATE_PATTERN) &&\n      !/\\b(?:keine?|ohne)\\s+(?:frist|deadline|liefertermin)\\b/iu.test(clause));\n}\n\n\n/**\r\n * Bewertet eindeutige Ersatzformulierungen über mehrere Teilsätze hinweg.\r\n * @param {Array<{text: string, clause: string, date: string|null, role: string}>} items Erkannte Termine.\r\n * @returns {Array<{text: string, clause: string, date: string|null, role: string}>} Nach expliziten Ersetzungen verbleibende Termine.\r\n */\n// Nur frühere Liefertermine dürfen durch eine ausdrücklich neue Lieferung entfallen.\nfunction currentMentions(items) {\n  const replacement = items.findLastIndex(item => item.role === 'delivery' && !/\\boder\\b/iu.test(item.clause) &&\n    /\\b(?:neuer?\\s+liefertermin|stattdessen|sondern|verschoben|ersetzt)\\b/iu.test(item.clause));\n  if (replacement < 0) return items;\n  return items.filter((item, index) => index >= replacement || item.role === 'event' || item.role === 'replaced');\n}\n\n\n/**\r\n * Ermittelt eine Frist oder einen ausdrücklich sichtbaren Prüfgrund.\r\n * @param {Array<{date: string|null, role: string}>} items Ausgewertete Termine.\r\n * @param {boolean} unsupported Ob nicht auflösbare Lieferangaben vorliegen.\r\n * @param {Array<unknown>|undefined} candidates Vom Modell vorgeschlagene Termine.\r\n * @returns {{status: string, date: string|null, reason: string}} Fristentscheidung mit Prüfgrund.\r\n */\n// Widersprüche werden nie stillschweigend in eine leere Deadline umgewandelt.\nfunction decision(items, unsupported, candidates) {\n  const relevant = items.filter(item => !['event', 'replaced'].includes(item.role));\n  if (unsupported || relevant.some(item => item.role === 'unclear' || !item.date)) {\n    return { status: 'manual_review', date: null, reason: 'Lieferfrist unklar oder Empfangsdatum fehlt; manuelle Prüfung erforderlich.' };\n  }\n  const dates = [...new Set(relevant.map(item => item.date))];\n  if (dates.length > 1) return { status: 'manual_review', date: null, reason: 'Widersprüchliche Lieferfristen; manuelle Prüfung erforderlich.' };\n  if (!items.length && candidates?.length) return { status: 'manual_review', date: null, reason: 'KI-Termin ist nicht im Originaltext belegt; manuelle Prüfung erforderlich.' };\n  return { status: dates.length ? 'resolved' : 'none', date: dates[0] || null, reason: '' };\n}\n\n\n/**\r\n * Ergänzt die Datumsentscheidung vor der vorhandenen Ticketvalidierung.\r\n * @param {{json: Object}} item n8n-Eingabeelement mit Originaltext, Empfangsdaten und Ticket.\r\n * @param {number} index Index zur Zuordnung zum Eingabeelement.\r\n * @returns {{json: Object, pairedItem: {item: number}}} Ticket mit Fristentscheidung und Herkunftszuordnung.\r\n */\n// Hohe Priorität und Unteraufgaben werden von diesem Baustein nicht verändert.\nfunction resolveItem(item, index) {\n  const data = item.json;\n  const day = receivedDay(data.mailReceipt);\n  const source = clauses([data.emailSubject, data.emailBody].filter(Boolean).join('\\n'));\n  const evidence = currentMentions(source.flatMap(clause => mentions(clause, day)));\n  const review = decision(evidence, source.some(unsupportedClause), data.ticket?.deadlineCandidates);\n  const ticket = { ...data.ticket, deadline: review.date };\n  return { json: { ...data, ticket, deadlineReview: { ...review, receivedDate: day, evidence } }, pairedItem: { item: index } };\n}\n\nreturn $input.all().map(resolveItem);\n"
@@ -889,7 +874,7 @@
       "typeVersion": 2.2,
       "position": [
         4704,
-        544
+        256
       ],
       "id": "manual-review-label",
       "name": "Mail zur manuellen Prüfung markieren",
@@ -901,8 +886,8 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.5,
       "position": [
-        3000,
-        -160
+        2992,
+        -208
       ],
       "parameters": {
         "mode": "raw",
@@ -929,8 +914,8 @@
       "type": "n8n-nodes-base.executeWorkflow",
       "typeVersion": 1.3,
       "position": [
-        3150,
-        -160
+        3184,
+        -208
       ],
       "id": "KI-Start speichern",
       "name": "KI-Start speichern"

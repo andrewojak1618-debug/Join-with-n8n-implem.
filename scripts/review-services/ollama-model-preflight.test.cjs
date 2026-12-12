@@ -5,7 +5,7 @@ const vm = require('node:vm');
 const source = fs.readFileSync(require.resolve('./ollama-model-preflight.cjs'), 'utf8');
 
 async function check({ model = 'qwen3:4b-instruct', installed = true, status = 200,
-  body = { done: true, message: { content: 'OK' } }, legacyActive = false, missing = false,
+  body = { done: true, message: { content: 'OK' } }, legacyMissing = false, legacyActive = false, missing = false,
   helperActive = true, active = false, published = false, publishedModel = model } = {}) {
   const messages = [], requests = [], process = { exitCode: 0 };
   class DatabaseSync {
@@ -18,7 +18,7 @@ async function check({ model = 'qwen3:4b-instruct', installed = true, status = 2
         assert.equal(sql.includes('settings'), false, 'history has no settings column');
         return { nodes: config(publishedModel).nodes };
       }
-      if (id === 'iYkvPWWluNJv2Vid') return { active: legacyActive, activeVersionId: null };
+      if (id === 'iYkvPWWluNJv2Vid') return legacyMissing ? undefined : { active: legacyActive, activeVersionId: null };
       if (id === 'JoinCollectorV2Draft') return missing ? undefined
         : { ...config(model), active, activeVersionId: published ? 'version' : null };
       return { active: helperActive, activeVersionId: helperActive ? 'helper' : null };
@@ -75,4 +75,9 @@ test('active V2 without published version fails', async () => {
 test('published configuration takes precedence over edited draft', async () => {
   const r = await check({ active: true, published: true, publishedModel: '' });
   assert.equal(r.exitCode, 1); assert.equal(r.requests.length, 0);
+});
+
+test('V2 works without a previous installation', async () => {
+  const result = await check({ legacyMissing: true, active: true, published: true });
+  assert.equal(result.exitCode, 0);
 });

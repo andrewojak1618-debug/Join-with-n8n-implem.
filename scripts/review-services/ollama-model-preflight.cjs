@@ -17,7 +17,7 @@ function readConfiguredModel() {
   try {
     // Reject an accidentally resumed legacy collector before model access.
     const legacy = db.prepare('SELECT active, activeVersionId FROM workflow_entity WHERE id=?').get(LEGACY_ID);
-    if (!legacy || legacy.active || legacy.activeVersionId) throw new Error('Legacy collector must remain paused');
+    if (legacy?.active || legacy?.activeVersionId) throw new Error('Legacy collector must remain paused');
     return selectConfiguredModel(db);
   } finally {
     db.close();

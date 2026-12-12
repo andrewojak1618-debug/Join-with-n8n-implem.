@@ -1,10 +1,8 @@
 # Collector V2: Knotenplan
 
-Stand: 11.12.2026. V2 ist aktiv; der bisherige Collector bleibt pausiert.
-Aktuelle Veröffentlichung: bf2ed46f-9acd-4283-861e-c4577f9b3d36 (09.12.2026).
-42 Knoten: 39 Ablaufknoten, zwei KI-Anbindungen und eine Hinweisnotiz.
-Der portable Export heißt weiterhin issue-collector-v2-draft.json; sein inaktiver
-Importzustand ist kein Abbild des Aktivierungszustands der Installation.
+[Join – Issue Collector V2 – Neuaufbau](../n8n/issue-collector-v2.json) · 12.12.2026
+
+41 Knoten mit 39 Ablaufknoten und zwei KI-Anbindungen. Die Anordnung entspricht dem n8n-Editor. Die interne ID JoinCollectorV2Draft bleibt für bestehende Verknüpfungen erhalten. Der Export startet inaktiv und enthält keine Zugangsdaten.
 
 ## Hauptpfad
 
@@ -39,10 +37,9 @@ Importzustand ist kein Abbild des Aktivierungszustands der Installation.
 
 HTTP wird für versionierte Firestore-Schreibvorgänge und MIME-Versand mit
 Anti-Schleifen-Headern verwendet; Gmail-Labels nutzen native Nodes.
-Die Hinweisnotiz „Freigabe und offene Arbeitspakete“ enthält noch historischen
-Entwurfstext. Maßgeblich für den Betrieb sind veröffentlichte Version und Aktivstatus.
-
 ## Validierung und Nachweise
+
+[Aktueller Mail- und Statustest](feedback16-mail-status-2026-12-12.json)
 
 Explizit beschriftete Unteraufgaben werden auch nach Satzgrenzen im Fließtext
 übernommen, wenn die KI-Liste leer ist. Folgesätze, Zitatzeilen und unbeschriftete

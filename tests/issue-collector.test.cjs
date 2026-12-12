@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const test = require('node:test');
 const path = require('node:path');
-const workflow = JSON.parse(fs.readFileSync(path.join(__dirname, '../n8n/issue-collector-workflow.json')));
+const workflow = JSON.parse(fs.readFileSync(path.join(__dirname, '../n8n/issue-collector-v2.json')));
 const node = name => workflow.nodes.find(item => item.name === name);
 const stamp = '2026-11-04T20:00:00.000Z';
 
@@ -76,15 +76,10 @@ test('stored description uses the classified request and preserves the original 
   assert.equal(fields.source.stringValue, 'email');
 });
 
-test('quota gate blocks the eleventh mail before the AI call', () => {
-  const condition = node('Tageskontingent frei?').parameters.conditions.conditions[0].leftValue;
-  const expression = condition.replace(/^=\{\{\s*/, '').replace(/\s*\}\}$/, '');
-  const evaluate = completed => new Function('$json', 'return ' + expression)({ body: counter(0, completed) });
-  assert.equal(evaluate(9), true);
-  assert.equal(evaluate(10), false);
-  assert.throws(() => evaluate('invalid'));
-  const blocked = workflow.connections['Tageskontingent frei?'].main[1][0].node;
-  assert.equal(blocked, 'Tageslimit erreicht speichern');
+test('only a reserved slot reaches the AI start', () => {
+  const edges = workflow.connections['Tageskontingent frei?'].main;
+  assert.equal(edges[0][0].node, 'KI-Start anfordern');
+  assert.equal(edges[1][0].node, 'Tageslimit erreicht speichern');
 });
 
 test('no slot or an exhausted counter cannot create another ticket', () => {
@@ -93,26 +88,16 @@ test('no slot or an exhausted counter cannot create another ticket', () => {
   assert.throws(() => runCode('Ticketabschluss vorbereiten', [counter(1, 10)], linked));
 });
 
-test('AI failure frees exactly one reserved slot and records failure atomically', () => {
-  const failure = { ...validMail(), status: 'failed', reservationUpdateTime: 'mail-version', failedAt: stamp, errorMessage: 'fetch failed' };
-  const output = runCode('Tagesplatz-Freigabe vorbereiten', [counter(2, 0)], { 'Freigabedaten bereitstellen': [failure] });
-  const writes = output[0].json.commit.writes;
-  assert.equal(writes[0].update.fields.reservedCount.integerValue, '1');
-  assert.equal(writes[1].update.fields.status.stringValue, 'failed');
-  assert.equal(writes[1].update.fields.quotaState.stringValue, 'released');
-  assert.equal(writes[1].currentDocument.updateTime, 'mail-version');
+test('AI failure releases quota before the technical error', () => {
+  assert.equal(workflow.connections['KI-Fehler freigeben'].main[0][0].node, 'Tagesplatz nach KI-Fehler klären');
+  assert.equal(workflow.connections['Tagesplatz nach KI-Fehler klären'].main[0][0].node, 'KI-Verarbeitung fehlgeschlagen');
 });
 
-test('AI failure reaches the review label and ingestion is no longer test-only', () => {
-  const edges = workflow.connections['Tagesplatz freigeben und KI-Fehler speichern'].main[0];
-  assert.equal(edges[0].node, 'Mail bei KI-Fehler markieren');
-  assert.equal(node(edges[0].node).parameters.operation, 'addLabels');
-  assert.match(node(edges[0].node).parameters.messageId, /KI-Fehler vorbereiten/);
-  assert.doesNotMatch(node('Gmail Trigger').parameters.filters.q, /TEST|andrewojak/);
-  const names = new Set(workflow.nodes.map(item => item.name));
-  for (const connection of Object.values(workflow.connections))
-    for (const outputs of Object.values(connection))
-      for (const branch of outputs) for (const edge of branch) assert.ok(names.has(edge.node));
+test('production intake excludes its own messages and uses the V2 error workflow', () => {
+  const query = node('Gmail Trigger').parameters.filters.q;
+  assert.doesNotMatch(query, /TEST|andrewojak/i);
+  assert.match(query, /-from:jissuecollector@gmail\.com/);
+  assert.equal(workflow.settings.errorWorkflow, require('../n8n/collector-error-workflow.json').id);
 });
 
 test('invalid incoming fields route to review before the ticket commit', () => {
@@ -124,7 +109,7 @@ test('invalid incoming fields route to review before the ticket commit', () => {
     assert.ok(invalid.validation.errors.length);
     assert.equal(evaluate(invalid), false);
   }
-  assert.equal(workflow.connections['Ticketdaten gültig?'].main[1][0].node, 'Ungültige Ticketdaten vorbereiten');
+  assert.equal(workflow.connections['Ticketdaten gültig?'].main[1][0].node, 'Validierung freigeben');
 });
 
 test('missing optional mail metadata and leap day remain valid', () => {
@@ -165,11 +150,9 @@ test('IC-08: only human replies reach the reservation path', () => {
 
 test('IC-08: confirmation marks itself as automatic and the collector filters it', () => {
   const taskId = 'mail-' + 'a'.repeat(64);
-  const fields = {
-    confirmationRecipient: { stringValue: 'sender@example.com' },
-    taskId: { stringValue: taskId },
-  };
-  const [message] = runCode('Eingangsbestätigung vorbereiten', [{ fields }]);
+  const from = { value: [{ address: 'sender@example.com' }] };
+  const reservation = { name: 'reservations/' + 'a'.repeat(64) };
+  const [message] = runCode('Eingangsbestätigung vorbereiten', [{ from, reservation }]);
   const mime = Buffer.from(message.json.raw, 'base64url').toString();
   const [headers, body] = mime.split('\r\n\r\n');
   assert.match(headers, /^To: sender@example.com$/m);
@@ -225,16 +208,12 @@ test('short concrete requests and subject evidence remain accepted', () => {
   }
 });
 
-test('insufficient requests retain the invalid-data release and review path', () => {
-  const failure = { ...validMail(), status: 'manual_review', reservationUpdateTime: 'mail-version', failedAt: stamp };
-  const writes = runCode('Tagesplatz-Freigabe vorbereiten', [counter(1, 1)], { 'Freigabedaten bereitstellen': [failure] })[0].json.commit.writes;
-  assert.equal(writes[0].update.fields.reservedCount.integerValue, '0');
-  assert.equal(writes[1].update.fields.status.stringValue, 'manual_review');
-  assert.equal(writes[1].update.fields.quotaState.stringValue, 'released');
-  assert.throws(() => runCode('Tagesplatz-Freigabe vorbereiten', [counter(0, 1)], { 'Freigabedaten bereitstellen': [failure] }));
+test('invalid data is marked for review after quota release', () => {
+  const target = workflow.connections['Tagesplatz nach Validierung klären'].main[0][0].node;
+  assert.equal(target, 'Mail zur manuellen Prüfung markieren');
+  assert.equal(node(target).parameters.operation, 'addLabels');
 });
 
-/** Checks status-only evidence even if a classifier incorrectly marks it actionable. */
 test('status-only notification cannot become a ticket', () => {
   for (const quote of ['Ihr Ticket hat jetzt den Status „Offen“.', 'Ticket hat den Status „Offen“ erhalten.', 'Dein Ticket ist erledigt.']) {
     const mail = validMail();

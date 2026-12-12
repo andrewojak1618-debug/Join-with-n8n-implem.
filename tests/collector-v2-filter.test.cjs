@@ -1,6 +1,6 @@
 const assert = require('node:assert/strict');
 const test = require('node:test');
-const workflow = require('../n8n/issue-collector-v2-draft.json');
+const workflow = require('../n8n/issue-collector-v2.json');
 const fixtures = require('./fixtures/collector-v2-filter.json');
 const code = workflow.nodes.find(node => node.name === 'Automatische Mails ausfiltern').parameters.jsCode;
 

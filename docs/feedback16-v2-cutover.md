@@ -1,15 +1,15 @@
 # V2: Konfiguration und kontrollierte Umschaltung
 
-Stand: 11.12.2026. **V2 seit 09.12. aktiv; bisheriger Collector pausiert. Feedback 16 bleibt offen.**
+Stand 12.12.2026 · [Join – Issue Collector V2 – Neuaufbau](../n8n/issue-collector-v2.json) ist der einzige aktive Join-Maileingang.
 
 Aktuelle Veröffentlichung: bf2ed46f-9acd-4283-861e-c4577f9b3d36.
-Aktivzustände am 11.12. rein lesend in n8n bestätigt; keine Umschaltung vorgenommen.
+Der Editor und der Export enthalten 41 Knoten. Die veröffentlichte Version enthält zusätzlich eine historische Notiz ohne Ausführungslogik.
 
 ## Geprüfte Konfiguration
 
 | Bestandteil | Festgelegter Stand |
 | --- | --- |
-| Hauptworkflow | JoinCollectorV2Draft, 42 Knoten, aktiv |
+| Hauptworkflow | JoinCollectorV2Draft, 41 ausführende Knoten, aktiv |
 | Kontingent | JoinCollectorV2Quota, 8 Knoten, veröffentlicht |
 | Fehlerworkflow | JoinCollectorV2Errors, bereits veröffentlicht |
 | Fehlerquelle | exakt JoinCollectorV2Draft |
@@ -44,15 +44,13 @@ Die folgenden Schritte dokumentieren das Verfahren, nicht eine neue Aktivierungs
 
 1. Wartungszeitpunkt festhalten; aktuelle gezielte Workflow-Sicherungen und
    veröffentlichte Versionskennungen erfassen. Keine laufenden Collector-
-   Ausführungen. Alt-Collector und sämtliche Mail-Testeingänge bleiben pausiert.
+   Ausführungen. Sämtliche Mail-Testeingänge bleiben pausiert.
 2. Eingangsmails bis zu diesem Zeitpunkt rein lesend inventarisieren: Gmail-ID,
    RFC-Message-ID, Empfangszeit, Labels und vorhandener Verarbeitungsnachweis.
    Liste lokal privat halten; noch keine Mails verarbeiten oder umetikettieren.
 3. Ursprünglichen internen Quota-Helfer veröffentlichen, Fehlerworkflow und
    dessen exakte Quellenzuordnung prüfen. Noch keinen Hauptworkflow aktivieren.
-4. Startprüfung gezielt von JoinV2AutomaticMailTest auf JoinCollectorV2Draft
-   umstellen, Regression sowie echte Modellprobe ausführen. Die installierte Startprüfung prüft seit 09.12. die endgültige V2-ID;
-   11 Tests und echte Modellprobe bestanden.
+4. Startprüfung für JoinCollectorV2Draft und Modellprobe ausführen.
 5. Erst nach Freigabe den Hauptworkflow veröffentlichen. Trigger und effektive
    veröffentlichte Version kontrollieren; nur ein Collector-Maileingang aktiv.
 6. Eine neue, eindeutig bezeichnete Proton-Mail über den automatischen Eingang
@@ -94,37 +92,14 @@ Feedback-11 bleibt isolierter Bestätigungstest ohne Produktionsticket. Bei eine
 
 - V2-Hauptworkflow zuerst pausieren; laufende Ausführungen erfassen und geordnet
   beenden lassen bzw. einzeln untersuchen. Nicht während unklarer Writes neu senden.
-- Kein automatischer Rückfall auf den alten Collector. Er bleibt pausiert.
 - Gesicherte V2-Version bei Bedarf inaktiv wiederherstellen und gezielt vergleichen;
   veröffentlichte Helferversionen nur ohne laufende abhängige Ausführung ändern.
 - Bereits erzeugte Tickets, Reservierungen, Zähler und Zustellnachweise behalten.
   Workflow-Rollback ist kein Datenbank-Rollback.
 - Eine spätere erneute Aktivierung erst nach Korrektur und gezieltem Wiederholungstest.
 
-## Sicherung und verbleibende Schritte
+## Sicherung und Übergabe
 
-Sechs gezielte Exporte liegen lokal unter operations/join-review als
-feedback16-config-<Workflow-ID>-private.json. Sie sichern Alt-Collector,
-ursprünglichen V2-Hauptworkflow/Quota/Fehlerworkflow und beide Test-B-Workflows.
-Der vorbereitete lokale Import heißt feedback16-production-prepared-private.json.
-Keine entschlüsselten Credentials exportiert. Bei späterer Umschaltung erneut
-frisch sichern; diese Sicherungen sind keine vollständige n8n-Datenbanksicherung.
+Vor einem Wechsel den aktuellen V2-Stand und die Helfer lokal sichern. Private Sicherungen gehören nicht ins Repository.
 
-Erledigt: Rückstandsinventur, historischer Feedback-04-Abschluss, ursprünglicher
-Quota-Helfer, Startprüfung, kontrollierte V2-Aktivierung und Produktiv-Mailtest 8526.
-Die spätere Fließtext-Korrektur ist veröffentlicht; 341 lokale Tests sowie 24
-isolierte Prüfungen des veröffentlichten Codes bestanden am 09.12.
-
-Neuer Fließtext-Mailtest 8653 am 11.12. erfolgreich einschließlich Ticket-/Zählerprüfung
-und Gmail-Versandnachweis (feedback16-inline-mail-proof.json).
-Proton-Empfang am 11.12. vom Nutzer genau einmal bestätigt.
-Offen: abschließende
-Versionierung der gesammelten Änderungen und Übergabe an Feedback 09/Testfenster.
-Knotenplan und dieses Dokument wurden am 11.12. aktualisiert. Der Aktivierungsbeleg
-enthält bewusst den damaligen Zwischenstand „pending“; der spätere Mailbeleg
-belegt den Abschluss. Historische Nachweise werden nicht rückwirkend umgeschrieben.
-
-Die lokale Sicherung v2-inline-before-private.json hält den Stand vor der
-Fließtext-Korrektur fest. Sie ersetzt keine vollständige n8n-Datenbanksicherung.
-Vor einem zukünftigen Wechsel frisch sichern. Versionierungsumfang und Grenzen:
-[Versionsvorbereitung](feedback16-versioning-plan.md).
+[Übergabe und aktuelle Testgrenzen](feedback09-uebergabe-2026-12-12.md)

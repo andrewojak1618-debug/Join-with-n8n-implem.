@@ -1,13 +1,13 @@
-REVIEW SERVICE START CHECK — 2026-12-06
+REVIEW SERVICE START CHECK — 2026-12-12
 
-These three files are the exact operational scripts tested on 6 December.
+The model check targets the V2 main workflow.
 They are not a cross-platform installer. Inspect the paths and configuration
 before use on another computer; do not copy credentials or the n8n database.
 
 Requirements for the tested Windows/Docker Desktop setup:
 - Node with node:sqlite inside the existing n8n container (tested Node 26).
 - Container name n8n; persistent database /home/node/.n8n/database.sqlite.
-- Collector workflow ID iYkvPWWluNJv2Vid and node name Ollama Chat Model.
+- Collector workflow ID JoinCollectorV2Draft and node name Ollama Chat Model.
   Change the workflow lookup in ollama-model-preflight.cjs for another import.
 - Published fixed model qwen3:4b-instruct installed in Ollama.
 - User environment variable OLLAMA_MODELS points to an accessible model folder.

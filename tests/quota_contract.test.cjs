@@ -3,7 +3,7 @@ const test = require('node:test');
 const fs = require('node:fs');
 const path = require('node:path');
 const root = path.join(__dirname, '../n8n');
-const main = require('../n8n/issue-collector-v2-draft.json');
+const main = require('../n8n/issue-collector-v2.json');
 const quota = require('../n8n/collector-v2-quota.json');
 const recovery = require('../n8n/collector-v2-recovery.json');
 const node = name => main.nodes.find(item => item.name === name);

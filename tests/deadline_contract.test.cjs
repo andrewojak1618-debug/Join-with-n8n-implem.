@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const test = require('node:test');
 const fs = require('node:fs');
 const path = require('node:path');
-const workflow = require('../n8n/issue-collector-v2-draft.json');
+const workflow = require('../n8n/issue-collector-v2.json');
 const node = name => workflow.nodes.find(item => item.name === name);
 const { loadBrowserScripts } = require('./helpers/scriptContext');
 

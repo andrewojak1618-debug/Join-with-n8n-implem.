@@ -1,5 +1,11 @@
 # Feedback 16: Abnahmenachweise
 
+Stand 12.12.2026 · [Übergabe an Feedback 09](feedback09-uebergabe-2026-12-12.md) · [Mail- und Statusnachweis](feedback16-mail-status-2026-12-12.json)
+
+Die Läufe 8894, 8899, 8903 und 8904 belegen Ticketanlage, Zähler und Statuswechsel. Der Tester bestätigte beide Mails jeweils einmal in Proton. [Hauptworkflow V2](../n8n/issue-collector-v2.json). Einreichung, Testfenster und Freigabe bleiben offen.
+
+## Historischer Prüfstand vor dem Push vom 11.12.2026
+
 Stand: 11.12.2026. Historische Ergebnisse sind keine erneuten Testläufe.
 
 | Prüfung | Nachweis | Einordnung |

@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-12",
+  "subject": "V2-Gesamttest-1212-Proton-A",
+  "publishedVersion": "bf2ed46f-9acd-4283-861e-c4577f9b3d36",
+  "executionId": 8894,
+  "startedAt": "2026-12-12T00:41:54.654+01:00",
+  "confirmationNodeFinishedAt": "2026-12-12T00:41:55.514+01:00",
+  "modelStartedAt": "2026-12-12T00:41:58.785+01:00",
+  "modelDurationMs": 164818,
+  "stoppedAt": "2026-12-12T00:44:49.027+01:00",
+  "taskId": "mail-8ae6f44c1edcd9d7b212223b789de8a34ee4f5722bde1c3b0c6f0ac7e1568e49",
+  "ticket": {
+    "title": "Neue Aufgabe für Bau eines Holzregals",
+    "initialStatus": "triage",
+    "priority": "urgent",
+    "dueDate": "2026-12-14",
+    "subtasks": [
+      {
+        "title": "Holz",
+        "done": false
+      },
+      {
+        "title": "Schrauben",
+        "done": false
+      }
+    ]
+  },
+  "aiAttemptCount": 1,
+  "quota": {
+    "executionId": 8899,
+    "commitTime": "2026-12-12T00:44:47.717780+01:00",
+    "httpStatus": 200,
+    "writeResults": 3,
+    "dailyLimit": 10,
+    "beforeCompletion": {
+      "completedCount": 0,
+      "reservedCount": 1
+    },
+    "afterCompletion": {
+      "completedCount": 1,
+      "reservedCount": 0
+    }
+  },
+  "statusChange": {
+    "executionId": 8903,
+    "eventId": "842d27f9-91af-4d56-82b3-fd82b0f5cac4",
+    "afterBoardReload": "todo",
+    "subject": "Join: Neuer Ticketstatus – Offen",
+    "sendCount": 1,
+    "httpStatus": 200,
+    "nextExecutionId": 8904,
+    "nextSendCount": 0
+  },
+  "protonReceipt": {
+    "source": "Tester confirmed both messages separately",
+    "confirmationCount": 1,
+    "statusMailCount": 1
+  }
+}

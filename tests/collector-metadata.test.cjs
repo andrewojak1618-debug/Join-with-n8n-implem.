@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
-const workflow = JSON.parse(fs.readFileSync(path.join(__dirname, '../n8n/issue-collector-workflow.json')));
+const workflow = JSON.parse(fs.readFileSync(path.join(__dirname, '../n8n/issue-collector-v2.json')));
 
 
 /** Finds a workflow node by its unique display name.

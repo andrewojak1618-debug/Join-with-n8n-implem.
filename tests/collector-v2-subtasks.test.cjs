@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const test = require('node:test');
-const workflow = require('../n8n/issue-collector-v2-draft.json');
+const workflow = require('../n8n/issue-collector-v2.json');
 const source = fs.readFileSync(__dirname + '/../n8n/code/collector-ticket-validation.js', 'utf8');
 const validation = workflow.nodes.find(node => node.name === 'Ticketdaten prüfen').parameters.jsCode;
 
